@@ -1,0 +1,701 @@
+brand,category,variant_name,specifications,month_start,price,discount_percentage,MRP,review_rating,number_of_reviews,helpful_votes,review_sentiment_score,sales,stock_level,restock_frequency_days,ad_spend,click_through_rate,search_rank_position,source_note
+Apple,Phone,iPhone 17 Pro Max,"Apple chipset, OLED, multi camera",2025-05-01,81738,5.87,86835,5,270,20,0.956,345,2661,34,11075.28,0.0296,342,Apple official product pages (apple.com)
+Apple,Phone,iPhone 17 Pro Max,"Apple chipset, OLED, multi camera",2025-06-01,83710,11.6,94695,5,215,11,0.929,250,2700,29,2321.3,0.0273,587,Apple official product pages (apple.com)
+Apple,Phone,iPhone 17 Pro Max,"Apple chipset, OLED, multi camera",2025-07-01,95899,10.82,107534,5,221,32,1.0,264,2201,51,1447.64,0.0099,83,Apple official product pages (apple.com)
+Apple,Phone,iPhone 17 Pro Max,"Apple chipset, OLED, multi camera",2025-08-01,85512,10.19,95214,5,284,70,0.954,296,992,57,16569.68,0.0005,69,Apple official product pages (apple.com)
+Apple,Phone,iPhone 17 Pro Max,"Apple chipset, OLED, multi camera",2025-09-01,95322,5.64,101019,5,267,26,0.98,329,1364,13,4268.21,0.0005,168,Apple official product pages (apple.com)
+Apple,Phone,iPhone 17 Pro Max,"Apple chipset, OLED, multi camera",2025-10-01,96134,0.0,96134,5,317,31,1.0,324,2052,21,7894.2,0.02,54,Apple official product pages (apple.com)
+Apple,Phone,iPhone 17 Pro Max,"Apple chipset, OLED, multi camera",2025-11-01,89004,14.19,103722,5,259,57,1.0,911,484,51,15102.09,0.0067,321,Apple official product pages (apple.com)
+Apple,Phone,iPhone 17 Pro,"Apple chipset, OLED, multi camera",2025-05-01,56219,26.92,76928,5,287,47,0.975,739,2251,29,19213.76,0.0312,41,Apple official product pages (apple.com)
+Apple,Phone,iPhone 17 Pro,"Apple chipset, OLED, multi camera",2025-06-01,59913,4.92,63013,5,256,27,0.751,641,1905,34,6727.73,0.0056,466,Apple official product pages (apple.com)
+Apple,Phone,iPhone 17 Pro,"Apple chipset, OLED, multi camera",2025-07-01,61179,17.61,74255,5,271,23,0.914,743,3046,18,1090.11,0.0222,189,Apple official product pages (apple.com)
+Apple,Phone,iPhone 17 Pro,"Apple chipset, OLED, multi camera",2025-08-01,66541,5.55,70451,5,257,54,0.968,869,479,9,1775.11,0.0146,1,Apple official product pages (apple.com)
+Apple,Phone,iPhone 17 Pro,"Apple chipset, OLED, multi camera",2025-09-01,55250,0.0,55250,5,239,47,1.0,808,1040,42,6891.47,0.0091,478,Apple official product pages (apple.com)
+Apple,Phone,iPhone 17 Pro,"Apple chipset, OLED, multi camera",2025-10-01,68040,21.4,86565,5,281,10,1.0,628,3376,50,6618.27,0.0067,243,Apple official product pages (apple.com)
+Apple,Phone,iPhone 17 Pro,"Apple chipset, OLED, multi camera",2025-11-01,59634,10.18,66393,5,271,20,0.801,853,693,35,13709.03,0.0133,4,Apple official product pages (apple.com)
+Apple,Phone,iPhone 17,"Apple chipset, OLED, multi camera",2025-05-01,58166,6.1,61945,5,230,51,0.731,1157,1943,25,2523.2,0.0149,203,Apple official product pages (apple.com)
+Apple,Phone,iPhone 17,"Apple chipset, OLED, multi camera",2025-06-01,68330,6.08,72753,5,245,37,1.0,1093,1328,51,12705.37,0.0193,354,Apple official product pages (apple.com)
+Apple,Phone,iPhone 17,"Apple chipset, OLED, multi camera",2025-07-01,69765,5.21,73600,5,302,29,1.0,1080,1818,39,7354.98,0.0161,178,Apple official product pages (apple.com)
+Apple,Phone,iPhone 17,"Apple chipset, OLED, multi camera",2025-08-01,70464,12.91,80909,5,223,30,1.0,806,2966,22,9014.84,0.0139,35,Apple official product pages (apple.com)
+Apple,Phone,iPhone 17,"Apple chipset, OLED, multi camera",2025-09-01,57441,11.24,64715,5,294,28,1.0,1137,2408,44,6338.18,0.0208,101,Apple official product pages (apple.com)
+Apple,Phone,iPhone 17,"Apple chipset, OLED, multi camera",2025-10-01,68012,21.24,86353,5,270,45,0.866,1139,707,26,18839.49,0.0066,132,Apple official product pages (apple.com)
+Apple,Phone,iPhone 17,"Apple chipset, OLED, multi camera",2025-11-01,59293,17.74,72080,5,232,16,1.0,554,1354,20,2418.52,0.0116,239,Apple official product pages (apple.com)
+Apple,Phone,iPhone Air,"Apple chipset, OLED, multi camera",2025-05-01,146480,12.08,166606,5,254,13,1.0,1628,3867,23,2517.22,0.0078,270,Apple official product pages (apple.com)
+Apple,Phone,iPhone Air,"Apple chipset, OLED, multi camera",2025-06-01,131708,1.44,133632,5,224,20,1.0,1496,5613,45,15923.89,0.0102,296,Apple official product pages (apple.com)
+Apple,Phone,iPhone Air,"Apple chipset, OLED, multi camera",2025-07-01,118642,21.56,151252,5,191,46,1.0,1362,1178,20,12969.87,0.0005,158,Apple official product pages (apple.com)
+Apple,Phone,iPhone Air,"Apple chipset, OLED, multi camera",2025-08-01,138452,18.48,169838,5,301,28,0.957,1467,1845,27,16963.49,0.0115,351,Apple official product pages (apple.com)
+Apple,Phone,iPhone Air,"Apple chipset, OLED, multi camera",2025-09-01,122971,16.78,147766,5,309,50,1.0,1726,4338,36,9868.61,0.0005,114,Apple official product pages (apple.com)
+Apple,Phone,iPhone Air,"Apple chipset, OLED, multi camera",2025-10-01,151769,12.6,173649,5,270,60,0.993,1487,3155,26,16097.04,0.009,33,Apple official product pages (apple.com)
+Apple,Phone,iPhone Air,"Apple chipset, OLED, multi camera",2025-11-01,139461,17.32,168676,5,280,41,0.849,1584,3331,28,11544.15,0.0027,126,Apple official product pages (apple.com)
+Apple,Phone,iPhone 16e,"Apple chipset, OLED, multi camera",2025-05-01,85036,0.0,85036,4,228,8,0.562,1469,1888,35,35.15,0.0157,95,Apple official product pages (apple.com)
+Apple,Phone,iPhone 16e,"Apple chipset, OLED, multi camera",2025-06-01,79207,26.78,108177,4,227,21,0.455,1342,2536,29,12563.57,0.0143,115,Apple official product pages (apple.com)
+Apple,Phone,iPhone 16e,"Apple chipset, OLED, multi camera",2025-07-01,74793,20.52,94103,4,194,16,0.696,1372,1934,36,1820.64,0.0031,347,Apple official product pages (apple.com)
+Apple,Phone,iPhone 16e,"Apple chipset, OLED, multi camera",2025-08-01,86451,16.85,103970,4,203,34,0.55,1265,709,34,16882.15,0.0068,144,Apple official product pages (apple.com)
+Apple,Phone,iPhone 16e,"Apple chipset, OLED, multi camera",2025-09-01,86238,14.86,101290,4,208,50,0.387,1468,2454,41,19346.23,0.0064,278,Apple official product pages (apple.com)
+Apple,Phone,iPhone 16e,"Apple chipset, OLED, multi camera",2025-10-01,79443,19.38,98540,4,178,43,0.465,1591,933,19,20501.04,0.0181,4,Apple official product pages (apple.com)
+Apple,Phone,iPhone 16e,"Apple chipset, OLED, multi camera",2025-11-01,88241,1.61,89685,4,219,34,0.242,682,2027,22,17783.76,0.0005,17,Apple official product pages (apple.com)
+Apple,Phone,iPhone 16 Pro,"Apple chipset, OLED, multi camera",2025-05-01,92339,28.5,129145,5,250,60,0.898,371,1916,51,1641.32,0.0203,137,Apple official product pages (apple.com)
+Apple,Phone,iPhone 16 Pro,"Apple chipset, OLED, multi camera",2025-06-01,70304,13.07,80874,5,186,10,0.952,486,2608,40,17321.99,0.0377,150,Apple official product pages (apple.com)
+Apple,Phone,iPhone 16 Pro,"Apple chipset, OLED, multi camera",2025-07-01,72362,27.02,99153,5,182,13,0.995,503,2089,7,2851.93,0.0156,259,Apple official product pages (apple.com)
+Apple,Phone,iPhone 16 Pro,"Apple chipset, OLED, multi camera",2025-08-01,71883,10.65,80451,5,274,38,0.824,331,1179,37,10541.55,0.0162,78,Apple official product pages (apple.com)
+Apple,Phone,iPhone 16 Pro,"Apple chipset, OLED, multi camera",2025-09-01,86696,6.15,92377,5,252,40,0.863,500,3461,9,5008.32,0.0192,475,Apple official product pages (apple.com)
+Apple,Phone,iPhone 16 Pro,"Apple chipset, OLED, multi camera",2025-10-01,85785,22.62,110862,5,352,46,0.946,487,3924,8,17507.63,0.0368,106,Apple official product pages (apple.com)
+Apple,Phone,iPhone 16 Pro,"Apple chipset, OLED, multi camera",2025-11-01,80364,7.83,87191,5,262,16,1.0,1387,2194,66,5742.19,0.0324,386,Apple official product pages (apple.com)
+Apple,Phone,iPhone 15,"Apple chipset, OLED, multi camera",2025-05-01,31791,15.5,37622,5,221,40,1.0,1210,494,30,5187.42,0.0127,21,Apple official product pages (apple.com)
+Apple,Phone,iPhone 15,"Apple chipset, OLED, multi camera",2025-06-01,35411,0.0,35411,5,274,17,0.994,1451,1397,22,16144.68,0.0193,1,Apple official product pages (apple.com)
+Apple,Phone,iPhone 15,"Apple chipset, OLED, multi camera",2025-07-01,33462,1.49,33968,5,365,86,1.0,1545,300,18,15197.29,0.0015,99,Apple official product pages (apple.com)
+Apple,Phone,iPhone 15,"Apple chipset, OLED, multi camera",2025-08-01,31330,6.88,33645,5,273,23,0.944,1561,456,52,11394.01,0.013,49,Apple official product pages (apple.com)
+Apple,Phone,iPhone 15,"Apple chipset, OLED, multi camera",2025-09-01,39478,1.11,39921,5,211,12,0.889,1449,1364,30,17195.63,0.01,62,Apple official product pages (apple.com)
+Apple,Phone,iPhone 15,"Apple chipset, OLED, multi camera",2025-10-01,32916,13.82,38194,5,231,8,0.848,1483,1414,52,17828.25,0.015,148,Apple official product pages (apple.com)
+Apple,Phone,iPhone 15,"Apple chipset, OLED, multi camera",2025-11-01,30180,8.88,33121,5,228,54,0.721,641,944,20,19103.37,0.0116,209,Apple official product pages (apple.com)
+Apple,Tablet,iPad Pro (M4) 13-inch,"Apple silicon, Liquid Retina",2025-05-01,29775,14.83,34959,4,210,41,0.53,491,1394,47,13763.37,0.0005,9,Apple product pages
+Apple,Tablet,iPad Pro (M4) 13-inch,"Apple silicon, Liquid Retina",2025-06-01,30087,5.2,31737,4,198,9,0.643,419,265,7,17446.51,0.0128,194,Apple product pages
+Apple,Tablet,iPad Pro (M4) 13-inch,"Apple silicon, Liquid Retina",2025-07-01,34118,15.39,40324,4,272,53,0.451,351,1534,13,19890.71,0.0118,47,Apple product pages
+Apple,Tablet,iPad Pro (M4) 13-inch,"Apple silicon, Liquid Retina",2025-08-01,26167,6.91,28109,4,189,28,0.515,463,962,17,1765.82,0.0005,263,Apple product pages
+Apple,Tablet,iPad Pro (M4) 13-inch,"Apple silicon, Liquid Retina",2025-09-01,30674,8.3,33450,4,191,24,0.333,535,1074,34,6669.58,0.0045,547,Apple product pages
+Apple,Tablet,iPad Pro (M4) 13-inch,"Apple silicon, Liquid Retina",2025-10-01,28145,11.46,31788,4,177,6,0.487,450,609,38,18648.95,0.0012,340,Apple product pages
+Apple,Tablet,iPad Pro (M4) 13-inch,"Apple silicon, Liquid Retina",2025-11-01,29028,16.41,34727,4,225,17,0.441,119,1241,37,7669.66,0.0194,110,Apple product pages
+Apple,Tablet,iPad Air (M1) 10.9-inch,"Apple silicon, Liquid Retina",2025-05-01,88569,17.75,107683,4,150,29,0.66,254,1798,26,11636.04,0.0005,12,Apple product pages
+Apple,Tablet,iPad Air (M1) 10.9-inch,"Apple silicon, Liquid Retina",2025-06-01,90660,2.82,93291,4,170,21,0.581,263,3320,40,633.94,0.0005,112,Apple product pages
+Apple,Tablet,iPad Air (M1) 10.9-inch,"Apple silicon, Liquid Retina",2025-07-01,108994,11.26,122824,4,237,8,0.458,193,4052,44,20304.41,0.0047,72,Apple product pages
+Apple,Tablet,iPad Air (M1) 10.9-inch,"Apple silicon, Liquid Retina",2025-08-01,107557,19.26,133214,4,247,18,0.82,206,2339,42,11840.35,0.0005,299,Apple product pages
+Apple,Tablet,iPad Air (M1) 10.9-inch,"Apple silicon, Liquid Retina",2025-09-01,97600,8.26,106388,4,274,34,0.484,264,1959,46,17095.78,0.0061,108,Apple product pages
+Apple,Tablet,iPad Air (M1) 10.9-inch,"Apple silicon, Liquid Retina",2025-10-01,83027,7.49,89749,4,297,64,0.527,230,1594,54,13295.26,0.0005,240,Apple product pages
+Apple,Tablet,iPad Air (M1) 10.9-inch,"Apple silicon, Liquid Retina",2025-11-01,106756,3.27,110365,4,259,22,0.535,92,3406,35,7234.85,0.0196,333,Apple product pages
+Apple,Tablet,iPad mini (M3),"Apple silicon, Liquid Retina",2025-05-01,71470,19.91,89237,5,165,33,0.974,72,1174,29,13131.7,0.0075,292,Apple product pages
+Apple,Tablet,iPad mini (M3),"Apple silicon, Liquid Retina",2025-06-01,69780,30.76,100780,5,167,31,0.858,95,2788,23,5157.78,0.0022,210,Apple product pages
+Apple,Tablet,iPad mini (M3),"Apple silicon, Liquid Retina",2025-07-01,63604,7.04,68421,5,303,19,1.0,88,2011,29,17399.5,0.0056,191,Apple product pages
+Apple,Tablet,iPad mini (M3),"Apple silicon, Liquid Retina",2025-08-01,66351,25.69,89289,5,254,7,1.0,82,2521,28,19348.03,0.0011,346,Apple product pages
+Apple,Tablet,iPad mini (M3),"Apple silicon, Liquid Retina",2025-09-01,65144,15.97,77525,5,223,21,0.854,76,3057,37,11867.53,0.0005,31,Apple product pages
+Apple,Tablet,iPad mini (M3),"Apple silicon, Liquid Retina",2025-10-01,66113,23.12,85995,5,246,32,1.0,75,2028,27,8333.53,0.015,113,Apple product pages
+Apple,Tablet,iPad mini (M3),"Apple silicon, Liquid Retina",2025-11-01,69561,18.64,85498,5,195,29,0.682,341,2678,27,4601.85,0.0005,178,Apple product pages
+Apple,Earphone,AirPods Pro 2,"ANC, Spatial Audio (where applicable)",2025-05-01,45239,8.19,49275,5,293,46,1.0,381,1241,16,586.12,0.0005,371,Apple accessories pages
+Apple,Earphone,AirPods Pro 2,"ANC, Spatial Audio (where applicable)",2025-06-01,42086,12.5,48098,5,342,16,0.881,346,227,57,16008.86,0.0058,43,Apple accessories pages
+Apple,Earphone,AirPods Pro 2,"ANC, Spatial Audio (where applicable)",2025-07-01,39090,15.26,46129,5,231,20,1.0,371,1268,7,4346.77,0.0005,275,Apple accessories pages
+Apple,Earphone,AirPods Pro 2,"ANC, Spatial Audio (where applicable)",2025-08-01,36958,7.24,39843,5,300,39,0.916,366,391,27,10033.54,0.0005,232,Apple accessories pages
+Apple,Earphone,AirPods Pro 2,"ANC, Spatial Audio (where applicable)",2025-09-01,38663,12.74,44308,5,328,44,0.989,376,849,61,13093.43,0.0005,281,Apple accessories pages
+Apple,Earphone,AirPods Pro 2,"ANC, Spatial Audio (where applicable)",2025-10-01,42815,0.0,42815,5,296,30,1.0,447,752,7,11633.91,0.0049,207,Apple accessories pages
+Apple,Earphone,AirPods Pro 2,"ANC, Spatial Audio (where applicable)",2025-11-01,37666,18.76,46364,5,264,45,0.883,1719,1015,30,7381.49,0.0098,13,Apple accessories pages
+Apple,Earphone,AirPods (3rd gen),"ANC, Spatial Audio (where applicable)",2025-05-01,111293,7.16,119876,4,75,14,0.287,718,2446,60,17019.66,0.0142,122,Apple accessories pages
+Apple,Earphone,AirPods (3rd gen),"ANC, Spatial Audio (where applicable)",2025-06-01,103658,16.91,124754,4,193,6,0.461,756,956,17,748.66,0.0105,293,Apple accessories pages
+Apple,Earphone,AirPods (3rd gen),"ANC, Spatial Audio (where applicable)",2025-07-01,97059,11.93,110207,4,303,45,0.479,718,556,27,22924.76,0.0104,659,Apple accessories pages
+Apple,Earphone,AirPods (3rd gen),"ANC, Spatial Audio (where applicable)",2025-08-01,87935,0.0,87935,4,263,9,0.483,675,1655,17,20442.58,0.0005,363,Apple accessories pages
+Apple,Earphone,AirPods (3rd gen),"ANC, Spatial Audio (where applicable)",2025-09-01,94968,8.57,103870,4,267,23,0.365,695,1142,35,1740.03,0.0094,16,Apple accessories pages
+Apple,Earphone,AirPods (3rd gen),"ANC, Spatial Audio (where applicable)",2025-10-01,102332,0.28,102619,4,260,51,0.271,763,939,25,21506.32,0.0154,137,Apple accessories pages
+Apple,Earphone,AirPods (3rd gen),"ANC, Spatial Audio (where applicable)",2025-11-01,102888,19.15,127258,4,274,27,0.449,946,2237,7,4541.29,0.0005,338,Apple accessories pages
+Apple,Earphone,AirPods Max,"ANC, Spatial Audio (where applicable)",2025-05-01,119419,15.51,141341,4,255,21,0.516,1238,3769,37,23538.31,0.0161,192,Apple accessories pages
+Apple,Earphone,AirPods Max,"ANC, Spatial Audio (where applicable)",2025-06-01,140197,13.26,161629,4,175,25,0.446,1251,4256,50,3274.82,0.0068,145,Apple accessories pages
+Apple,Earphone,AirPods Max,"ANC, Spatial Audio (where applicable)",2025-07-01,145066,7.28,156456,4,203,32,0.363,1309,4654,46,23954.96,0.018,5,Apple accessories pages
+Apple,Earphone,AirPods Max,"ANC, Spatial Audio (where applicable)",2025-08-01,133094,8.07,144778,4,228,24,0.562,1548,4731,23,9658.02,0.0053,202,Apple accessories pages
+Apple,Earphone,AirPods Max,"ANC, Spatial Audio (where applicable)",2025-09-01,113617,0.0,113617,4,222,17,0.5,1282,2523,66,23000.99,0.0005,423,Apple accessories pages
+Apple,Earphone,AirPods Max,"ANC, Spatial Audio (where applicable)",2025-10-01,128974,9.39,142340,4,269,65,0.451,1128,3499,67,3881.65,0.0005,207,Apple accessories pages
+Apple,Earphone,AirPods Max,"ANC, Spatial Audio (where applicable)",2025-11-01,123220,0.0,123220,4,236,24,0.413,576,6018,32,21163.59,0.0069,180,Apple accessories pages
+Apple,Charger,MagSafe Charger,USB-C / MagSafe wireless,2025-05-01,3271,0.0,3271,5,278,25,0.957,350,20,44,9325.13,0.0144,273,Apple accessories
+Apple,Charger,MagSafe Charger,USB-C / MagSafe wireless,2025-06-01,2890,2.71,2971,5,238,8,0.909,368,66,39,5715.87,0.016,278,Apple accessories
+Apple,Charger,MagSafe Charger,USB-C / MagSafe wireless,2025-07-01,3190,16.47,3819,5,258,46,0.909,327,16,37,4618.36,0.0065,276,Apple accessories
+Apple,Charger,MagSafe Charger,USB-C / MagSafe wireless,2025-08-01,2869,12.88,3293,5,289,30,1.0,364,112,37,6874.17,0.0077,55,Apple accessories
+Apple,Charger,MagSafe Charger,USB-C / MagSafe wireless,2025-09-01,3523,17.83,4287,5,262,12,0.984,247,55,37,16293.3,0.0005,299,Apple accessories
+Apple,Charger,MagSafe Charger,USB-C / MagSafe wireless,2025-10-01,2958,20.23,3708,5,259,32,0.685,237,24,21,19097.44,0.0005,153,Apple accessories
+Apple,Charger,MagSafe Charger,USB-C / MagSafe wireless,2025-11-01,3095,0.0,3095,5,264,30,0.8,884,26,18,14594.52,0.0005,86,Apple accessories
+Apple,Charger,20W USB-C Power Adapter,USB-C / MagSafe wireless,2025-05-01,2402,21.94,3077,4,243,58,0.585,848,21,39,8913.83,0.0124,118,Apple accessories
+Apple,Charger,20W USB-C Power Adapter,USB-C / MagSafe wireless,2025-06-01,1909,15.33,2255,4,137,4,0.443,727,70,47,22586.03,0.0005,215,Apple accessories
+Apple,Charger,20W USB-C Power Adapter,USB-C / MagSafe wireless,2025-07-01,2119,14.72,2485,4,184,23,0.639,665,67,18,6074.14,0.0227,220,Apple accessories
+Apple,Charger,20W USB-C Power Adapter,USB-C / MagSafe wireless,2025-08-01,2039,12.47,2329,4,278,13,0.561,613,69,7,23295.62,0.0005,157,Apple accessories
+Apple,Charger,20W USB-C Power Adapter,USB-C / MagSafe wireless,2025-09-01,2193,10.05,2438,4,218,8,0.587,695,25,36,21291.48,0.0005,258,Apple accessories
+Apple,Charger,20W USB-C Power Adapter,USB-C / MagSafe wireless,2025-10-01,2110,10.37,2354,4,133,20,0.539,707,65,32,17027.56,0.0005,94,Apple accessories
+Apple,Charger,20W USB-C Power Adapter,USB-C / MagSafe wireless,2025-11-01,2440,5.56,2584,4,213,9,0.442,740,110,63,20085.71,0.0005,408,Apple accessories
+Apple,Laptop,MacBook Air (M2),"Apple silicon, varying RAM/SSD options",2025-05-01,69822,17.49,84622,5,244,24,1.0,94,1092,10,6982.55,0.021,149,Apple MacBook product pages
+Apple,Laptop,MacBook Air (M2),"Apple silicon, varying RAM/SSD options",2025-06-01,75867,11.65,85871,5,231,8,1.0,75,394,9,4705.21,0.0228,74,Apple MacBook product pages
+Apple,Laptop,MacBook Air (M2),"Apple silicon, varying RAM/SSD options",2025-07-01,86745,9.97,96351,5,202,31,1.0,69,2519,34,4564.76,0.0137,18,Apple MacBook product pages
+Apple,Laptop,MacBook Air (M2),"Apple silicon, varying RAM/SSD options",2025-08-01,76571,12.53,87540,5,278,32,1.0,81,1255,46,8695.69,0.0005,83,Apple MacBook product pages
+Apple,Laptop,MacBook Air (M2),"Apple silicon, varying RAM/SSD options",2025-09-01,84620,11.97,96126,5,272,56,0.977,62,1575,46,13672.03,0.0005,255,Apple MacBook product pages
+Apple,Laptop,MacBook Air (M2),"Apple silicon, varying RAM/SSD options",2025-10-01,88993,1.26,90129,5,232,48,1.0,83,928,12,6416.47,0.0208,184,Apple MacBook product pages
+Apple,Laptop,MacBook Air (M2),"Apple silicon, varying RAM/SSD options",2025-11-01,83914,13.83,97382,5,302,70,0.952,307,3391,36,2707.34,0.0005,439,Apple MacBook product pages
+Apple,Laptop,MacBook Pro 14 (M3),"Apple silicon, varying RAM/SSD options",2025-05-01,103001,12.84,118175,4,135,28,0.435,440,2472,39,12593.86,0.0192,129,Apple MacBook product pages
+Apple,Laptop,MacBook Pro 14 (M3),"Apple silicon, varying RAM/SSD options",2025-06-01,114750,3.87,119370,4,189,32,0.458,368,4544,7,9043.77,0.006,214,Apple MacBook product pages
+Apple,Laptop,MacBook Pro 14 (M3),"Apple silicon, varying RAM/SSD options",2025-07-01,112795,12.08,128293,4,190,9,0.373,327,2146,31,15927.94,0.0005,257,Apple MacBook product pages
+Apple,Laptop,MacBook Pro 14 (M3),"Apple silicon, varying RAM/SSD options",2025-08-01,113715,22.02,145826,4,290,64,0.63,303,4616,7,3659.51,0.0042,140,Apple MacBook product pages
+Apple,Laptop,MacBook Pro 14 (M3),"Apple silicon, varying RAM/SSD options",2025-09-01,109729,18.07,133930,4,239,14,0.413,330,1356,47,1705.05,0.0194,9,Apple MacBook product pages
+Apple,Laptop,MacBook Pro 14 (M3),"Apple silicon, varying RAM/SSD options",2025-10-01,105206,27.2,144514,4,183,30,0.508,302,2865,16,17675.99,0.0113,179,Apple MacBook product pages
+Apple,Laptop,MacBook Pro 14 (M3),"Apple silicon, varying RAM/SSD options",2025-11-01,123581,3.98,128703,4,253,14,0.346,291,1234,40,19942.83,0.007,257,Apple MacBook product pages
+Samsung,Phone,Galaxy S25,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-05-01,24604,18.0,30005,5,237,30,1.0,616,556,69,11352.78,0.0153,124,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-06-01,23867,0.0,23867,5,247,38,1.0,622,400,38,11053.8,0.0005,129,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-07-01,27365,3.69,28413,5,299,63,1.0,701,1040,20,12941.56,0.006,431,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-08-01,25110,7.17,27049,5,220,30,1.0,741,1217,7,10523.67,0.0095,153,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-09-01,28991,5.1,30549,5,247,12,1.0,705,1012,7,7662.75,0.0188,390,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-10-01,25891,11.78,29348,5,285,65,0.98,595,1031,21,2957.48,0.0221,402,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-11-01,25410,20.03,31774,5,203,36,0.997,787,172,32,9551.2,0.0101,92,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25+,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-05-01,68234,2.52,69998,5,195,10,1.0,1283,2067,36,4140.65,0.0183,111,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25+,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-06-01,66482,0.62,66897,5,305,56,0.875,1614,369,17,5716.77,0.0051,366,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25+,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-07-01,81957,11.28,92377,5,165,16,0.898,1277,1284,42,5066.16,0.0005,534,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25+,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-08-01,71378,5.95,75894,5,224,13,1.0,1364,1750,47,4801.55,0.0027,29,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25+,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-09-01,65858,12.97,75673,5,305,62,1.0,1225,2704,23,3469.1,0.0081,92,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25+,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-10-01,66674,6.88,71600,5,383,18,0.998,1511,2301,11,4910.61,0.0048,452,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25+,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-11-01,71928,8.68,78765,5,273,42,1.0,525,1639,7,12404.34,0.0176,339,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25 Ultra,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-05-01,90281,22.68,116763,3,94,16,-0.014,1007,2206,35,13431.53,0.0039,190,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25 Ultra,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-06-01,89530,15.27,105665,3,166,5,-0.008,1067,3532,24,19586.32,0.0071,334,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25 Ultra,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-07-01,76182,12.95,87515,3,164,9,0.152,1050,2511,30,21797.25,0.0228,41,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25 Ultra,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-08-01,85166,13.87,98881,3,213,23,0.072,829,3681,24,26573.7,0.0129,120,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25 Ultra,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-09-01,86421,0.94,87241,3,140,20,0.172,887,1880,26,19965.53,0.024,115,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25 Ultra,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-10-01,82615,3.12,85276,3,78,4,0.027,1024,1944,34,14701.24,0.0005,428,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25 Ultra,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-11-01,74337,12.76,85210,3,59,12,0.122,279,790,29,22547.07,0.0044,213,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25 FE,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-05-01,69204,4.76,72663,3,164,19,-0.035,1139,889,28,16406.2,0.0115,291,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25 FE,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-06-01,76374,20.48,96044,3,102,8,-0.046,984,3757,7,16962.62,0.0091,79,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25 FE,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-07-01,70016,16.45,83801,3,160,36,0.03,868,372,13,17562.75,0.0005,32,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25 FE,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-08-01,77628,0.0,77628,3,187,7,-0.152,824,567,45,15158.36,0.0005,46,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25 FE,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-09-01,84518,7.31,91184,3,191,17,0.037,1125,862,31,18500.72,0.0084,284,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25 FE,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-10-01,84012,10.36,93722,3,170,34,-0.114,1060,3171,14,15127.35,0.0215,262,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy S25 FE,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-11-01,73161,9.37,80725,3,117,18,0.044,1364,2284,38,17579.21,0.0099,47,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy A56,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-05-01,79014,0.0,79014,4,221,39,0.383,993,3939,21,10274.78,0.0137,320,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy A56,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-06-01,66371,1.56,67423,4,168,17,0.487,1228,1559,13,21508.79,0.0287,190,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy A56,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-07-01,84231,14.21,98183,4,166,19,0.51,993,2301,31,19766.29,0.0025,338,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy A56,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-08-01,73136,10.76,81954,4,204,19,0.441,1051,2541,16,11621.93,0.0028,57,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy A56,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-09-01,65527,4.17,68378,4,277,66,0.45,1266,704,45,21104.38,0.0005,52,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy A56,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-10-01,62465,6.61,66886,4,211,11,0.356,1029,2781,40,20966.17,0.017,442,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy A56,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-11-01,82520,9.5,91182,4,301,46,0.727,923,2858,39,12607.05,0.0038,252,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy A34,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-05-01,103781,20.01,129742,3,153,23,-0.119,433,4550,28,13805.67,0.0005,124,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy A34,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-06-01,110807,10.83,124265,3,151,20,0.094,345,4089,18,25750.91,0.0048,471,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy A34,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-07-01,107262,14.56,125541,3,243,43,-0.219,421,1842,34,11394.12,0.0023,44,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy A34,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-08-01,118755,0.0,118755,3,255,30,-0.056,373,1106,28,19208.68,0.021,83,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy A34,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-09-01,93388,0.0,93388,3,214,16,-0.067,445,2218,19,13613.05,0.0272,67,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy A34,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-10-01,120912,24.06,159220,3,129,6,0.091,399,3963,19,15240.27,0.0144,301,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy A34,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-11-01,96153,10.72,107698,3,141,21,-0.098,1171,720,27,9122.59,0.0113,55,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy Z Fold7,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-05-01,117421,0.0,117421,3,140,18,0.155,680,2653,40,12566.75,0.0039,182,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy Z Fold7,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-06-01,106151,22.22,136476,3,212,24,-0.043,764,2515,63,13515.16,0.0096,189,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy Z Fold7,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-07-01,118651,22.98,154052,3,223,22,0.171,644,3171,45,24379.38,0.0227,459,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy Z Fold7,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-08-01,107101,0.0,107101,3,126,11,-0.083,590,3102,27,14930.34,0.028,100,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy Z Fold7,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-09-01,97590,20.16,122232,3,170,13,0.109,610,2040,18,4059.0,0.0048,229,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy Z Fold7,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-10-01,99351,11.0,111630,3,196,36,0.163,640,1410,27,2114.04,0.0207,277,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy Z Fold7,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-11-01,119407,10.8,133864,3,239,55,-0.107,283,2530,19,15343.54,0.0107,112,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy Z Flip7,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-05-01,139653,17.79,169873,5,282,64,1.0,750,1784,15,98.34,0.0192,44,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy Z Flip7,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-06-01,140819,3.86,146473,5,268,40,0.993,707,6782,9,19855.95,0.0005,387,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy Z Flip7,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-07-01,140941,20.0,176176,5,266,42,1.0,631,6473,42,18455.58,0.0005,22,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy Z Flip7,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-08-01,130125,2.99,134136,5,262,52,1.0,669,5979,41,8557.21,0.0099,352,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy Z Flip7,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-09-01,139476,7.05,150055,5,273,46,1.0,721,6358,39,5663.98,0.0161,49,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy Z Flip7,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-10-01,122806,9.46,135637,5,239,41,0.876,621,5862,42,7934.39,0.0025,126,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy Z Flip7,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-11-01,116685,21.0,147703,5,335,24,1.0,1649,1954,15,17610.83,0.0208,178,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy Z Flip7 FE,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-05-01,30625,0.0,30625,5,253,29,1.0,1447,1192,31,16727.47,0.0096,293,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy Z Flip7 FE,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-06-01,36959,5.75,39214,5,184,20,1.0,1196,202,31,9329.77,0.0015,112,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy Z Flip7 FE,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-07-01,38712,4.22,40418,5,319,57,0.895,1280,1034,50,16587.29,0.0108,222,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy Z Flip7 FE,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-08-01,34255,9.07,37672,5,257,57,0.875,1384,1160,45,12105.4,0.0005,61,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy Z Flip7 FE,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-09-01,39982,11.01,44929,5,268,9,0.902,1343,945,42,18051.72,0.0023,185,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy Z Flip7 FE,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-10-01,35328,22.44,45549,5,274,19,0.951,1425,1724,27,676.47,0.0125,25,Samsung official pages (samsung.com)
+Samsung,Phone,Galaxy Z Flip7 FE,"Exynos/Snapdragon variants, AMOLED/AMOLED+ displays",2025-11-01,34069,17.01,41052,5,271,48,0.92,1533,382,17,17000.61,0.0191,78,Samsung official pages (samsung.com)
+Samsung,Tablet,Galaxy Tab S9,Android tablet with S Pen on some models,2025-05-01,100933,5.09,106346,3,162,22,0.019,313,2676,30,6767.17,0.0082,563,Samsung tablets pages
+Samsung,Tablet,Galaxy Tab S9,Android tablet with S Pen on some models,2025-06-01,107424,3.09,110849,3,113,11,0.122,264,697,62,15704.02,0.0102,522,Samsung tablets pages
+Samsung,Tablet,Galaxy Tab S9,Android tablet with S Pen on some models,2025-07-01,104406,8.64,114280,3,148,32,-0.059,284,4956,53,23825.64,0.0012,173,Samsung tablets pages
+Samsung,Tablet,Galaxy Tab S9,Android tablet with S Pen on some models,2025-08-01,118851,3.07,122615,3,122,7,-0.077,284,5410,34,7035.97,0.0119,114,Samsung tablets pages
+Samsung,Tablet,Galaxy Tab S9,Android tablet with S Pen on some models,2025-09-01,99721,4.01,103887,3,170,37,0.244,317,3507,15,18873.32,0.0096,241,Samsung tablets pages
+Samsung,Tablet,Galaxy Tab S9,Android tablet with S Pen on some models,2025-10-01,121674,7.12,131001,3,163,14,0.196,342,1920,41,22919.63,0.0138,220,Samsung tablets pages
+Samsung,Tablet,Galaxy Tab S9,Android tablet with S Pen on some models,2025-11-01,97923,23.94,128744,3,178,23,0.126,216,2013,7,24661.36,0.0077,102,Samsung tablets pages
+Samsung,Tablet,Galaxy Tab S9 FE,Android tablet with S Pen on some models,2025-05-01,105871,5.32,111820,5,290,19,0.802,365,2626,18,9013.09,0.0061,675,Samsung tablets pages
+Samsung,Tablet,Galaxy Tab S9 FE,Android tablet with S Pen on some models,2025-06-01,87466,14.54,102347,5,263,9,0.868,407,1804,15,18501.1,0.0005,335,Samsung tablets pages
+Samsung,Tablet,Galaxy Tab S9 FE,Android tablet with S Pen on some models,2025-07-01,103680,7.34,111893,5,265,28,1.0,309,3808,24,18472.16,0.0199,307,Samsung tablets pages
+Samsung,Tablet,Galaxy Tab S9 FE,Android tablet with S Pen on some models,2025-08-01,83216,9.61,92063,5,273,38,0.844,361,3918,28,18303.41,0.002,157,Samsung tablets pages
+Samsung,Tablet,Galaxy Tab S9 FE,Android tablet with S Pen on some models,2025-09-01,102413,13.25,118055,5,256,10,1.0,320,2810,27,15085.17,0.0152,434,Samsung tablets pages
+Samsung,Tablet,Galaxy Tab S9 FE,Android tablet with S Pen on some models,2025-10-01,87977,13.59,101813,5,252,16,1.0,239,890,27,8349.52,0.0094,125,Samsung tablets pages
+Samsung,Tablet,Galaxy Tab S9 FE,Android tablet with S Pen on some models,2025-11-01,100773,1.52,102328,5,313,57,1.0,153,555,38,7166.08,0.0186,175,Samsung tablets pages
+Samsung,Tablet,Galaxy Tab A9,Android tablet with S Pen on some models,2025-05-01,142528,0.8,143677,4,173,22,0.54,266,1722,14,4705.59,0.0088,78,Samsung tablets pages
+Samsung,Tablet,Galaxy Tab A9,Android tablet with S Pen on some models,2025-06-01,173758,15.03,204493,4,191,36,0.645,329,5764,26,9433.83,0.0043,21,Samsung tablets pages
+Samsung,Tablet,Galaxy Tab A9,Android tablet with S Pen on some models,2025-07-01,155277,17.01,187103,4,190,30,0.416,262,5469,31,6266.79,0.0005,128,Samsung tablets pages
+Samsung,Tablet,Galaxy Tab A9,Android tablet with S Pen on some models,2025-08-01,164546,9.17,181158,4,141,8,0.452,331,4711,28,16300.33,0.0034,224,Samsung tablets pages
+Samsung,Tablet,Galaxy Tab A9,Android tablet with S Pen on some models,2025-09-01,141000,11.2,158784,4,157,7,0.521,374,3604,58,14205.9,0.028,24,Samsung tablets pages
+Samsung,Tablet,Galaxy Tab A9,Android tablet with S Pen on some models,2025-10-01,165253,23.76,216754,4,194,12,0.23,359,8004,19,10716.22,0.0101,260,Samsung tablets pages
+Samsung,Tablet,Galaxy Tab A9,Android tablet with S Pen on some models,2025-11-01,166003,11.14,186814,4,160,8,0.344,126,5230,27,15793.72,0.0148,403,Samsung tablets pages
+Samsung,Earphone,Galaxy Buds 3,"TWS, ANC on Pro models",2025-05-01,126184,4.98,132797,3,191,18,0.102,408,5954,16,19484.66,0.0145,77,Samsung accessories
+Samsung,Earphone,Galaxy Buds 3,"TWS, ANC on Pro models",2025-06-01,144212,20.62,181673,3,192,5,-0.072,570,4764,22,26071.95,0.0005,42,Samsung accessories
+Samsung,Earphone,Galaxy Buds 3,"TWS, ANC on Pro models",2025-07-01,145291,0.0,145291,3,228,23,0.094,318,1026,31,6827.42,0.0005,57,Samsung accessories
+Samsung,Earphone,Galaxy Buds 3,"TWS, ANC on Pro models",2025-08-01,112350,12.39,128239,3,216,28,-0.072,375,3027,25,12337.19,0.011,44,Samsung accessories
+Samsung,Earphone,Galaxy Buds 3,"TWS, ANC on Pro models",2025-09-01,148224,21.58,189013,3,116,26,0.123,411,5527,42,11497.08,0.0005,136,Samsung accessories
+Samsung,Earphone,Galaxy Buds 3,"TWS, ANC on Pro models",2025-10-01,111987,4.49,117252,3,219,46,0.023,430,4129,12,7731.52,0.0254,177,Samsung accessories
+Samsung,Earphone,Galaxy Buds 3,"TWS, ANC on Pro models",2025-11-01,136455,1.33,138294,3,247,54,0.076,1143,5589,31,16856.62,0.0074,100,Samsung accessories
+Samsung,Earphone,Galaxy Buds Live,"TWS, ANC on Pro models",2025-05-01,103266,11.3,116422,4,204,13,0.503,372,784,32,6211.87,0.007,563,Samsung accessories
+Samsung,Earphone,Galaxy Buds Live,"TWS, ANC on Pro models",2025-06-01,85060,10.75,95305,4,195,16,0.49,376,1234,14,12073.32,0.0191,129,Samsung accessories
+Samsung,Earphone,Galaxy Buds Live,"TWS, ANC on Pro models",2025-07-01,111556,7.88,121099,4,171,31,0.628,495,4831,35,23116.94,0.0126,253,Samsung accessories
+Samsung,Earphone,Galaxy Buds Live,"TWS, ANC on Pro models",2025-08-01,106058,8.44,115834,4,224,49,0.396,415,1598,27,2112.68,0.007,112,Samsung accessories
+Samsung,Earphone,Galaxy Buds Live,"TWS, ANC on Pro models",2025-09-01,106612,25.01,142168,4,224,21,0.306,476,2143,38,6033.77,0.0113,33,Samsung accessories
+Samsung,Earphone,Galaxy Buds Live,"TWS, ANC on Pro models",2025-10-01,112571,12.32,128388,4,302,20,0.517,425,3215,43,16083.67,0.0158,134,Samsung accessories
+Samsung,Earphone,Galaxy Buds Live,"TWS, ANC on Pro models",2025-11-01,89832,9.92,99725,4,206,43,0.497,397,2368,23,2011.39,0.0037,134,Samsung accessories
+Samsung,Earphone,Galaxy Buds FE,"TWS, ANC on Pro models",2025-05-01,68667,9.19,75616,3,170,33,0.033,487,1248,36,26520.67,0.01,3,Samsung accessories
+Samsung,Earphone,Galaxy Buds FE,"TWS, ANC on Pro models",2025-06-01,66180,24.32,87447,3,181,8,-0.124,351,2572,36,2491.3,0.0005,128,Samsung accessories
+Samsung,Earphone,Galaxy Buds FE,"TWS, ANC on Pro models",2025-07-01,54220,19.17,67079,3,233,36,-0.209,411,332,48,6358.35,0.0032,51,Samsung accessories
+Samsung,Earphone,Galaxy Buds FE,"TWS, ANC on Pro models",2025-08-01,55445,14.48,64833,3,146,26,-0.005,340,1528,54,13632.45,0.002,174,Samsung accessories
+Samsung,Earphone,Galaxy Buds FE,"TWS, ANC on Pro models",2025-09-01,57089,9.49,63075,3,188,30,0.047,368,2844,14,10518.45,0.0157,204,Samsung accessories
+Samsung,Earphone,Galaxy Buds FE,"TWS, ANC on Pro models",2025-10-01,57048,9.94,63344,3,223,7,0.041,315,1315,32,23401.35,0.0032,594,Samsung accessories
+Samsung,Earphone,Galaxy Buds FE,"TWS, ANC on Pro models",2025-11-01,71048,12.45,81151,3,154,26,0.012,780,2485,62,5396.77,0.0223,252,Samsung accessories
+Samsung,Charger,45W PD Charger,"PD fast charging, USB-C",2025-05-01,2806,7.19,3023,3,168,5,-0.099,327,57,34,5045.53,0.0045,374,Samsung accessories
+Samsung,Charger,45W PD Charger,"PD fast charging, USB-C",2025-06-01,2518,0.0,2518,3,160,25,0.076,229,57,41,10022.28,0.0125,163,Samsung accessories
+Samsung,Charger,45W PD Charger,"PD fast charging, USB-C",2025-07-01,2795,21.96,3581,3,73,11,-0.16,243,36,31,17669.1,0.0015,752,Samsung accessories
+Samsung,Charger,45W PD Charger,"PD fast charging, USB-C",2025-08-01,2445,16.61,2932,3,195,11,-0.111,250,59,42,7657.91,0.0033,252,Samsung accessories
+Samsung,Charger,45W PD Charger,"PD fast charging, USB-C",2025-09-01,2451,19.18,3033,3,147,7,-0.074,287,86,27,27106.32,0.0116,515,Samsung accessories
+Samsung,Charger,45W PD Charger,"PD fast charging, USB-C",2025-10-01,2478,15.76,2942,3,196,25,0.071,264,60,19,16808.34,0.0145,510,Samsung accessories
+Samsung,Charger,45W PD Charger,"PD fast charging, USB-C",2025-11-01,2497,0.0,2497,3,247,54,-0.042,103,31,25,13728.13,0.0095,37,Samsung accessories
+Samsung,Charger,25W Fast Charger,"PD fast charging, USB-C",2025-05-01,2923,12.58,3344,4,190,32,0.455,214,45,45,12835.44,0.0096,377,Samsung accessories
+Samsung,Charger,25W Fast Charger,"PD fast charging, USB-C",2025-06-01,2923,14.9,3435,4,241,50,0.627,205,145,25,4421.13,0.0005,84,Samsung accessories
+Samsung,Charger,25W Fast Charger,"PD fast charging, USB-C",2025-07-01,2858,14.34,3336,4,212,49,0.536,202,62,37,20076.78,0.018,48,Samsung accessories
+Samsung,Charger,25W Fast Charger,"PD fast charging, USB-C",2025-08-01,2711,9.59,2999,4,160,24,0.507,169,43,9,16859.33,0.0005,399,Samsung accessories
+Samsung,Charger,25W Fast Charger,"PD fast charging, USB-C",2025-09-01,2270,0.0,2270,4,204,48,0.492,171,15,13,9452.18,0.0142,698,Samsung accessories
+Samsung,Charger,25W Fast Charger,"PD fast charging, USB-C",2025-10-01,2847,9.16,3134,4,167,14,0.428,221,58,41,13635.2,0.0053,73,Samsung accessories
+Samsung,Charger,25W Fast Charger,"PD fast charging, USB-C",2025-11-01,2839,0.0,2839,4,240,42,0.396,370,126,27,10009.93,0.0094,411,Samsung accessories
+Samsung,Laptop,Galaxy Book3 Pro,"Intel/AMD options, thin-and-light",2025-05-01,218637,13.59,253023,5,225,12,1.0,167,10107,35,11293.65,0.004,180,Samsung laptops pages
+Samsung,Laptop,Galaxy Book3 Pro,"Intel/AMD options, thin-and-light",2025-06-01,189984,5.54,201126,5,218,42,1.0,122,4663,37,8241.86,0.0206,532,Samsung laptops pages
+Samsung,Laptop,Galaxy Book3 Pro,"Intel/AMD options, thin-and-light",2025-07-01,183929,0.76,185338,5,271,33,1.0,151,6824,32,17413.27,0.0117,207,Samsung laptops pages
+Samsung,Laptop,Galaxy Book3 Pro,"Intel/AMD options, thin-and-light",2025-08-01,193041,0.0,193041,5,306,17,1.0,108,2865,41,19986.18,0.0175,41,Samsung laptops pages
+Samsung,Laptop,Galaxy Book3 Pro,"Intel/AMD options, thin-and-light",2025-09-01,186550,0.0,186550,5,203,37,0.844,127,4868,20,10699.15,0.0299,60,Samsung laptops pages
+Samsung,Laptop,Galaxy Book3 Pro,"Intel/AMD options, thin-and-light",2025-10-01,182402,5.27,192549,5,269,34,0.847,135,1792,64,7731.15,0.0317,605,Samsung laptops pages
+Samsung,Laptop,Galaxy Book3 Pro,"Intel/AMD options, thin-and-light",2025-11-01,173526,10.31,193473,5,292,28,0.916,51,8566,34,1781.69,0.003,129,Samsung laptops pages
+Samsung,Laptop,Galaxy Book4,"Intel/AMD options, thin-and-light",2025-05-01,69753,11.83,79112,4,186,36,0.582,80,1198,23,871.86,0.0223,91,Samsung laptops pages
+Samsung,Laptop,Galaxy Book4,"Intel/AMD options, thin-and-light",2025-06-01,71022,2.48,72828,4,126,15,0.513,58,3424,31,16467.34,0.0005,149,Samsung laptops pages
+Samsung,Laptop,Galaxy Book4,"Intel/AMD options, thin-and-light",2025-07-01,73310,2.6,75267,4,254,49,0.474,67,1097,19,19536.37,0.0009,18,Samsung laptops pages
+Samsung,Laptop,Galaxy Book4,"Intel/AMD options, thin-and-light",2025-08-01,68659,14.03,79864,4,153,26,0.468,92,3424,10,23649.9,0.013,161,Samsung laptops pages
+Samsung,Laptop,Galaxy Book4,"Intel/AMD options, thin-and-light",2025-09-01,57066,0.0,57066,4,263,62,0.657,79,1126,29,20937.61,0.0275,233,Samsung laptops pages
+Samsung,Laptop,Galaxy Book4,"Intel/AMD options, thin-and-light",2025-10-01,70111,12.12,79780,4,274,53,0.556,66,1699,21,22481.67,0.0159,193,Samsung laptops pages
+Samsung,Laptop,Galaxy Book4,"Intel/AMD options, thin-and-light",2025-11-01,67402,25.28,90206,4,215,52,0.271,97,2100,25,9040.84,0.0251,450,Samsung laptops pages
+Vivo,Phone,X200 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-05-01,27244,8.73,29850,3,119,12,0.009,492,447,23,15962.34,0.0188,389,vivo official product listings
+Vivo,Phone,X200 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-06-01,28936,6.78,31041,3,195,47,-0.041,456,1003,57,19915.73,0.0076,177,vivo official product listings
+Vivo,Phone,X200 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-07-01,27279,6.16,29070,3,174,20,0.054,485,1008,40,25744.04,0.0386,38,vivo official product listings
+Vivo,Phone,X200 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-08-01,28159,3.91,29305,3,145,11,0.002,574,1079,35,5307.61,0.0179,19,vivo official product listings
+Vivo,Phone,X200 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-09-01,22720,13.29,26202,3,171,29,0.235,533,931,19,11536.34,0.0135,69,vivo official product listings
+Vivo,Phone,X200 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-10-01,26555,3.76,27592,3,166,39,-0.149,443,395,31,15004.72,0.0121,267,vivo official product listings
+Vivo,Phone,X200 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-11-01,27811,0.0,27811,3,195,24,-0.01,438,181,25,15693.35,0.0071,65,vivo official product listings
+Vivo,Phone,X200,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-05-01,89891,0.0,89891,3,144,35,0.01,264,3289,12,10765.26,0.0012,56,vivo official product listings
+Vivo,Phone,X200,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-06-01,86153,11.51,97359,3,175,27,-0.012,288,2810,32,15852.56,0.0245,2,vivo official product listings
+Vivo,Phone,X200,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-07-01,72090,11.98,81902,3,144,24,0.209,297,2118,7,20879.26,0.0005,144,vivo official product listings
+Vivo,Phone,X200,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-08-01,85900,6.01,91393,3,102,22,-0.068,231,3899,43,2926.64,0.0101,144,vivo official product listings
+Vivo,Phone,X200,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-09-01,89913,18.49,110309,3,129,29,-0.172,237,2045,12,10745.5,0.0098,531,vivo official product listings
+Vivo,Phone,X200,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-10-01,83119,21.94,106481,3,209,48,-0.047,350,3528,18,17871.06,0.0057,111,vivo official product listings
+Vivo,Phone,X200,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-11-01,70398,21.0,89111,3,141,12,-0.141,282,1046,21,27826.15,0.0289,137,vivo official product listings
+Vivo,Phone,X100 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-05-01,141809,2.18,144969,5,202,15,1.0,400,5193,18,26.29,0.0105,162,vivo official product listings
+Vivo,Phone,X100 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-06-01,147419,0.0,147419,5,255,37,0.863,341,4401,40,19434.92,0.0103,139,vivo official product listings
+Vivo,Phone,X100 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-07-01,132554,14.07,154258,5,251,32,1.0,357,1868,22,6670.57,0.0096,170,vivo official product listings
+Vivo,Phone,X100 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-08-01,137322,4.55,143868,5,286,35,0.911,312,1875,27,5002.28,0.0211,183,vivo official product listings
+Vivo,Phone,X100 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-09-01,132278,11.42,149332,5,276,20,0.977,419,6534,7,14766.0,0.015,237,vivo official product listings
+Vivo,Phone,X100 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-10-01,123905,3.77,128759,5,188,18,1.0,378,2763,47,12768.19,0.0161,418,vivo official product listings
+Vivo,Phone,X100 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-11-01,157880,3.92,164321,5,294,26,1.0,523,4104,27,12367.22,0.0166,183,vivo official product listings
+Vivo,Phone,X100,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-05-01,108188,11.57,122343,5,280,32,1.0,478,2504,29,7095.85,0.0145,12,vivo official product listings
+Vivo,Phone,X100,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-06-01,115621,13.99,134427,5,234,32,1.0,410,3707,23,2276.05,0.0005,27,vivo official product listings
+Vivo,Phone,X100,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-07-01,144919,15.37,171238,5,274,16,1.0,457,6821,46,15303.21,0.0133,15,vivo official product listings
+Vivo,Phone,X100,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-08-01,124908,6.69,133863,5,334,40,1.0,468,4783,7,9875.52,0.0005,64,vivo official product listings
+Vivo,Phone,X100,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-09-01,136511,8.02,148414,5,272,63,0.963,442,2464,10,13256.18,0.0023,8,vivo official product listings
+Vivo,Phone,X100,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-10-01,137124,12.74,157144,5,224,45,0.837,336,1485,33,19920.68,0.0005,187,vivo official product listings
+Vivo,Phone,X100,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-11-01,110599,19.52,137424,5,332,28,0.996,223,1526,33,6510.63,0.0032,537,vivo official product listings
+Vivo,Phone,V29 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-05-01,64353,1.49,65326,3,185,30,-0.113,294,1584,18,6257.87,0.0184,133,vivo official product listings
+Vivo,Phone,V29 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-06-01,61106,17.51,74077,3,180,20,0.11,295,1628,7,12157.1,0.0075,108,vivo official product listings
+Vivo,Phone,V29 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-07-01,58897,0.0,58897,3,158,27,-0.046,281,1600,7,9006.68,0.0132,173,vivo official product listings
+Vivo,Phone,V29 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-08-01,58656,15.75,69621,3,181,37,0.127,301,1121,27,4617.43,0.0054,309,vivo official product listings
+Vivo,Phone,V29 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-09-01,57830,21.05,73249,3,169,15,0.111,240,2085,20,3014.79,0.0343,189,vivo official product listings
+Vivo,Phone,V29 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-10-01,57293,11.72,64899,3,216,10,0.12,266,2485,11,9649.99,0.0082,316,vivo official product listings
+Vivo,Phone,V29 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-11-01,51588,19.75,64284,3,175,36,-0.026,743,2027,36,12711.17,0.0071,17,vivo official product listings
+Vivo,Phone,V29,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-05-01,30956,1.24,31345,5,269,33,0.951,295,1413,30,9727.48,0.0005,212,vivo official product listings
+Vivo,Phone,V29,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-06-01,36478,13.24,42045,5,361,23,1.0,349,1469,32,9190.83,0.0064,223,vivo official product listings
+Vivo,Phone,V29,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-07-01,33627,15.61,39847,5,282,39,1.0,288,1013,52,14928.46,0.0097,39,vivo official product listings
+Vivo,Phone,V29,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-08-01,32473,13.24,37429,5,220,44,1.0,301,1374,22,16106.43,0.0213,371,vivo official product listings
+Vivo,Phone,V29,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-09-01,37762,10.32,42107,5,280,41,0.872,332,482,44,5024.69,0.0089,71,vivo official product listings
+Vivo,Phone,V29,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-10-01,29928,6.63,32053,5,430,33,1.0,297,1101,7,16925.01,0.0184,17,vivo official product listings
+Vivo,Phone,V29,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-11-01,37303,4.15,38918,5,212,26,0.971,238,863,55,5022.16,0.0098,353,vivo official product listings
+Vivo,Phone,Y400,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-05-01,128646,12.86,147631,5,279,24,1.0,413,4774,13,17710.01,0.0005,168,vivo official product listings
+Vivo,Phone,Y400,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-06-01,139269,8.66,152473,5,273,37,1.0,416,6488,25,13429.48,0.0294,202,vivo official product listings
+Vivo,Phone,Y400,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-07-01,130436,8.05,141855,5,193,6,0.904,489,4216,54,1799.68,0.009,347,vivo official product listings
+Vivo,Phone,Y400,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-08-01,133311,8.24,145282,5,324,54,1.0,459,4057,26,16696.39,0.0173,5,vivo official product listings
+Vivo,Phone,Y400,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-09-01,113282,1.77,115323,5,326,71,0.861,456,1265,38,4042.37,0.0092,104,vivo official product listings
+Vivo,Phone,Y400,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-10-01,103731,6.19,110576,5,324,74,1.0,462,4846,20,5855.75,0.0005,75,vivo official product listings
+Vivo,Phone,Y400,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-11-01,106249,5.57,112516,5,225,15,0.962,681,2523,34,14764.92,0.0343,159,vivo official product listings
+Vivo,Phone,Y31 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-05-01,81301,14.35,94922,4,240,14,0.488,607,575,43,5840.04,0.0131,8,vivo official product listings
+Vivo,Phone,Y31 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-06-01,76964,15.18,90738,4,163,33,0.59,711,2549,7,22069.62,0.0005,213,vivo official product listings
+Vivo,Phone,Y31 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-07-01,81746,8.85,89683,4,192,14,0.284,740,696,33,18989.1,0.0045,121,vivo official product listings
+Vivo,Phone,Y31 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-08-01,70723,18.91,87215,4,258,44,0.616,722,959,30,8440.79,0.0314,217,vivo official product listings
+Vivo,Phone,Y31 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-09-01,67221,23.46,87825,4,180,31,0.556,625,1883,26,1842.17,0.0225,409,vivo official product listings
+Vivo,Phone,Y31 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-10-01,70830,6.28,75576,4,131,10,0.444,744,3031,27,10473.69,0.0009,297,vivo official product listings
+Vivo,Phone,Y31 Pro,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-11-01,82926,8.46,90590,4,258,32,0.378,622,751,27,10487.91,0.0005,357,vivo official product listings
+Vivo,Phone,Y100,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-05-01,115289,0.0,115289,5,202,32,1.0,348,5078,43,17704.03,0.004,614,vivo official product listings
+Vivo,Phone,Y100,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-06-01,123672,15.96,147158,5,281,39,1.0,380,860,19,17364.36,0.0135,63,vivo official product listings
+Vivo,Phone,Y100,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-07-01,122852,11.4,138659,5,248,11,0.851,393,3447,9,7669.71,0.0041,34,vivo official product listings
+Vivo,Phone,Y100,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-08-01,130828,13.8,151773,5,263,31,0.988,347,2719,7,12037.7,0.0044,37,vivo official product listings
+Vivo,Phone,Y100,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-09-01,125167,10.58,139977,5,238,58,0.892,406,2170,42,11313.23,0.0225,46,vivo official product listings
+Vivo,Phone,Y100,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-10-01,101627,13.83,117938,5,260,55,1.0,327,3876,29,1936.1,0.0131,127,vivo official product listings
+Vivo,Phone,Y100,"Varying SoC (Snapdragon/Dimensity), AMOLED/LTPS",2025-11-01,128341,13.09,147671,5,243,22,0.851,537,1110,19,16294.9,0.0234,66,vivo official product listings
+Vivo,Earphone,vivo Buds 3 Pro,"TWS, ~20-50hr with case",2025-05-01,31584,4.26,32989,3,195,24,0.104,563,861,40,1505.92,0.0048,121,vivo accessories pages
+Vivo,Earphone,vivo Buds 3 Pro,"TWS, ~20-50hr with case",2025-06-01,40599,1.74,41318,3,198,37,0.245,750,1184,8,25698.51,0.0005,52,vivo accessories pages
+Vivo,Earphone,vivo Buds 3 Pro,"TWS, ~20-50hr with case",2025-07-01,39824,3.99,41479,3,120,27,-0.179,665,1608,16,21609.1,0.0159,113,vivo accessories pages
+Vivo,Earphone,vivo Buds 3 Pro,"TWS, ~20-50hr with case",2025-08-01,41830,8.09,45512,3,138,21,-0.118,702,2025,38,3015.97,0.015,26,vivo accessories pages
+Vivo,Earphone,vivo Buds 3 Pro,"TWS, ~20-50hr with case",2025-09-01,35229,5.44,37256,3,256,24,-0.022,738,513,18,14097.31,0.0101,302,vivo accessories pages
+Vivo,Earphone,vivo Buds 3 Pro,"TWS, ~20-50hr with case",2025-10-01,34444,4.63,36116,3,151,14,0.011,586,943,39,9734.05,0.0193,8,vivo accessories pages
+Vivo,Earphone,vivo Buds 3 Pro,"TWS, ~20-50hr with case",2025-11-01,33214,0.0,33214,3,160,7,0.034,678,683,10,12513.86,0.025,12,vivo accessories pages
+Vivo,Earphone,vivo TWS Neo,"TWS, ~20-50hr with case",2025-05-01,141108,3.29,145908,3,115,9,0.215,225,6701,24,8492.01,0.0098,117,vivo accessories pages
+Vivo,Earphone,vivo TWS Neo,"TWS, ~20-50hr with case",2025-06-01,136323,16.18,162638,3,37,8,-0.102,174,1981,41,11943.72,0.0005,139,vivo accessories pages
+Vivo,Earphone,vivo TWS Neo,"TWS, ~20-50hr with case",2025-07-01,142665,23.27,185931,3,205,20,0.145,187,2942,49,5841.23,0.0102,45,vivo accessories pages
+Vivo,Earphone,vivo TWS Neo,"TWS, ~20-50hr with case",2025-08-01,124700,9.43,137684,3,101,14,0.103,183,3426,21,21258.56,0.0232,4,vivo accessories pages
+Vivo,Earphone,vivo TWS Neo,"TWS, ~20-50hr with case",2025-09-01,119388,11.19,134431,3,185,26,-0.093,195,4409,45,13650.46,0.0148,100,vivo accessories pages
+Vivo,Earphone,vivo TWS Neo,"TWS, ~20-50hr with case",2025-10-01,144243,3.19,148996,3,168,34,0.14,190,6804,20,27646.29,0.023,43,vivo accessories pages
+Vivo,Earphone,vivo TWS Neo,"TWS, ~20-50hr with case",2025-11-01,122157,19.16,151110,3,151,8,-0.027,289,1152,32,15948.07,0.0204,96,vivo accessories pages
+Vivo,Earphone,vivo Buds Air 3,"TWS, ~20-50hr with case",2025-05-01,26746,7.75,28993,4,201,46,0.662,144,956,36,9187.49,0.0214,419,vivo accessories pages
+Vivo,Earphone,vivo Buds Air 3,"TWS, ~20-50hr with case",2025-06-01,26062,3.6,27035,4,190,40,0.78,153,315,36,4453.6,0.0005,200,vivo accessories pages
+Vivo,Earphone,vivo Buds Air 3,"TWS, ~20-50hr with case",2025-07-01,26465,0.0,26465,4,228,47,0.591,154,486,42,14428.56,0.0158,221,vivo accessories pages
+Vivo,Earphone,vivo Buds Air 3,"TWS, ~20-50hr with case",2025-08-01,28592,2.51,29328,4,168,13,0.394,161,968,25,8998.04,0.0136,51,vivo accessories pages
+Vivo,Earphone,vivo Buds Air 3,"TWS, ~20-50hr with case",2025-09-01,29002,0.0,29002,4,216,53,0.297,167,913,11,18995.53,0.0086,1,vivo accessories pages
+Vivo,Earphone,vivo Buds Air 3,"TWS, ~20-50hr with case",2025-10-01,27295,18.1,33327,4,171,16,0.424,172,246,7,21826.14,0.0005,92,vivo accessories pages
+Vivo,Earphone,vivo Buds Air 3,"TWS, ~20-50hr with case",2025-11-01,23835,13.33,27501,4,243,34,0.571,411,151,18,19792.49,0.0104,162,vivo accessories pages
+Vivo,Earphone,vivo Buds 2,"TWS, ~20-50hr with case",2025-05-01,45373,25.95,61273,4,165,8,0.458,548,377,41,10812.87,0.0137,102,vivo accessories pages
+Vivo,Earphone,vivo Buds 2,"TWS, ~20-50hr with case",2025-06-01,43535,16.56,52175,4,172,19,0.707,533,972,25,12477.36,0.0045,264,vivo accessories pages
+Vivo,Earphone,vivo Buds 2,"TWS, ~20-50hr with case",2025-07-01,38697,6.72,41485,4,196,17,0.391,570,874,15,416.19,0.0005,35,vivo accessories pages
+Vivo,Earphone,vivo Buds 2,"TWS, ~20-50hr with case",2025-08-01,46733,11.77,52967,4,270,63,0.448,565,1386,12,10528.51,0.011,205,vivo accessories pages
+Vivo,Earphone,vivo Buds 2,"TWS, ~20-50hr with case",2025-09-01,43191,15.82,51308,4,174,43,0.705,513,1339,43,10654.39,0.0108,267,vivo accessories pages
+Vivo,Earphone,vivo Buds 2,"TWS, ~20-50hr with case",2025-10-01,50470,7.95,54829,4,234,20,0.476,497,336,7,23709.57,0.0041,626,vivo accessories pages
+Vivo,Earphone,vivo Buds 2,"TWS, ~20-50hr with case",2025-11-01,49418,19.96,61742,4,238,37,0.423,541,1505,37,5154.28,0.0005,169,vivo accessories pages
+Vivo,Charger,120W FlashCharge adapter,"High wattage fast chargers, USB-C",2025-05-01,3513,0.4,3527,4,194,33,0.416,360,49,18,14922.93,0.0184,195,vivo accessories
+Vivo,Charger,120W FlashCharge adapter,"High wattage fast chargers, USB-C",2025-06-01,3988,5.98,4242,4,216,43,0.716,418,41,20,3214.04,0.0122,161,vivo accessories
+Vivo,Charger,120W FlashCharge adapter,"High wattage fast chargers, USB-C",2025-07-01,3668,2.48,3761,4,241,59,0.355,335,95,23,10030.77,0.0076,176,vivo accessories
+Vivo,Charger,120W FlashCharge adapter,"High wattage fast chargers, USB-C",2025-08-01,4030,9.93,4474,4,199,44,0.756,415,113,21,12884.31,0.0005,151,vivo accessories
+Vivo,Charger,120W FlashCharge adapter,"High wattage fast chargers, USB-C",2025-09-01,4060,2.62,4169,4,254,26,0.455,286,69,7,23322.17,0.0262,139,vivo accessories
+Vivo,Charger,120W FlashCharge adapter,"High wattage fast chargers, USB-C",2025-10-01,3843,15.25,4535,4,159,31,0.541,368,28,40,15214.25,0.0051,88,vivo accessories
+Vivo,Charger,120W FlashCharge adapter,"High wattage fast chargers, USB-C",2025-11-01,3959,9.96,4397,4,259,64,0.586,205,190,26,23103.06,0.0039,262,vivo accessories
+Vivo,Charger,65W PD charger,"High wattage fast chargers, USB-C",2025-05-01,1471,9.68,1629,4,212,42,0.463,345,46,31,8973.6,0.0055,74,vivo accessories
+Vivo,Charger,65W PD charger,"High wattage fast chargers, USB-C",2025-06-01,1455,6.18,1551,4,148,18,0.435,303,26,28,22992.76,0.0005,181,vivo accessories
+Vivo,Charger,65W PD charger,"High wattage fast chargers, USB-C",2025-07-01,1369,0.0,1369,4,124,25,0.702,328,54,8,10146.3,0.0005,66,vivo accessories
+Vivo,Charger,65W PD charger,"High wattage fast chargers, USB-C",2025-08-01,1431,30.45,2058,4,213,7,0.416,373,50,42,20512.44,0.0101,104,vivo accessories
+Vivo,Charger,65W PD charger,"High wattage fast chargers, USB-C",2025-09-01,1472,23.41,1922,4,176,27,0.645,326,10,28,21621.18,0.0193,311,vivo accessories
+Vivo,Charger,65W PD charger,"High wattage fast chargers, USB-C",2025-10-01,1435,14.4,1676,4,174,32,0.533,368,64,8,13328.16,0.0237,58,vivo accessories
+Vivo,Charger,65W PD charger,"High wattage fast chargers, USB-C",2025-11-01,1236,16.88,1487,4,226,14,0.415,95,39,38,2354.51,0.0087,513,vivo accessories
+OnePlus,Phone,OnePlus 13,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-05-01,85399,0.96,86227,4,208,36,0.466,146,1188,32,17309.05,0.0229,339,OnePlus official pages
+OnePlus,Phone,OnePlus 13,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-06-01,79154,23.96,104095,4,274,8,0.442,133,1870,7,12232.12,0.0094,47,OnePlus official pages
+OnePlus,Phone,OnePlus 13,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-07-01,71282,5.8,75671,4,235,33,0.64,115,1246,7,21581.9,0.0148,58,OnePlus official pages
+OnePlus,Phone,OnePlus 13,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-08-01,68596,5.71,72750,4,208,16,0.436,118,2655,27,15155.06,0.0228,157,OnePlus official pages
+OnePlus,Phone,OnePlus 13,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-09-01,77869,13.06,89566,4,181,29,0.476,149,771,41,2297.21,0.0167,245,OnePlus official pages
+OnePlus,Phone,OnePlus 13,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-10-01,87439,9.33,96437,4,220,33,0.429,132,4022,36,7526.96,0.0136,76,OnePlus official pages
+OnePlus,Phone,OnePlus 13,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-11-01,73176,4.79,76857,4,188,7,0.565,334,2728,9,22530.98,0.0202,243,OnePlus official pages
+OnePlus,Phone,OnePlus 13R,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-05-01,27443,9.47,30314,4,273,35,0.404,136,1256,23,15477.2,0.0087,61,OnePlus official pages
+OnePlus,Phone,OnePlus 13R,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-06-01,35092,14.55,41067,4,222,32,0.386,101,857,52,18137.35,0.0005,519,OnePlus official pages
+OnePlus,Phone,OnePlus 13R,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-07-01,32421,13.97,37686,4,207,31,0.602,92,562,40,1950.23,0.0124,83,OnePlus official pages
+OnePlus,Phone,OnePlus 13R,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-08-01,36022,1.75,36664,4,209,51,0.435,95,1784,17,7345.98,0.0098,105,OnePlus official pages
+OnePlus,Phone,OnePlus 13R,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-09-01,29063,17.09,35054,4,144,9,0.649,100,1177,23,23961.06,0.005,69,OnePlus official pages
+OnePlus,Phone,OnePlus 13R,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-10-01,29493,0.0,29493,4,201,31,0.369,91,1320,25,3978.76,0.0005,413,OnePlus official pages
+OnePlus,Phone,OnePlus 13R,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-11-01,27479,17.49,33304,4,221,10,0.527,802,854,32,13131.91,0.0005,2,OnePlus official pages
+OnePlus,Phone,OnePlus 12,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-05-01,23388,10.82,26226,5,247,18,1.0,144,189,17,11941.63,0.0063,199,OnePlus official pages
+OnePlus,Phone,OnePlus 12,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-06-01,24378,6.07,25953,5,205,31,1.0,163,905,36,10655.68,0.0054,677,OnePlus official pages
+OnePlus,Phone,OnePlus 12,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-07-01,18464,13.37,21314,5,203,14,0.884,159,123,20,16799.44,0.0169,87,OnePlus official pages
+OnePlus,Phone,OnePlus 12,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-08-01,22252,7.92,24166,5,233,47,1.0,128,769,21,18769.48,0.014,61,OnePlus official pages
+OnePlus,Phone,OnePlus 12,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-09-01,23541,13.79,27307,5,260,61,1.0,148,723,35,14525.63,0.0011,54,OnePlus official pages
+OnePlus,Phone,OnePlus 12,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-10-01,18197,20.79,22973,5,317,20,0.87,140,198,10,12852.64,0.0005,179,OnePlus official pages
+OnePlus,Phone,OnePlus 12,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-11-01,20276,21.17,25721,5,312,18,0.87,223,475,27,3264.44,0.0097,35,OnePlus official pages
+OnePlus,Phone,OnePlus 12R,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-05-01,99546,10.07,110693,5,325,54,1.0,610,2581,40,11175.42,0.0196,32,OnePlus official pages
+OnePlus,Phone,OnePlus 12R,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-06-01,100757,20.02,125978,5,189,18,0.863,575,2775,30,17612.73,0.0047,193,OnePlus official pages
+OnePlus,Phone,OnePlus 12R,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-07-01,101556,9.22,111870,5,271,13,0.997,565,4703,23,16490.73,0.0005,125,OnePlus official pages
+OnePlus,Phone,OnePlus 12R,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-08-01,94805,13.69,109842,5,219,46,1.0,504,3345,25,12985.25,0.0005,42,OnePlus official pages
+OnePlus,Phone,OnePlus 12R,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-09-01,97101,8.35,105948,5,226,8,1.0,446,1079,32,6259.89,0.0116,171,OnePlus official pages
+OnePlus,Phone,OnePlus 12R,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-10-01,99415,25.4,133264,5,271,43,0.91,440,4472,7,8033.5,0.0171,60,OnePlus official pages
+OnePlus,Phone,OnePlus 12R,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-11-01,95376,12.74,109301,5,329,47,1.0,612,3839,18,966.01,0.0005,548,OnePlus official pages
+OnePlus,Phone,OnePlus Open,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-05-01,84450,16.5,101138,3,73,9,0.182,448,3113,66,2741.61,0.0123,224,OnePlus official pages
+OnePlus,Phone,OnePlus Open,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-06-01,73393,9.94,81493,3,113,22,-0.199,553,841,21,5429.17,0.0212,1,OnePlus official pages
+OnePlus,Phone,OnePlus Open,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-07-01,80757,16.51,96727,3,135,8,0.078,460,2377,30,11211.49,0.0005,240,OnePlus official pages
+OnePlus,Phone,OnePlus Open,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-08-01,90219,3.2,93201,3,206,22,-0.084,538,2266,35,14230.18,0.0265,25,OnePlus official pages
+OnePlus,Phone,OnePlus Open,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-09-01,86669,0.0,86669,3,204,41,-0.083,463,2247,22,11018.75,0.0097,34,OnePlus official pages
+OnePlus,Phone,OnePlus Open,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-10-01,75273,1.29,76257,3,151,12,0.095,517,2686,41,6084.06,0.0114,387,OnePlus official pages
+OnePlus,Phone,OnePlus Open,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-11-01,83954,13.82,97417,3,190,10,0.06,323,2108,45,27697.01,0.0094,143,OnePlus official pages
+OnePlus,Phone,OnePlus Nord N30,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-05-01,18251,8.92,20038,4,238,7,0.409,603,395,25,15075.25,0.0059,521,OnePlus official pages
+OnePlus,Phone,OnePlus Nord N30,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-06-01,20138,6.32,21497,4,255,22,0.548,507,239,28,20979.52,0.0005,286,OnePlus official pages
+OnePlus,Phone,OnePlus Nord N30,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-07-01,19165,27.17,26315,4,173,38,0.327,547,635,29,16599.41,0.0005,153,OnePlus official pages
+OnePlus,Phone,OnePlus Nord N30,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-08-01,20292,8.08,22076,4,213,32,0.415,576,884,25,21197.88,0.0103,236,OnePlus official pages
+OnePlus,Phone,OnePlus Nord N30,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-09-01,20898,15.9,24849,4,174,19,0.471,563,861,27,4252.37,0.0005,191,OnePlus official pages
+OnePlus,Phone,OnePlus Nord N30,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-10-01,16111,13.36,18595,4,270,14,0.435,472,150,11,17320.18,0.0183,112,OnePlus official pages
+OnePlus,Phone,OnePlus Nord N30,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-11-01,16108,12.88,18489,4,262,56,0.212,187,638,30,14068.31,0.0182,390,OnePlus official pages
+OnePlus,Phone,OnePlus Nord CE 4,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-05-01,101101,14.97,118900,5,271,47,1.0,561,4541,39,11584.88,0.0279,173,OnePlus official pages
+OnePlus,Phone,OnePlus Nord CE 4,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-06-01,90485,14.94,106378,5,192,34,0.826,651,3694,15,10771.07,0.0278,243,OnePlus official pages
+OnePlus,Phone,OnePlus Nord CE 4,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-07-01,112557,0.0,112557,5,242,23,1.0,455,3409,33,14622.58,0.0164,109,OnePlus official pages
+OnePlus,Phone,OnePlus Nord CE 4,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-08-01,99220,16.33,118585,5,221,25,0.902,599,2651,26,12122.67,0.0008,151,OnePlus official pages
+OnePlus,Phone,OnePlus Nord CE 4,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-09-01,95050,13.27,109593,5,295,44,1.0,350,3381,12,5645.62,0.0005,289,OnePlus official pages
+OnePlus,Phone,OnePlus Nord CE 4,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-10-01,97205,6.2,103630,5,310,63,1.0,590,2512,7,12558.79,0.0005,307,OnePlus official pages
+OnePlus,Phone,OnePlus Nord CE 4,"Snapdragon/Dimensity, OxygenOS/ColorOS variants",2025-11-01,90227,9.63,99842,5,225,8,1.0,912,1281,37,9550.25,0.0324,269,OnePlus official pages
+OnePlus,Earphone,OnePlus Buds Pro 3,"ANC, long battery life options",2025-05-01,30050,0.0,30050,3,224,7,-0.06,259,1141,33,7487.58,0.0005,78,OnePlus accessories
+OnePlus,Earphone,OnePlus Buds Pro 3,"ANC, long battery life options",2025-06-01,29480,11.38,33266,3,122,22,-0.155,217,1124,30,2902.46,0.0252,370,OnePlus accessories
+OnePlus,Earphone,OnePlus Buds Pro 3,"ANC, long battery life options",2025-07-01,29366,9.23,32352,3,196,48,-0.254,164,797,51,5547.33,0.0268,160,OnePlus accessories
+OnePlus,Earphone,OnePlus Buds Pro 3,"ANC, long battery life options",2025-08-01,26056,24.14,34347,3,124,11,-0.054,218,160,9,8843.95,0.0183,119,OnePlus accessories
+OnePlus,Earphone,OnePlus Buds Pro 3,"ANC, long battery life options",2025-09-01,25962,10.87,29128,3,170,14,-0.175,225,829,14,2547.16,0.0213,252,OnePlus accessories
+OnePlus,Earphone,OnePlus Buds Pro 3,"ANC, long battery life options",2025-10-01,25833,13.91,30007,3,202,10,0.139,185,1236,45,14225.7,0.0138,197,OnePlus accessories
+OnePlus,Earphone,OnePlus Buds Pro 3,"ANC, long battery life options",2025-11-01,23754,0.0,23754,3,132,15,-0.064,212,348,14,4498.0,0.0055,181,OnePlus accessories
+OnePlus,Earphone,OnePlus Buds 3,"ANC, long battery life options",2025-05-01,92555,6.63,99127,3,159,13,-0.044,624,850,16,76.2,0.0104,118,OnePlus accessories
+OnePlus,Earphone,OnePlus Buds 3,"ANC, long battery life options",2025-06-01,75343,13.63,87233,3,104,4,0.239,533,499,40,22034.33,0.0108,293,OnePlus accessories
+OnePlus,Earphone,OnePlus Buds 3,"ANC, long battery life options",2025-07-01,76486,5.94,81316,3,148,27,0.008,592,1062,32,5686.5,0.0091,108,OnePlus accessories
+OnePlus,Earphone,OnePlus Buds 3,"ANC, long battery life options",2025-08-01,87236,16.23,104138,3,182,21,-0.227,436,3511,19,3919.87,0.0103,69,OnePlus accessories
+OnePlus,Earphone,OnePlus Buds 3,"ANC, long battery life options",2025-09-01,90443,13.63,104716,3,100,20,-0.089,581,3647,19,19971.45,0.0028,37,OnePlus accessories
+OnePlus,Earphone,OnePlus Buds 3,"ANC, long battery life options",2025-10-01,92372,3.96,96181,3,93,22,-0.083,445,1753,54,4460.43,0.0192,198,OnePlus accessories
+OnePlus,Earphone,OnePlus Buds 3,"ANC, long battery life options",2025-11-01,92209,20.38,115811,3,208,23,0.014,286,1902,51,4282.82,0.0024,24,OnePlus accessories
+OnePlus,Earphone,OnePlus Buds Z2,"ANC, long battery life options",2025-05-01,17149,12.11,19512,3,117,26,0.241,317,627,45,14613.46,0.0108,279,OnePlus accessories
+OnePlus,Earphone,OnePlus Buds Z2,"ANC, long battery life options",2025-06-01,15963,0.89,16106,3,227,33,0.203,373,386,24,10299.91,0.0198,329,OnePlus accessories
+OnePlus,Earphone,OnePlus Buds Z2,"ANC, long battery life options",2025-07-01,19193,13.56,22204,3,130,9,-0.083,367,380,45,26750.19,0.0109,59,OnePlus accessories
+OnePlus,Earphone,OnePlus Buds Z2,"ANC, long battery life options",2025-08-01,15791,6.46,16882,3,242,10,-0.044,302,744,13,13399.12,0.0005,155,OnePlus accessories
+OnePlus,Earphone,OnePlus Buds Z2,"ANC, long battery life options",2025-09-01,20205,4.3,21113,3,216,23,-0.087,357,706,24,22067.3,0.0149,35,OnePlus accessories
+OnePlus,Earphone,OnePlus Buds Z2,"ANC, long battery life options",2025-10-01,20870,15.86,24804,3,132,25,-0.241,375,514,18,15830.04,0.0089,351,OnePlus accessories
+OnePlus,Earphone,OnePlus Buds Z2,"ANC, long battery life options",2025-11-01,18646,7.31,20117,3,161,29,0.008,232,602,20,8362.25,0.0254,214,OnePlus accessories
+OnePlus,Charger,80W SuperVOOC PD,"Fast wired chargers, USB-C",2025-05-01,2224,4.18,2321,3,154,38,-0.167,113,33,20,7697.06,0.0098,13,OnePlus accessories
+OnePlus,Charger,80W SuperVOOC PD,"Fast wired chargers, USB-C",2025-06-01,2657,0.0,2657,3,212,7,0.083,105,132,39,19124.48,0.0125,111,OnePlus accessories
+OnePlus,Charger,80W SuperVOOC PD,"Fast wired chargers, USB-C",2025-07-01,2393,11.03,2690,3,159,25,-0.154,97,54,29,10079.98,0.0157,163,OnePlus accessories
+OnePlus,Charger,80W SuperVOOC PD,"Fast wired chargers, USB-C",2025-08-01,2611,10.44,2915,3,130,25,0.188,82,40,42,4416.12,0.0277,291,OnePlus accessories
+OnePlus,Charger,80W SuperVOOC PD,"Fast wired chargers, USB-C",2025-09-01,2608,3.56,2704,3,138,23,0.119,103,20,39,22872.7,0.0005,99,OnePlus accessories
+OnePlus,Charger,80W SuperVOOC PD,"Fast wired chargers, USB-C",2025-10-01,2363,15.98,2812,3,190,21,-0.008,100,13,37,12443.22,0.013,76,OnePlus accessories
+OnePlus,Charger,80W SuperVOOC PD,"Fast wired chargers, USB-C",2025-11-01,2487,14.77,2918,3,210,17,-0.11,323,84,7,5165.65,0.0093,23,OnePlus accessories
+OnePlus,Charger,65W Warp Charger,"Fast wired chargers, USB-C",2025-05-01,3470,0.0,3470,3,79,6,0.049,301,129,7,18470.29,0.0108,55,OnePlus accessories
+OnePlus,Charger,65W Warp Charger,"Fast wired chargers, USB-C",2025-06-01,2780,1.74,2829,3,156,36,0.015,268,97,30,26953.08,0.0142,81,OnePlus accessories
+OnePlus,Charger,65W Warp Charger,"Fast wired chargers, USB-C",2025-07-01,3238,6.55,3465,3,203,13,0.177,262,97,28,8820.35,0.0309,197,OnePlus accessories
+OnePlus,Charger,65W Warp Charger,"Fast wired chargers, USB-C",2025-08-01,3348,22.64,4328,3,131,17,0.053,238,45,27,8070.2,0.0131,255,OnePlus accessories
+OnePlus,Charger,65W Warp Charger,"Fast wired chargers, USB-C",2025-09-01,3225,14.87,3788,3,174,6,0.157,280,31,50,13360.39,0.0193,148,OnePlus accessories
+OnePlus,Charger,65W Warp Charger,"Fast wired chargers, USB-C",2025-10-01,3191,10.83,3579,3,162,22,-0.098,268,25,28,21914.82,0.0162,85,OnePlus accessories
+OnePlus,Charger,65W Warp Charger,"Fast wired chargers, USB-C",2025-11-01,3440,9.05,3782,3,148,24,-0.175,223,149,13,15367.09,0.0113,6,OnePlus accessories
+OnePlus,Tablet,OnePlus Pad 2,"Android tablet, stylus support on some markets",2025-05-01,242437,10.42,270637,3,157,13,-0.073,68,3360,42,4178.03,0.0033,332,OnePlus product pages
+OnePlus,Tablet,OnePlus Pad 2,"Android tablet, stylus support on some markets",2025-06-01,259792,12.51,296939,3,158,24,0.18,44,10477,20,21468.7,0.0072,180,OnePlus product pages
+OnePlus,Tablet,OnePlus Pad 2,"Android tablet, stylus support on some markets",2025-07-01,220954,8.62,241797,3,187,37,-0.118,60,6240,25,2805.6,0.0239,87,OnePlus product pages
+OnePlus,Tablet,OnePlus Pad 2,"Android tablet, stylus support on some markets",2025-08-01,266950,3.18,275718,3,200,29,0.002,58,7484,7,24715.52,0.0197,247,OnePlus product pages
+OnePlus,Tablet,OnePlus Pad 2,"Android tablet, stylus support on some markets",2025-09-01,221439,8.66,242434,3,253,62,0.065,39,3684,7,25926.88,0.0005,282,OnePlus product pages
+OnePlus,Tablet,OnePlus Pad 2,"Android tablet, stylus support on some markets",2025-10-01,206557,0.0,206557,3,153,37,-0.05,57,1190,54,21275.25,0.0267,262,OnePlus product pages
+OnePlus,Tablet,OnePlus Pad 2,"Android tablet, stylus support on some markets",2025-11-01,239935,7.43,259193,3,131,24,-0.113,159,9464,24,23906.06,0.0018,188,OnePlus product pages
+Realme,Phone,realme GT 7 Pro,"Dimensity/Snapdragon variants, large batteries",2025-05-01,32976,4.32,34465,3,36,8,-0.141,422,332,77,26591.12,0.0221,150,realme official pages
+Realme,Phone,realme GT 7 Pro,"Dimensity/Snapdragon variants, large batteries",2025-06-01,30028,0.0,30028,3,152,13,-0.055,418,1482,43,15484.86,0.0201,514,realme official pages
+Realme,Phone,realme GT 7 Pro,"Dimensity/Snapdragon variants, large batteries",2025-07-01,32538,10.16,36218,3,161,17,-0.03,295,809,59,19857.79,0.0088,216,realme official pages
+Realme,Phone,realme GT 7 Pro,"Dimensity/Snapdragon variants, large batteries",2025-08-01,26705,0.0,26705,3,187,30,0.034,336,784,36,12527.82,0.0054,108,realme official pages
+Realme,Phone,realme GT 7 Pro,"Dimensity/Snapdragon variants, large batteries",2025-09-01,29224,4.06,30461,3,183,29,-0.045,269,205,13,4452.51,0.013,249,realme official pages
+Realme,Phone,realme GT 7 Pro,"Dimensity/Snapdragon variants, large batteries",2025-10-01,32767,3.21,33854,3,143,13,-0.206,393,1115,29,7582.39,0.0137,128,realme official pages
+Realme,Phone,realme GT 7 Pro,"Dimensity/Snapdragon variants, large batteries",2025-11-01,25393,0.0,25393,3,216,29,0.092,673,939,50,4829.65,0.0111,231,realme official pages
+Realme,Phone,realme 15 Pro,"Dimensity/Snapdragon variants, large batteries",2025-05-01,67219,18.49,82467,5,241,11,1.0,205,658,19,12859.76,0.0007,372,realme official pages
+Realme,Phone,realme 15 Pro,"Dimensity/Snapdragon variants, large batteries",2025-06-01,64834,4.05,67571,5,243,49,0.982,257,1990,31,18609.37,0.0089,32,realme official pages
+Realme,Phone,realme 15 Pro,"Dimensity/Snapdragon variants, large batteries",2025-07-01,67432,6.43,72066,5,295,50,1.0,306,2447,33,8320.11,0.008,5,realme official pages
+Realme,Phone,realme 15 Pro,"Dimensity/Snapdragon variants, large batteries",2025-08-01,64719,2.96,66693,5,311,27,1.0,263,1578,74,19726.94,0.003,38,realme official pages
+Realme,Phone,realme 15 Pro,"Dimensity/Snapdragon variants, large batteries",2025-09-01,56169,5.14,59213,5,189,40,0.939,275,2493,25,11762.46,0.0152,280,realme official pages
+Realme,Phone,realme 15 Pro,"Dimensity/Snapdragon variants, large batteries",2025-10-01,59604,0.0,59604,5,245,19,1.0,178,2570,36,19438.41,0.043,15,realme official pages
+Realme,Phone,realme 15 Pro,"Dimensity/Snapdragon variants, large batteries",2025-11-01,68108,17.61,82665,5,182,13,1.0,380,3241,14,16216.62,0.005,99,realme official pages
+Realme,Phone,realme 15,"Dimensity/Snapdragon variants, large batteries",2025-05-01,41769,7.4,45107,3,172,16,0.033,210,1798,21,16680.35,0.0162,382,realme official pages
+Realme,Phone,realme 15,"Dimensity/Snapdragon variants, large batteries",2025-06-01,36612,6.75,39262,3,44,6,-0.05,146,1696,33,18019.57,0.0005,68,realme official pages
+Realme,Phone,realme 15,"Dimensity/Snapdragon variants, large batteries",2025-07-01,36718,15.3,43351,3,212,35,0.192,152,520,57,23919.99,0.0039,250,realme official pages
+Realme,Phone,realme 15,"Dimensity/Snapdragon variants, large batteries",2025-08-01,43557,15.9,51792,3,244,56,0.138,181,1523,52,3734.17,0.015,467,realme official pages
+Realme,Phone,realme 15,"Dimensity/Snapdragon variants, large batteries",2025-09-01,48162,6.43,51472,3,167,16,-0.001,164,484,24,26273.17,0.0005,247,realme official pages
+Realme,Phone,realme 15,"Dimensity/Snapdragon variants, large batteries",2025-10-01,46170,9.15,50820,3,185,11,0.042,181,1618,8,21321.01,0.0063,757,realme official pages
+Realme,Phone,realme 15,"Dimensity/Snapdragon variants, large batteries",2025-11-01,39437,5.28,41635,3,163,38,-0.042,630,934,37,4233.78,0.0058,134,realme official pages
+Realme,Phone,realme P4 Pro,"Dimensity/Snapdragon variants, large batteries",2025-05-01,78357,19.43,97253,3,234,31,0.101,598,785,7,24820.1,0.0146,225,realme official pages
+Realme,Phone,realme P4 Pro,"Dimensity/Snapdragon variants, large batteries",2025-06-01,65613,1.15,66376,3,144,13,0.071,762,1059,12,16813.48,0.0215,694,realme official pages
+Realme,Phone,realme P4 Pro,"Dimensity/Snapdragon variants, large batteries",2025-07-01,64743,10.76,72549,3,225,35,-0.017,638,2237,7,20600.88,0.0005,87,realme official pages
+Realme,Phone,realme P4 Pro,"Dimensity/Snapdragon variants, large batteries",2025-08-01,78656,2.89,80997,3,238,31,-0.049,662,3342,49,26474.01,0.0021,489,realme official pages
+Realme,Phone,realme P4 Pro,"Dimensity/Snapdragon variants, large batteries",2025-09-01,74188,11.22,83564,3,196,45,-0.092,778,2068,22,10107.5,0.0308,31,realme official pages
+Realme,Phone,realme P4 Pro,"Dimensity/Snapdragon variants, large batteries",2025-10-01,77403,15.02,91084,3,203,39,-0.031,580,1123,12,19167.73,0.0005,20,realme official pages
+Realme,Phone,realme P4 Pro,"Dimensity/Snapdragon variants, large batteries",2025-11-01,82305,8.97,90415,3,177,33,0.219,509,2109,55,17404.83,0.0005,350,realme official pages
+Realme,Phone,realme P3x,"Dimensity/Snapdragon variants, large batteries",2025-05-01,59071,7.85,64103,5,210,44,0.877,487,2327,18,10720.73,0.0234,184,realme official pages
+Realme,Phone,realme P3x,"Dimensity/Snapdragon variants, large batteries",2025-06-01,53062,14.63,62155,5,207,48,1.0,643,1183,7,11865.34,0.0122,592,realme official pages
+Realme,Phone,realme P3x,"Dimensity/Snapdragon variants, large batteries",2025-07-01,57723,8.19,62872,5,215,53,0.914,562,2077,29,7428.11,0.0165,284,realme official pages
+Realme,Phone,realme P3x,"Dimensity/Snapdragon variants, large batteries",2025-08-01,52943,19.62,65866,5,288,17,1.0,733,1435,24,16665.4,0.0087,143,realme official pages
+Realme,Phone,realme P3x,"Dimensity/Snapdragon variants, large batteries",2025-09-01,58043,0.16,58136,5,249,39,0.898,480,767,42,10754.48,0.0005,380,realme official pages
+Realme,Phone,realme P3x,"Dimensity/Snapdragon variants, large batteries",2025-10-01,53018,6.82,56898,5,244,15,1.0,576,1882,38,6103.8,0.0005,402,realme official pages
+Realme,Phone,realme P3x,"Dimensity/Snapdragon variants, large batteries",2025-11-01,55881,13.8,64827,5,265,40,0.974,245,1517,36,19966.22,0.0005,95,realme official pages
+Realme,Phone,realme C75,"Dimensity/Snapdragon variants, large batteries",2025-05-01,61795,19.15,76432,5,254,28,1.0,480,1305,12,10288.16,0.0243,86,realme official pages
+Realme,Phone,realme C75,"Dimensity/Snapdragon variants, large batteries",2025-06-01,72654,3.83,75547,5,268,46,1.0,478,791,10,18150.11,0.0197,197,realme official pages
+Realme,Phone,realme C75,"Dimensity/Snapdragon variants, large batteries",2025-07-01,73840,0.69,74353,5,252,55,0.841,474,2232,37,18617.1,0.0125,347,realme official pages
+Realme,Phone,realme C75,"Dimensity/Snapdragon variants, large batteries",2025-08-01,79616,5.5,84250,5,257,63,1.0,427,2009,10,101.15,0.0048,42,realme official pages
+Realme,Phone,realme C75,"Dimensity/Snapdragon variants, large batteries",2025-09-01,61247,13.38,70708,5,330,61,1.0,364,502,32,5872.98,0.0229,7,realme official pages
+Realme,Phone,realme C75,"Dimensity/Snapdragon variants, large batteries",2025-10-01,77654,2.56,79694,5,186,10,1.0,431,3554,8,8848.3,0.0005,76,realme official pages
+Realme,Phone,realme C75,"Dimensity/Snapdragon variants, large batteries",2025-11-01,72119,24.42,95421,5,233,14,0.949,692,886,8,2852.69,0.0128,224,realme official pages
+Realme,Phone,realme Narzo 70,"Dimensity/Snapdragon variants, large batteries",2025-05-01,37323,17.64,45317,3,67,2,-0.184,354,511,14,13413.6,0.0005,133,realme official pages
+Realme,Phone,realme Narzo 70,"Dimensity/Snapdragon variants, large batteries",2025-06-01,39527,7.36,42667,3,172,32,-0.21,571,601,23,7205.21,0.0006,523,realme official pages
+Realme,Phone,realme Narzo 70,"Dimensity/Snapdragon variants, large batteries",2025-07-01,35330,20.59,44491,3,170,36,0.006,469,730,67,7520.8,0.0132,235,realme official pages
+Realme,Phone,realme Narzo 70,"Dimensity/Snapdragon variants, large batteries",2025-08-01,31585,14.17,36799,3,194,8,0.054,430,1156,12,8021.97,0.0005,298,realme official pages
+Realme,Phone,realme Narzo 70,"Dimensity/Snapdragon variants, large batteries",2025-09-01,35763,13.48,41335,3,140,9,0.02,518,1525,32,6284.33,0.0136,603,realme official pages
+Realme,Phone,realme Narzo 70,"Dimensity/Snapdragon variants, large batteries",2025-10-01,35729,21.14,45307,3,187,15,-0.054,503,531,25,15931.47,0.0271,276,realme official pages
+Realme,Phone,realme Narzo 70,"Dimensity/Snapdragon variants, large batteries",2025-11-01,36450,6.69,39063,3,121,6,0.002,540,869,22,21340.64,0.0245,535,realme official pages
+Realme,Earphone,realme Buds T300,"TWS earbuds, various battery claims",2025-05-01,98388,0.0,98388,3,264,48,-0.057,457,3685,30,2757.09,0.0243,91,realme accessories
+Realme,Earphone,realme Buds T300,"TWS earbuds, various battery claims",2025-06-01,98744,0.58,99320,3,136,7,-0.085,447,2231,31,11310.5,0.0005,395,realme accessories
+Realme,Earphone,realme Buds T300,"TWS earbuds, various battery claims",2025-07-01,98379,19.68,122484,3,145,31,-0.019,421,3490,28,21697.48,0.011,84,realme accessories
+Realme,Earphone,realme Buds T300,"TWS earbuds, various battery claims",2025-08-01,120584,10.43,134625,3,139,19,-0.286,482,694,31,19505.11,0.0005,108,realme accessories
+Realme,Earphone,realme Buds T300,"TWS earbuds, various battery claims",2025-09-01,114201,6.2,121749,3,179,42,0.001,466,951,16,25436.53,0.0005,101,realme accessories
+Realme,Earphone,realme Buds T300,"TWS earbuds, various battery claims",2025-10-01,117137,0.81,118094,3,152,9,-0.071,394,4500,12,20522.75,0.0202,191,realme accessories
+Realme,Earphone,realme Buds T300,"TWS earbuds, various battery claims",2025-11-01,99095,0.0,99095,3,189,33,0.039,114,3564,47,14388.89,0.0161,45,realme accessories
+Realme,Earphone,realme Buds Air 4 Pro,"TWS earbuds, various battery claims",2025-05-01,121725,5.09,128253,4,261,64,0.272,443,3002,37,6360.66,0.0033,219,realme accessories
+Realme,Earphone,realme Buds Air 4 Pro,"TWS earbuds, various battery claims",2025-06-01,111350,6.56,119167,4,190,23,0.516,481,4356,43,1858.61,0.0095,142,realme accessories
+Realme,Earphone,realme Buds Air 4 Pro,"TWS earbuds, various battery claims",2025-07-01,108477,5.66,114985,4,232,45,0.717,363,2639,28,19744.57,0.0047,276,realme accessories
+Realme,Earphone,realme Buds Air 4 Pro,"TWS earbuds, various battery claims",2025-08-01,128959,0.0,128959,4,146,12,0.232,521,5638,25,12322.25,0.0052,355,realme accessories
+Realme,Earphone,realme Buds Air 4 Pro,"TWS earbuds, various battery claims",2025-09-01,123242,0.52,123886,4,281,68,0.486,417,2960,27,13197.3,0.0059,3,realme accessories
+Realme,Earphone,realme Buds Air 4 Pro,"TWS earbuds, various battery claims",2025-10-01,125940,9.01,138411,4,201,11,0.499,474,2411,28,19929.81,0.0182,126,realme accessories
+Realme,Earphone,realme Buds Air 4 Pro,"TWS earbuds, various battery claims",2025-11-01,133239,6.47,142456,4,190,28,0.327,376,6117,7,7177.56,0.0268,143,realme accessories
+Realme,Earphone,realme Buds Q3,"TWS earbuds, various battery claims",2025-05-01,115493,12.93,132644,3,130,12,-0.059,374,2830,27,11032.21,0.0085,89,realme accessories
+Realme,Earphone,realme Buds Q3,"TWS earbuds, various battery claims",2025-06-01,119237,16.78,143279,3,140,29,0.012,321,4466,42,18591.13,0.0074,190,realme accessories
+Realme,Earphone,realme Buds Q3,"TWS earbuds, various battery claims",2025-07-01,115444,7.35,124602,3,154,29,-0.098,344,927,27,24423.61,0.0246,269,realme accessories
+Realme,Earphone,realme Buds Q3,"TWS earbuds, various battery claims",2025-08-01,110678,10.68,123912,3,137,8,-0.088,304,2308,19,4198.49,0.0086,334,realme accessories
+Realme,Earphone,realme Buds Q3,"TWS earbuds, various battery claims",2025-09-01,113379,10.71,126978,3,184,27,-0.178,315,4016,27,14870.32,0.0043,89,realme accessories
+Realme,Earphone,realme Buds Q3,"TWS earbuds, various battery claims",2025-10-01,124617,0.0,124617,3,123,8,-0.147,323,5754,34,20195.5,0.0182,290,realme accessories
+Realme,Earphone,realme Buds Q3,"TWS earbuds, various battery claims",2025-11-01,127191,6.6,136179,3,197,6,-0.244,324,5868,27,20663.62,0.0238,58,realme accessories
+Realme,Charger,100W SuperVOOC charger,High wattage chargers,2025-05-01,4620,0.0,4620,3,205,50,0.111,178,144,29,6009.69,0.0108,55,realme accessories
+Realme,Charger,100W SuperVOOC charger,High wattage chargers,2025-06-01,4474,27.16,6142,3,123,7,0.013,162,208,7,9893.58,0.0005,321,realme accessories
+Realme,Charger,100W SuperVOOC charger,High wattage chargers,2025-07-01,4765,10.01,5295,3,197,29,0.192,205,147,38,21982.42,0.0014,389,realme accessories
+Realme,Charger,100W SuperVOOC charger,High wattage chargers,2025-08-01,4482,3.98,4668,3,196,22,0.103,198,161,60,7358.83,0.0199,382,realme accessories
+Realme,Charger,100W SuperVOOC charger,High wattage chargers,2025-09-01,4585,0.0,4585,3,224,33,-0.049,216,214,37,21204.15,0.0005,584,realme accessories
+Realme,Charger,100W SuperVOOC charger,High wattage chargers,2025-10-01,5688,7.87,6174,3,188,28,-0.13,237,68,26,27575.29,0.0005,70,realme accessories
+Realme,Charger,100W SuperVOOC charger,High wattage chargers,2025-11-01,4888,13.38,5643,3,190,26,0.153,244,33,38,3449.13,0.0196,401,realme accessories
+Realme,Charger,65W PD charger,High wattage chargers,2025-05-01,3968,14.39,4635,4,210,13,0.586,280,143,33,11201.64,0.02,98,realme accessories
+Realme,Charger,65W PD charger,High wattage chargers,2025-06-01,4145,0.0,4145,4,204,7,0.407,203,121,27,2520.05,0.0244,626,realme accessories
+Realme,Charger,65W PD charger,High wattage chargers,2025-07-01,3372,14.18,3929,4,180,10,0.618,243,142,42,2288.26,0.0123,501,realme accessories
+Realme,Charger,65W PD charger,High wattage chargers,2025-08-01,4080,14.79,4788,4,261,24,0.573,253,159,22,4626.09,0.0005,46,realme accessories
+Realme,Charger,65W PD charger,High wattage chargers,2025-09-01,3257,14.88,3826,4,237,14,0.494,272,123,20,12038.34,0.0005,353,realme accessories
+Realme,Charger,65W PD charger,High wattage chargers,2025-10-01,3644,16.89,4385,4,241,56,0.397,260,116,18,18243.22,0.0155,381,realme accessories
+Realme,Charger,65W PD charger,High wattage chargers,2025-11-01,4215,11.49,4762,4,276,61,0.588,334,184,19,4621.98,0.0227,249,realme accessories
+Nokia,Phone,Nokia G60,Entry to mid-range Android / feature phones,2025-05-01,104007,16.8,125008,4,175,27,0.531,306,3538,26,23800.73,0.0186,98,Nokia product/support pages
+Nokia,Phone,Nokia G60,Entry to mid-range Android / feature phones,2025-06-01,92711,15.83,110147,4,281,31,0.615,300,4274,35,15407.95,0.0005,615,Nokia product/support pages
+Nokia,Phone,Nokia G60,Entry to mid-range Android / feature phones,2025-07-01,95217,0.73,95917,4,235,18,0.605,361,983,23,14496.07,0.0016,134,Nokia product/support pages
+Nokia,Phone,Nokia G60,Entry to mid-range Android / feature phones,2025-08-01,97187,14.87,114163,4,151,24,0.231,327,4503,30,8397.6,0.0192,7,Nokia product/support pages
+Nokia,Phone,Nokia G60,Entry to mid-range Android / feature phones,2025-09-01,101185,7.97,109948,4,260,42,0.563,267,1902,29,11585.12,0.0087,60,Nokia product/support pages
+Nokia,Phone,Nokia G60,Entry to mid-range Android / feature phones,2025-10-01,106564,0.0,106564,4,226,44,0.524,321,2309,47,23917.23,0.0129,387,Nokia product/support pages
+Nokia,Phone,Nokia G60,Entry to mid-range Android / feature phones,2025-11-01,101924,0.0,101924,4,239,26,0.535,86,2904,33,10040.64,0.0106,377,Nokia product/support pages
+Nokia,Phone,Nokia C32,Entry to mid-range Android / feature phones,2025-05-01,129456,10.21,144176,3,154,12,-0.1,63,3082,37,25292.28,0.0365,262,Nokia product/support pages
+Nokia,Phone,Nokia C32,Entry to mid-range Android / feature phones,2025-06-01,137023,31.2,199161,3,106,17,0.08,82,2445,53,7879.1,0.009,253,Nokia product/support pages
+Nokia,Phone,Nokia C32,Entry to mid-range Android / feature phones,2025-07-01,141456,11.4,159657,3,197,45,0.266,77,4249,33,6484.36,0.0222,324,Nokia product/support pages
+Nokia,Phone,Nokia C32,Entry to mid-range Android / feature phones,2025-08-01,154794,19.7,192770,3,210,8,0.068,65,2035,24,12137.3,0.0108,577,Nokia product/support pages
+Nokia,Phone,Nokia C32,Entry to mid-range Android / feature phones,2025-09-01,121535,0.0,121535,3,121,20,-0.099,73,4938,39,22513.48,0.0123,46,Nokia product/support pages
+Nokia,Phone,Nokia C32,Entry to mid-range Android / feature phones,2025-10-01,151668,9.19,167017,3,188,11,0.058,72,7281,22,13778.69,0.0069,287,Nokia product/support pages
+Nokia,Phone,Nokia C32,Entry to mid-range Android / feature phones,2025-11-01,128306,7.47,138664,3,195,9,-0.109,119,5900,7,6253.38,0.0153,334,Nokia product/support pages
+Nokia,Phone,Nokia XR20,Entry to mid-range Android / feature phones,2025-05-01,87956,2.75,90443,2,87,15,-0.428,187,1129,16,13146.07,0.0124,284,Nokia product/support pages
+Nokia,Phone,Nokia XR20,Entry to mid-range Android / feature phones,2025-06-01,89667,16.05,106810,2,170,11,-0.417,241,4376,33,17316.02,0.0072,235,Nokia product/support pages
+Nokia,Phone,Nokia XR20,Entry to mid-range Android / feature phones,2025-07-01,93718,15.66,111119,2,81,15,-0.382,167,673,33,24070.5,0.0153,133,Nokia product/support pages
+Nokia,Phone,Nokia XR20,Entry to mid-range Android / feature phones,2025-08-01,97563,19.27,120851,2,140,26,-0.441,193,3122,20,29656.72,0.0005,140,Nokia product/support pages
+Nokia,Phone,Nokia XR20,Entry to mid-range Android / feature phones,2025-09-01,91609,32.81,136343,2,66,3,-0.663,182,4407,46,3552.68,0.0062,12,Nokia product/support pages
+Nokia,Phone,Nokia XR20,Entry to mid-range Android / feature phones,2025-10-01,88783,11.52,100342,2,176,11,-0.644,197,1560,46,5915.45,0.0057,93,Nokia product/support pages
+Nokia,Phone,Nokia XR20,Entry to mid-range Android / feature phones,2025-11-01,101575,12.57,116179,2,70,7,-0.533,140,2962,32,18227.91,0.0344,341,Nokia product/support pages
+Nokia,Phone,Nokia X30,Entry to mid-range Android / feature phones,2025-05-01,25505,1.82,25978,4,210,28,0.711,194,575,50,12022.04,0.0005,348,Nokia product/support pages
+Nokia,Phone,Nokia X30,Entry to mid-range Android / feature phones,2025-06-01,22811,16.8,27417,4,267,38,0.422,306,786,51,10395.13,0.0005,86,Nokia product/support pages
+Nokia,Phone,Nokia X30,Entry to mid-range Android / feature phones,2025-07-01,20215,0.12,20239,4,115,12,0.196,269,246,28,9258.19,0.0005,485,Nokia product/support pages
+Nokia,Phone,Nokia X30,Entry to mid-range Android / feature phones,2025-08-01,24378,6.32,26023,4,236,40,0.574,304,1084,50,12076.22,0.0144,247,Nokia product/support pages
+Nokia,Phone,Nokia X30,Entry to mid-range Android / feature phones,2025-09-01,22042,1.21,22312,4,151,6,0.471,270,598,41,13800.49,0.0223,355,Nokia product/support pages
+Nokia,Phone,Nokia X30,Entry to mid-range Android / feature phones,2025-10-01,20825,1.21,21080,4,293,51,0.64,258,288,42,6659.92,0.0045,34,Nokia product/support pages
+Nokia,Phone,Nokia X30,Entry to mid-range Android / feature phones,2025-11-01,26197,2.18,26781,4,152,33,0.431,285,613,32,14474.13,0.0115,43,Nokia product/support pages
+Nokia,Phone,Nokia 8210 (feature),Entry to mid-range Android / feature phones,2025-05-01,60187,13.58,69645,3,180,12,0.156,244,1657,48,9812.94,0.0177,233,Nokia product/support pages
+Nokia,Phone,Nokia 8210 (feature),Entry to mid-range Android / feature phones,2025-06-01,64814,8.92,71162,3,220,41,-0.157,196,1352,30,24520.53,0.0042,333,Nokia product/support pages
+Nokia,Phone,Nokia 8210 (feature),Entry to mid-range Android / feature phones,2025-07-01,67850,0.53,68212,3,82,7,-0.056,273,1397,43,10835.82,0.0018,32,Nokia product/support pages
+Nokia,Phone,Nokia 8210 (feature),Entry to mid-range Android / feature phones,2025-08-01,58513,5.5,61919,3,118,22,-0.18,227,2676,13,18702.98,0.0088,531,Nokia product/support pages
+Nokia,Phone,Nokia 8210 (feature),Entry to mid-range Android / feature phones,2025-09-01,59750,13.26,68884,3,198,44,-0.266,236,340,37,7801.45,0.0164,44,Nokia product/support pages
+Nokia,Phone,Nokia 8210 (feature),Entry to mid-range Android / feature phones,2025-10-01,72600,14.55,84962,3,167,28,-0.003,263,2099,15,12376.27,0.0112,544,Nokia product/support pages
+Nokia,Phone,Nokia 8210 (feature),Entry to mid-range Android / feature phones,2025-11-01,57413,2.29,58759,3,139,32,-0.136,142,511,40,20282.44,0.0051,268,Nokia product/support pages
+Nokia,Tablet,,,2025-05-01,182794,10.11,203353,4,195,8,0.552,0,6869,27,2625.63,0.0052,200,No current mainstream Nokia tablet product listed (left blank)
+Nokia,Tablet,,,2025-06-01,198338,0.28,198895,4,224,18,0.589,0,3092,35,16431.29,0.0077,395,No current mainstream Nokia tablet product listed (left blank)
+Nokia,Tablet,,,2025-07-01,188346,14.23,219594,4,216,18,0.374,0,7588,34,13557.76,0.0094,186,No current mainstream Nokia tablet product listed (left blank)
+Nokia,Tablet,,,2025-08-01,184882,11.48,208859,4,217,17,0.465,0,2340,33,822.96,0.0031,236,No current mainstream Nokia tablet product listed (left blank)
+Nokia,Tablet,,,2025-09-01,209656,9.02,230442,4,263,27,0.324,0,7646,14,6462.46,0.0007,126,No current mainstream Nokia tablet product listed (left blank)
+Nokia,Tablet,,,2025-10-01,220564,8.23,240344,4,181,8,0.484,0,10122,30,22207.58,0.0327,390,No current mainstream Nokia tablet product listed (left blank)
+Nokia,Tablet,,,2025-11-01,179161,20.74,226042,4,287,49,0.378,0,1637,30,9693.54,0.0157,326,No current mainstream Nokia tablet product listed (left blank)
+boAt,Earphone,boAt Airdopes 131,"TWS earbuds, varied battery/feature sets",2025-05-01,101523,7.08,109259,3,139,27,0.073,1740,2905,29,24949.24,0.0071,188,boAt official store pages
+boAt,Earphone,boAt Airdopes 131,"TWS earbuds, varied battery/feature sets",2025-06-01,106014,10.47,118412,3,238,34,0.025,1830,2886,46,25040.17,0.0195,37,boAt official store pages
+boAt,Earphone,boAt Airdopes 131,"TWS earbuds, varied battery/feature sets",2025-07-01,116187,9.0,127678,3,90,20,-0.049,1678,2781,55,13311.74,0.0005,156,boAt official store pages
+boAt,Earphone,boAt Airdopes 131,"TWS earbuds, varied battery/feature sets",2025-08-01,127975,12.97,147047,3,184,12,-0.167,2063,3407,20,24069.53,0.0005,397,boAt official store pages
+boAt,Earphone,boAt Airdopes 131,"TWS earbuds, varied battery/feature sets",2025-09-01,107593,13.77,124774,3,147,26,-0.103,2043,981,38,1943.88,0.0058,459,boAt official store pages
+boAt,Earphone,boAt Airdopes 131,"TWS earbuds, varied battery/feature sets",2025-10-01,110456,7.19,119013,3,171,37,0.097,1988,2150,36,19105.22,0.027,177,boAt official store pages
+boAt,Earphone,boAt Airdopes 131,"TWS earbuds, varied battery/feature sets",2025-11-01,120294,21.87,153966,3,231,9,-0.104,1966,4037,37,3511.67,0.0155,443,boAt official store pages
+boAt,Earphone,boAt Airdopes 121 Pro Plus,"TWS earbuds, varied battery/feature sets",2025-05-01,40610,21.48,51719,3,164,37,-0.124,1403,340,41,7135.96,0.0086,615,boAt official store pages
+boAt,Earphone,boAt Airdopes 121 Pro Plus,"TWS earbuds, varied battery/feature sets",2025-06-01,42782,3.93,44532,3,145,24,-0.035,2068,1398,18,4055.91,0.0032,288,boAt official store pages
+boAt,Earphone,boAt Airdopes 121 Pro Plus,"TWS earbuds, varied battery/feature sets",2025-07-01,41991,12.44,47957,3,105,14,0.171,1279,1109,28,27067.51,0.007,610,boAt official store pages
+boAt,Earphone,boAt Airdopes 121 Pro Plus,"TWS earbuds, varied battery/feature sets",2025-08-01,39185,24.39,51825,3,156,8,0.064,1382,196,14,16286.95,0.0126,164,boAt official store pages
+boAt,Earphone,boAt Airdopes 121 Pro Plus,"TWS earbuds, varied battery/feature sets",2025-09-01,39692,15.48,46962,3,120,13,0.082,1459,903,29,11824.75,0.0053,214,boAt official store pages
+boAt,Earphone,boAt Airdopes 121 Pro Plus,"TWS earbuds, varied battery/feature sets",2025-10-01,46133,12.97,53008,3,201,11,0.004,1763,417,33,10209.38,0.0084,130,boAt official store pages
+boAt,Earphone,boAt Airdopes 121 Pro Plus,"TWS earbuds, varied battery/feature sets",2025-11-01,45060,15.17,53118,3,248,38,0.08,1472,908,41,25286.98,0.0131,143,boAt official store pages
+boAt,Earphone,boAt Airdopes Alpha,"TWS earbuds, varied battery/feature sets",2025-05-01,87090,0.0,87090,3,91,17,0.079,1237,1991,8,20166.99,0.0008,264,boAt official store pages
+boAt,Earphone,boAt Airdopes Alpha,"TWS earbuds, varied battery/feature sets",2025-06-01,80495,6.2,85816,3,203,11,0.073,1316,2994,42,18969.91,0.0005,144,boAt official store pages
+boAt,Earphone,boAt Airdopes Alpha,"TWS earbuds, varied battery/feature sets",2025-07-01,79227,0.0,79227,3,213,41,-0.027,1183,1455,29,5786.46,0.0005,97,boAt official store pages
+boAt,Earphone,boAt Airdopes Alpha,"TWS earbuds, varied battery/feature sets",2025-08-01,95148,3.05,98141,3,201,28,-0.004,1438,4281,40,7107.75,0.0128,3,boAt official store pages
+boAt,Earphone,boAt Airdopes Alpha,"TWS earbuds, varied battery/feature sets",2025-09-01,74995,18.6,92131,3,90,5,-0.041,1325,822,42,3190.96,0.0159,76,boAt official store pages
+boAt,Earphone,boAt Airdopes Alpha,"TWS earbuds, varied battery/feature sets",2025-10-01,76110,0.77,76701,3,100,20,-0.044,1203,2169,47,15255.95,0.0035,203,boAt official store pages
+boAt,Earphone,boAt Airdopes Alpha,"TWS earbuds, varied battery/feature sets",2025-11-01,76917,3.42,79641,3,109,14,0.076,2252,3742,27,9562.44,0.0132,192,boAt official store pages
+boAt,Earphone,boAt Airdopes 800,"TWS earbuds, varied battery/feature sets",2025-05-01,41165,10.56,46025,3,100,22,-0.066,1288,787,18,27188.41,0.009,417,boAt official store pages
+boAt,Earphone,boAt Airdopes 800,"TWS earbuds, varied battery/feature sets",2025-06-01,42628,12.7,48829,3,132,9,0.081,1594,1243,19,7423.08,0.0005,183,boAt official store pages
+boAt,Earphone,boAt Airdopes 800,"TWS earbuds, varied battery/feature sets",2025-07-01,39992,16.51,47900,3,161,30,0.017,1351,1700,34,23963.81,0.0023,85,boAt official store pages
+boAt,Earphone,boAt Airdopes 800,"TWS earbuds, varied battery/feature sets",2025-08-01,32948,0.0,32948,3,54,4,-0.107,1547,1597,31,1315.61,0.0078,267,boAt official store pages
+boAt,Earphone,boAt Airdopes 800,"TWS earbuds, varied battery/feature sets",2025-09-01,41665,0.0,41665,3,124,26,0.167,1520,389,13,19970.25,0.0148,2,boAt official store pages
+boAt,Earphone,boAt Airdopes 800,"TWS earbuds, varied battery/feature sets",2025-10-01,35157,0.0,35157,3,97,19,-0.149,1442,1142,18,8919.09,0.0005,173,boAt official store pages
+boAt,Earphone,boAt Airdopes 800,"TWS earbuds, varied battery/feature sets",2025-11-01,36452,18.84,44914,3,146,31,-0.064,1536,324,15,16027.57,0.0306,18,boAt official store pages
+boAt,Earphone,boAt Nirvana Zenith Pro,"TWS earbuds, varied battery/feature sets",2025-05-01,85389,7.74,92553,5,223,31,0.836,692,2679,26,4722.17,0.0088,97,boAt official store pages
+boAt,Earphone,boAt Nirvana Zenith Pro,"TWS earbuds, varied battery/feature sets",2025-06-01,72935,19.76,90896,5,275,16,0.872,953,719,43,12603.4,0.0211,337,boAt official store pages
+boAt,Earphone,boAt Nirvana Zenith Pro,"TWS earbuds, varied battery/feature sets",2025-07-01,76160,2.55,78153,5,225,39,1.0,701,670,44,4426.73,0.0055,94,boAt official store pages
+boAt,Earphone,boAt Nirvana Zenith Pro,"TWS earbuds, varied battery/feature sets",2025-08-01,85948,0.14,86068,5,214,21,1.0,879,786,19,5815.83,0.0005,107,boAt official store pages
+boAt,Earphone,boAt Nirvana Zenith Pro,"TWS earbuds, varied battery/feature sets",2025-09-01,80923,11.63,91573,5,317,30,0.916,811,1275,32,13187.73,0.0035,28,boAt official store pages
+boAt,Earphone,boAt Nirvana Zenith Pro,"TWS earbuds, varied battery/feature sets",2025-10-01,88092,0.72,88731,5,287,29,1.0,865,2443,24,19635.31,0.0062,39,boAt official store pages
+boAt,Earphone,boAt Nirvana Zenith Pro,"TWS earbuds, varied battery/feature sets",2025-11-01,86460,21.04,109498,5,240,29,0.961,686,2444,59,2325.24,0.0071,307,boAt official store pages
+boAt,Charger,boAt 65W PD Charger,PD USB-C chargers,2025-05-01,4322,3.2,4465,4,188,28,0.544,291,38,30,4192.34,0.0007,255,boAt accessories
+boAt,Charger,boAt 65W PD Charger,PD USB-C chargers,2025-06-01,4560,18.3,5581,4,158,4,0.292,270,115,61,13750.55,0.0123,286,boAt accessories
+boAt,Charger,boAt 65W PD Charger,PD USB-C chargers,2025-07-01,3891,12.85,4465,4,183,33,0.473,302,120,26,4826.53,0.0005,435,boAt accessories
+boAt,Charger,boAt 65W PD Charger,PD USB-C chargers,2025-08-01,4590,6.59,4914,4,199,10,0.55,314,182,23,16354.19,0.0005,197,boAt accessories
+boAt,Charger,boAt 65W PD Charger,PD USB-C chargers,2025-09-01,4152,4.82,4362,4,190,42,0.535,296,168,44,4243.65,0.0005,26,boAt accessories
+boAt,Charger,boAt 65W PD Charger,PD USB-C chargers,2025-10-01,4212,3.85,4381,4,175,22,0.559,270,167,26,2676.14,0.0302,147,boAt accessories
+boAt,Charger,boAt 65W PD Charger,PD USB-C chargers,2025-11-01,3709,0.64,3733,4,204,24,0.278,144,125,32,18741.32,0.0007,211,boAt accessories
+boAt,Charger,boAt 30W PD Charger,PD USB-C chargers,2025-05-01,993,9.29,1095,3,166,25,0.003,155,14,40,12419.94,0.0048,112,boAt accessories
+boAt,Charger,boAt 30W PD Charger,PD USB-C chargers,2025-06-01,958,7.6,1037,3,157,28,0.254,185,17,11,24952.85,0.0075,362,boAt accessories
+boAt,Charger,boAt 30W PD Charger,PD USB-C chargers,2025-07-01,1140,18.94,1406,3,205,38,-0.054,158,29,13,1381.83,0.0126,58,boAt accessories
+boAt,Charger,boAt 30W PD Charger,PD USB-C chargers,2025-08-01,1019,3.3,1054,3,145,22,0.062,190,39,20,14445.43,0.0125,252,boAt accessories
+boAt,Charger,boAt 30W PD Charger,PD USB-C chargers,2025-09-01,1177,0.0,1177,3,160,27,0.07,144,27,26,23215.73,0.0005,207,boAt accessories
+boAt,Charger,boAt 30W PD Charger,PD USB-C chargers,2025-10-01,965,28.98,1359,3,204,12,0.237,164,27,36,4943.63,0.0005,134,boAt accessories
+boAt,Charger,boAt 30W PD Charger,PD USB-C chargers,2025-11-01,1007,15.34,1189,3,185,21,-0.013,341,12,34,26961.29,0.0024,183,boAt accessories
+boAt,Speaker,boAt Stone 1900,Bluetooth speaker,2025-05-01,12071,12.41,13781,5,222,47,0.999,282,227,19,15190.05,0.0055,40,boAt audio products
+boAt,Speaker,boAt Stone 1900,Bluetooth speaker,2025-06-01,10181,12.31,11610,5,220,13,0.846,358,192,21,19002.01,0.0253,47,boAt audio products
+boAt,Speaker,boAt Stone 1900,Bluetooth speaker,2025-07-01,10611,22.85,13754,5,279,51,0.952,314,457,29,2612.23,0.0195,135,boAt audio products
+boAt,Speaker,boAt Stone 1900,Bluetooth speaker,2025-08-01,10384,6.9,11154,5,211,7,1.0,380,58,38,6195.96,0.0237,423,boAt audio products
+boAt,Speaker,boAt Stone 1900,Bluetooth speaker,2025-09-01,11497,1.73,11699,5,300,48,0.991,350,205,35,10809.69,0.0191,129,boAt audio products
+boAt,Speaker,boAt Stone 1900,Bluetooth speaker,2025-10-01,10148,25.68,13654,5,199,39,1.0,385,499,20,17943.37,0.0141,80,boAt audio products
+boAt,Speaker,boAt Stone 1900,Bluetooth speaker,2025-11-01,11867,10.05,13193,5,224,25,0.956,404,166,45,5593.96,0.0077,1,boAt audio products
+boAt,Speaker,boAt Stone 650,Bluetooth speaker,2025-05-01,11554,28.43,16144,3,160,28,0.063,403,189,27,21320.0,0.0052,134,boAt audio products
+boAt,Speaker,boAt Stone 650,Bluetooth speaker,2025-06-01,14128,4.69,14823,3,116,7,-0.118,457,505,40,15070.91,0.0247,205,boAt audio products
+boAt,Speaker,boAt Stone 650,Bluetooth speaker,2025-07-01,13161,15.48,15571,3,186,39,0.022,508,204,18,16009.33,0.003,189,boAt audio products
+boAt,Speaker,boAt Stone 650,Bluetooth speaker,2025-08-01,12838,8.94,14098,3,184,10,-0.181,513,215,23,25791.01,0.0176,61,boAt audio products
+boAt,Speaker,boAt Stone 650,Bluetooth speaker,2025-09-01,14589,8.94,16021,3,222,44,-0.074,447,193,55,23984.89,0.0061,50,boAt audio products
+boAt,Speaker,boAt Stone 650,Bluetooth speaker,2025-10-01,12064,23.15,15698,3,184,13,-0.008,524,246,36,480.42,0.0196,175,boAt audio products
+boAt,Speaker,boAt Stone 650,Bluetooth speaker,2025-11-01,12375,9.49,13673,3,147,13,0.298,871,221,32,14974.19,0.0132,107,boAt audio products
+boAt,Speaker,boAt Aavante Bar,Bluetooth speaker,2025-05-01,2779,18.83,3424,5,271,46,1.0,843,68,40,17267.85,0.0005,733,boAt audio products
+boAt,Speaker,boAt Aavante Bar,Bluetooth speaker,2025-06-01,2906,7.05,3126,5,223,27,0.838,763,139,52,1130.63,0.013,126,boAt audio products
+boAt,Speaker,boAt Aavante Bar,Bluetooth speaker,2025-07-01,3192,5.98,3395,5,290,52,1.0,832,86,38,3130.05,0.0282,641,boAt audio products
+boAt,Speaker,boAt Aavante Bar,Bluetooth speaker,2025-08-01,3213,5.75,3409,5,249,52,0.933,891,97,43,15042.64,0.0005,206,boAt audio products
+boAt,Speaker,boAt Aavante Bar,Bluetooth speaker,2025-09-01,2418,6.11,2575,5,203,26,1.0,736,82,26,12866.6,0.0119,373,boAt audio products
+boAt,Speaker,boAt Aavante Bar,Bluetooth speaker,2025-10-01,2548,9.24,2807,5,285,32,1.0,807,56,69,11851.85,0.0115,89,boAt audio products
+boAt,Speaker,boAt Aavante Bar,Bluetooth speaker,2025-11-01,2549,7.61,2759,5,283,31,0.853,533,85,48,4613.56,0.0069,6,boAt audio products
+Noise,Earphone,Noise ColorFit Pods Pro,"TWS earbuds, battery and ANC options",2025-05-01,77715,1.63,79003,3,181,43,-0.053,848,3680,49,1406.78,0.0017,464,Noise product listings
+Noise,Earphone,Noise ColorFit Pods Pro,"TWS earbuds, battery and ANC options",2025-06-01,73456,8.28,80087,3,137,32,0.049,667,3174,31,24903.95,0.0015,483,Noise product listings
+Noise,Earphone,Noise ColorFit Pods Pro,"TWS earbuds, battery and ANC options",2025-07-01,64091,13.1,73753,3,102,16,0.106,649,1167,18,7606.25,0.0259,63,Noise product listings
+Noise,Earphone,Noise ColorFit Pods Pro,"TWS earbuds, battery and ANC options",2025-08-01,79111,8.08,86065,3,151,36,-0.057,741,2261,50,7304.76,0.0049,194,Noise product listings
+Noise,Earphone,Noise ColorFit Pods Pro,"TWS earbuds, battery and ANC options",2025-09-01,72907,8.25,79463,3,88,9,0.019,694,2205,17,9425.46,0.0005,420,Noise product listings
+Noise,Earphone,Noise ColorFit Pods Pro,"TWS earbuds, battery and ANC options",2025-10-01,68507,18.41,83965,3,205,15,0.006,715,1664,24,9241.92,0.0029,210,Noise product listings
+Noise,Earphone,Noise ColorFit Pods Pro,"TWS earbuds, battery and ANC options",2025-11-01,66168,17.09,79807,3,232,36,-0.142,1115,1894,23,4626.6,0.0086,131,Noise product listings
+Noise,Earphone,Noise Buds VS204,"TWS earbuds, battery and ANC options",2025-05-01,46526,3.67,48299,3,175,20,0.097,268,371,49,18267.87,0.0005,27,Noise product listings
+Noise,Earphone,Noise Buds VS204,"TWS earbuds, battery and ANC options",2025-06-01,52480,13.72,60825,3,110,16,0.001,280,338,11,17749.77,0.0029,50,Noise product listings
+Noise,Earphone,Noise Buds VS204,"TWS earbuds, battery and ANC options",2025-07-01,61170,23.03,79473,3,240,48,-0.104,267,417,45,13190.12,0.0005,11,Noise product listings
+Noise,Earphone,Noise Buds VS204,"TWS earbuds, battery and ANC options",2025-08-01,54675,4.38,57179,3,139,24,0.236,228,2727,37,12246.81,0.0245,517,Noise product listings
+Noise,Earphone,Noise Buds VS204,"TWS earbuds, battery and ANC options",2025-09-01,50754,0.0,50754,3,171,22,0.223,266,898,26,21558.19,0.0051,146,Noise product listings
+Noise,Earphone,Noise Buds VS204,"TWS earbuds, battery and ANC options",2025-10-01,50134,3.5,51952,3,198,10,0.112,280,340,30,10264.99,0.0322,111,Noise product listings
+Noise,Earphone,Noise Buds VS204,"TWS earbuds, battery and ANC options",2025-11-01,59465,7.05,63975,3,175,20,0.154,755,1928,38,7895.33,0.0093,686,Noise product listings
+Noise,Earphone,Noise Buds Neo 3,"TWS earbuds, battery and ANC options",2025-05-01,21792,6.08,23203,4,168,12,0.453,660,974,46,21569.23,0.0103,221,Noise product listings
+Noise,Earphone,Noise Buds Neo 3,"TWS earbuds, battery and ANC options",2025-06-01,21126,1.29,21402,4,202,9,0.506,554,548,40,13475.99,0.0005,32,Noise product listings
+Noise,Earphone,Noise Buds Neo 3,"TWS earbuds, battery and ANC options",2025-07-01,17957,1.88,18301,4,168,32,0.515,692,773,12,22196.96,0.0005,344,Noise product listings
+Noise,Earphone,Noise Buds Neo 3,"TWS earbuds, battery and ANC options",2025-08-01,19659,9.12,21632,4,214,32,0.585,771,147,47,15780.89,0.014,297,Noise product listings
+Noise,Earphone,Noise Buds Neo 3,"TWS earbuds, battery and ANC options",2025-09-01,21225,0.0,21225,4,170,37,0.379,714,180,23,2818.5,0.0089,119,Noise product listings
+Noise,Earphone,Noise Buds Neo 3,"TWS earbuds, battery and ANC options",2025-10-01,17507,19.67,21794,4,213,14,0.7,552,837,35,15461.2,0.0201,380,Noise product listings
+Noise,Earphone,Noise Buds Neo 3,"TWS earbuds, battery and ANC options",2025-11-01,16958,16.87,20399,4,184,22,0.433,735,378,54,21213.35,0.0005,302,Noise product listings
+Noise,Earphone,Noise Tune Charge,"TWS earbuds, battery and ANC options",2025-05-01,68535,0.0,68535,3,214,14,0.249,867,672,13,2708.05,0.0079,179,Noise product listings
+Noise,Earphone,Noise Tune Charge,"TWS earbuds, battery and ANC options",2025-06-01,64880,20.41,81518,3,135,4,-0.059,687,918,23,21158.29,0.0198,72,Noise product listings
+Noise,Earphone,Noise Tune Charge,"TWS earbuds, battery and ANC options",2025-07-01,67762,12.84,77744,3,243,31,0.176,692,1855,68,12795.57,0.0131,219,Noise product listings
+Noise,Earphone,Noise Tune Charge,"TWS earbuds, battery and ANC options",2025-08-01,70512,21.7,90054,3,146,36,0.07,695,3185,14,8068.73,0.0005,288,Noise product listings
+Noise,Earphone,Noise Tune Charge,"TWS earbuds, battery and ANC options",2025-09-01,66289,18.33,81167,3,206,7,0.004,674,1309,15,14588.71,0.0168,197,Noise product listings
+Noise,Earphone,Noise Tune Charge,"TWS earbuds, battery and ANC options",2025-10-01,56154,17.26,67868,3,237,50,0.017,663,1806,7,665.19,0.0042,314,Noise product listings
+Noise,Earphone,Noise Tune Charge,"TWS earbuds, battery and ANC options",2025-11-01,52256,5.37,55221,3,249,26,-0.256,343,2542,34,6138.79,0.0046,240,Noise product listings
+Noise,Charger,Noise 30W Charger,USB-C PD chargers,2025-05-01,3361,9.47,3713,3,173,31,0.157,294,147,26,8967.05,0.0086,242,Noise accessories
+Noise,Charger,Noise 30W Charger,USB-C PD chargers,2025-06-01,3457,17.24,4177,3,154,22,0.013,248,133,39,8977.99,0.0101,287,Noise accessories
+Noise,Charger,Noise 30W Charger,USB-C PD chargers,2025-07-01,3472,16.8,4173,3,120,28,-0.015,275,100,9,3560.89,0.0143,37,Noise accessories
+Noise,Charger,Noise 30W Charger,USB-C PD chargers,2025-08-01,3320,16.75,3988,3,194,16,-0.096,212,45,33,5641.32,0.0048,35,Noise accessories
+Noise,Charger,Noise 30W Charger,USB-C PD chargers,2025-09-01,3524,0.0,3524,3,163,35,0.198,221,68,27,21390.18,0.0005,391,Noise accessories
+Noise,Charger,Noise 30W Charger,USB-C PD chargers,2025-10-01,4169,16.47,4991,3,174,41,-0.125,270,115,34,16156.59,0.0196,864,Noise accessories
+Noise,Charger,Noise 30W Charger,USB-C PD chargers,2025-11-01,3839,18.73,4724,3,144,24,-0.109,195,23,23,10203.2,0.0058,366,Noise accessories
+Noise,Charger,Noise 65W Charger,USB-C PD chargers,2025-05-01,3098,17.76,3767,3,203,33,-0.049,95,154,63,13572.64,0.0047,250,Noise accessories
+Noise,Charger,Noise 65W Charger,USB-C PD chargers,2025-06-01,3395,14.39,3966,3,210,32,-0.084,102,36,30,23923.39,0.0005,390,Noise accessories
+Noise,Charger,Noise 65W Charger,USB-C PD chargers,2025-07-01,3470,19.68,4320,3,225,17,-0.131,85,149,29,2841.55,0.0091,65,Noise accessories
+Noise,Charger,Noise 65W Charger,USB-C PD chargers,2025-08-01,3600,16.73,4323,3,207,12,-0.096,111,133,7,8382.96,0.0065,61,Noise accessories
+Noise,Charger,Noise 65W Charger,USB-C PD chargers,2025-09-01,3329,13.35,3842,3,178,16,-0.051,87,19,40,1353.13,0.0296,9,Noise accessories
+Noise,Charger,Noise 65W Charger,USB-C PD chargers,2025-10-01,2776,13.71,3217,3,145,22,0.169,87,93,29,23714.46,0.0005,93,Noise accessories
+Noise,Charger,Noise 65W Charger,USB-C PD chargers,2025-11-01,3226,1.69,3281,3,150,4,0.019,127,17,34,11184.11,0.0005,76,Noise accessories
+Noise,Wearable,Noise ColorFit Ultra 4,Smartwatch with fitness sensors,2025-05-01,19077,15.47,22568,3,173,12,-0.015,358,585,9,21955.85,0.0169,308,Noise wearable products
+Noise,Wearable,Noise ColorFit Ultra 4,Smartwatch with fitness sensors,2025-06-01,21812,3.69,22648,3,222,10,-0.104,335,197,33,19809.75,0.0005,114,Noise wearable products
+Noise,Wearable,Noise ColorFit Ultra 4,Smartwatch with fitness sensors,2025-07-01,21812,1.99,22255,3,158,23,-0.207,408,889,24,11170.05,0.0167,126,Noise wearable products
+Noise,Wearable,Noise ColorFit Ultra 4,Smartwatch with fitness sensors,2025-08-01,19789,11.75,22424,3,224,46,-0.141,336,308,40,17778.61,0.0172,461,Noise wearable products
+Noise,Wearable,Noise ColorFit Ultra 4,Smartwatch with fitness sensors,2025-09-01,16984,0.0,16984,3,191,37,-0.061,358,719,9,4894.78,0.0108,264,Noise wearable products
+Noise,Wearable,Noise ColorFit Ultra 4,Smartwatch with fitness sensors,2025-10-01,21679,0.0,21679,3,169,10,0.07,387,726,7,8514.18,0.0101,248,Noise wearable products
+Noise,Wearable,Noise ColorFit Ultra 4,Smartwatch with fitness sensors,2025-11-01,21427,21.01,27126,3,152,20,0.113,684,125,18,19058.4,0.0177,420,Noise wearable products
+Noise,Wearable,NoiseFit Evolve 3,Smartwatch with fitness sensors,2025-05-01,19954,12.16,22716,3,188,6,0.044,621,492,35,3342.73,0.0039,142,Noise wearable products
+Noise,Wearable,NoiseFit Evolve 3,Smartwatch with fitness sensors,2025-06-01,21613,4.55,22643,3,156,30,-0.178,642,222,31,15583.93,0.0077,264,Noise wearable products
+Noise,Wearable,NoiseFit Evolve 3,Smartwatch with fitness sensors,2025-07-01,20076,8.23,21876,3,43,4,0.244,472,945,28,16976.22,0.0079,18,Noise wearable products
+Noise,Wearable,NoiseFit Evolve 3,Smartwatch with fitness sensors,2025-08-01,21724,6.47,23227,3,87,5,0.194,631,212,45,19648.36,0.0005,189,Noise wearable products
+Noise,Wearable,NoiseFit Evolve 3,Smartwatch with fitness sensors,2025-09-01,20357,4.73,21368,3,152,14,-0.038,667,950,29,21707.12,0.0099,2,Noise wearable products
+Noise,Wearable,NoiseFit Evolve 3,Smartwatch with fitness sensors,2025-10-01,19766,13.61,22880,3,229,16,-0.111,606,140,44,14888.17,0.0245,300,Noise wearable products
+Noise,Wearable,NoiseFit Evolve 3,Smartwatch with fitness sensors,2025-11-01,22696,11.65,25689,3,208,50,-0.068,382,1073,36,20821.82,0.0196,233,Noise wearable products

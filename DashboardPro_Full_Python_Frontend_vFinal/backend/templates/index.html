@@ -1,0 +1,1591 @@
+ <!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Pro</title>
+    
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- ApexCharts for interactive charts -->
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+    
+    <!-- Lucide Icons for beautiful icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* Use the Inter font family */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #020617; /* bg-slate-950 */
+            color: #f1f5f9;
+            /* NEW: Subtle gradient background per prompt 1 */
+            background-image: radial-gradient(at 80% 10%, rgba(124, 58, 237, 0.1), transparent 40%), 
+                              radial-gradient(at 20% 90%, rgba(59, 130, 246, 0.1), transparent 40%);
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+        
+        /* NEW: Advanced Glassmorphism for full-page overlays (Login, etc.) */
+        .glass-overlay {
+            background: rgba(15, 23, 42, 0.7); /* bg-slate-900/70 */
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(51, 65, 85, 0.3); /* border-slate-700/30 */
+        }
+        
+        /* NEW: Glassmorphism for dashboard cards per prompt 3 */
+        .card-glass {
+            background: rgba(30, 41, 59, 0.6); /* bg-slate-800/60 */
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(51, 65, 85, 0.5); /* border-slate-700/50 */
+            transition: all 0.3s ease;
+        }
+        .card-glass:hover {
+            border-color: rgba(100, 116, 139, 0.8); /* hover:border-slate-500/80 */
+        }
+
+        /* Custom scrollbar for a modern feel */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #475569; }
+        
+        /* Custom styles for ApexCharts tooltips */
+        .apexcharts-tooltip {
+            background: #1e293b !important;
+            border-color: #334155 imporant;
+        }
+        .apexcharts-tooltip-title {
+          background: #111827 !important;
+          border-bottom: 1px solid #334155 !important;
+        }
+        
+        /* NEW: Glowing inputs per prompt 1 */
+        .input-glass {
+            background-color: rgba(30, 41, 59, 0.5) !important; /* bg-slate-800/50 */
+            border: 1px solid rgba(51, 65, 85, 0.5) !important; /* border-slate-700/50 */
+            transition: all 0.3s ease;
+        }
+        .input-glass:focus {
+            box-shadow: 0 0 20px 5px rgba(139, 92, 246, 0.2);
+            border-color: #8b5cf6 !important; /* focus:border-violet-500 */
+            outline: none;
+        }
+
+        /* NEW: Glowing button style per prompt 1 */
+        .btn-glow {
+            box-shadow: 0 4px 14px 0 rgba(139, 92, 246, 0.3); /* shadow-lg shadow-violet-500/30 */
+        }
+        .btn-glow:hover {
+             box-shadow: 0 6px 20px 0 rgba(139, 92, 246, 0.4); /* hover:shadow-xl hover:shadow-violet-500/40 */
+        }
+
+        /* NEW: Outline button style per landing page prompt */
+        .btn-outline {
+            background-color: transparent;
+            border: 1px solid #a78bfa; /* border-violet-400 */
+            color: #c4b5fd; /* text-violet-300 */
+            transition: all 0.3s ease;
+        }
+        .btn-outline:hover {
+            background-color: rgba(139, 92, 246, 0.1); /* hover:bg-violet-500/10 */
+            color: #ddd6fe; /* hover:text-violet-200 */
+            box-shadow: 0 0 15px 0 rgba(139, 92, 246, 0.2);
+        }
+        
+        /* NEW: Gray outline button for "Cancel" */
+        .btn-outline-gray {
+            background-color: transparent;
+            border: 1px solid #475569; /* border-slate-600 */
+            color: #9ca3af; /* text-slate-400 */
+            transition: all 0.3s ease;
+        }
+        .btn-outline-gray:hover {
+            background-color: rgba(71, 85, 105, 0.2); /* hover:bg-slate-600/20 */
+            color: #cbd5e1; /* hover:text-slate-300 */
+            border-color: #64748b; /* hover:border-slate-500 */
+        }
+
+
+        /* Entrance animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes fadeOut {
+            from { opacity: 1; }
+            to { opacity: 0; }
+        }
+        @keyframes slideInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes loading-bar {
+            0% { width: 0%; }
+            100% { width: 100%; }
+        }
+        .fade-in { animation: fadeIn 0.5s ease-out forwards; }
+        .fade-out { animation: fadeOut 0.5s ease-out forwards; }
+        .slide-in-up { animation: slideInUp 0.6s ease-out forwards; }
+        .loading-bar-inner {
+            animation: loading-bar 2s ease-out forwards;
+        }
+        
+        /* Price Slider Styles (Unchanged) */
+        .price-slider-container { position: relative; height: 20px; }
+        .price-slider-container input[type=range] { -webkit-appearance: none; position: absolute; width: 100%; background: transparent; pointer-events: none; }
+        .price-slider-container input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; height: 18px; width: 18px; background: #c4b5fd; border: 3px solid #7c3aed; border-radius: 50%; cursor: pointer; pointer-events: auto; margin-top: -7px; position: relative; z-index: 10; }
+        .price-slider-track { position: absolute; width: 100%; height: 4px; background: #475569; top: 8px; border-radius: 2px; z-index: 1; }
+        #price-slider-range { position: absolute; height: 4px; background: #8b5cf6; top: 8px; border-radius: 2px; z-index: 2; }
+
+         /* Disabled button style */
+        button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+        
+        /* NEW: Dashboard Sidebar Navigation (Prompt 3) */
+        .sidebar-nav-link {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem; /* gap-3 */
+            padding: 0.75rem 1rem; /* p-3 px-4 */
+            border-radius: 0.5rem; /* rounded-lg */
+            font-weight: 500; /* font-medium */
+            color: #cbd5e1; /* text-slate-300 */
+            transition: all 0.2s ease;
+        }
+        .sidebar-nav-link:hover {
+            background-color: rgba(51, 65, 85, 0.7); /* hover:bg-slate-700/70 */
+            color: #f1f5f9; /* hover:text-slate-100 */
+        }
+        .sidebar-nav-link.active {
+            background-color: #8b5cf6; /* bg-violet-600 */
+            color: white;
+            box-shadow: 0 4px 14px 0 rgba(139, 92, 246, 0.3); /* shadow-lg shadow-violet-500/30 */
+        }
+        
+        /* Toggle Switch Styles (Violet Theme) */
+        .toggle-label { position: relative; display: inline-flex; align-items: center; cursor: pointer; }
+        .toggle-input { opacity: 0; width: 0; height: 0; }
+        .toggle-slider { width: 44px; height: 24px; background-color: #334155; border-radius: 9999px; transition: background-color 0.2s ease; position: relative; }
+        .toggle-slider::before { content: ""; position: absolute; left: 4px; top: 4px; width: 16px; height: 16px; background-color: white; border-radius: 50%; transition: transform 0.2s ease; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+        .toggle-input:checked + .toggle-slider { background-color: #8b5cf6; }
+        .toggle-input:checked + .toggle-slider::before { transform: translateX(20px); }
+        .live-text { display: none; align-items: center; gap: 6px; color: #c4b5fd; font-weight: 500; font-size: 0.875rem; }
+        .live-text::before { content: ""; width: 8px; height: 8px; background-color: #c4b5fd; border-radius: 50%; animation: pulse 1.5s infinite; }
+        .toggle-input:checked ~ .live-text { display: inline-flex; }
+        .toggle-input:checked ~ .not-live-text { display: none; }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+
+        /* File input button styling per prompt 2 */
+        input[type="file"]::file-selector-button {
+            border-radius: 0.5rem; /* rounded-lg */
+            border: 0;
+            font-weight: 600;
+            background-color: #8b5cf6; /* bg-violet-600 */
+            color: white;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            padding: 0.5rem 1rem;
+            margin-right: 1rem;
+            box-shadow: 0 4px 14px 0 rgba(139, 92, 246, 0.3); /* shadow-lg shadow-violet-500/30 */
+        }
+        input[type="file"]::file-selector-button:hover {
+            background-color: #7c3aed; /* hover:bg-violet-700 */
+            box-shadow: 0 6px 20px 0 rgba(139, 92, 246, 0.4); /* hover:shadow-xl hover:shadow-violet-500/40 */
+        }
+        /* Style the file input itself */
+        input[type="file"] {
+            font-size: 0.875rem;
+            color: #9ca3af; /* text-slate-400 */
+        }
+
+    </style>
+</head>
+<body class="bg-slate-950">
+
+    <!-- NEW: GLOBAL HEADER (For all pages) -->
+    <header id="app-header" class="fixed top-0 left-0 right-0 z-40 h-16 bg-slate-900/60 backdrop-blur-lg border-b border-slate-700/50 hidden">
+        <div class="container mx-auto h-full flex items-center justify-between px-6">
+            <!-- Logo -->
+            <a href="#" id="logo-link" class="flex items-center gap-2">
+                <div class="p-2 bg-violet-600 rounded-lg shadow-lg shadow-violet-500/50">
+                    <i data-lucide="bar-chart-2" class="text-white w-5 h-5"></i>
+                </div>
+                <span class="text-xl font-bold text-white">Dashboard Pro</span>
+            </a>
+            
+            <!-- Dynamic Nav Content (Filled by JS) -->
+            <div id="header-nav-content"></div>
+        </div>
+    </header>
+    
+    <!-- NEW: LANDING PAGE (PROMPT 1) -->
+    <div id="landing-screen" class="fixed inset-0 z-30 pt-24 pb-10 flex flex-col items-center p-4 glass-overlay hidden overflow-y-auto">
+        <!-- Hero Section -->
+        <div class="w-full max-w-4xl text-center flex flex-col items-center slide-in-up">
+            <h1 class="text-5xl md:text-6xl font-extrabold text-white mb-6" style="text-shadow: 0 0 30px rgba(139, 92, 246, 0.5);">
+                Welcome to Dashboard Pro
+            </h1>
+            <h2 class="text-2xl md:text-3xl font-semibold text-violet-300 mb-6">
+                Your All-in-One Product Analytics Solution
+            </h2>
+            <p class="text-lg text-slate-300 max-w-2xl mx-auto mb-10">
+                Analyze, visualize, and understand your product performance with real-time insights. Dashboard Pro helps you track sales, monitor customer sentiment, and optimize your business strategy — all in one place.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+                <button id="hero-go-to-login-btn" class="flex items-center justify-center gap-2 bg-violet-600 hover:bg-violet-700 text-white font-semibold py-3 px-6 rounded-lg focus:outline-none focus:ring-2 focus:ring-violet-400 btn-glow transition-all duration-300">
+                    Login to Dashboard
+                </button>
+                <button class="flex items-center justify-center gap-2 text-white font-semibold py-3 px-6 rounded-lg focus:outline-none focus:ring-2 focus:ring-violet-400 btn-outline transition-all duration-300">
+                    Explore Features
+                </button>
+            </div>
+        </div>
+
+        <!-- Feature Cards Section -->
+        <div class="w-full max-w-6xl mx-auto mt-20 slide-in-up" style="animation-delay: 200ms;">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Feature 1 -->
+                <div class="card-glass p-6 rounded-lg">
+                    <div class="w-12 h-12 p-3 bg-violet-500/20 rounded-lg flex items-center justify-center text-violet-400 mb-4">
+                        <i data-lucide="sparkles"></i>
+                    </div>
+                    <h3 class="font-semibold text-white mb-1">AI Insights</h3>
+                    <p class="text-sm text-slate-400">Leverage AI to get instant summaries and find anomalies.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="card-glass p-6 rounded-lg">
+                    <div class="w-12 h-12 p-3 bg-green-500/20 rounded-lg flex items-center justify-center text-green-400 mb-4">
+                        <i data-lucide="activity"></i>
+                    </div>
+                    <h3 class="font-semibold text-white mb-1">Real-Time Sales Tracking</h3>
+                    <p class="text-sm text-slate-400">Watch your sales and stock levels update live.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="card-glass p-6 rounded-lg">
+                    <div class="w-12 h-12 p-3 bg-blue-500/20 rounded-lg flex items-center justify-center text-blue-400 mb-4">
+                        <i data-lucide="layout-dashboard"></i>
+                    </div>
+                    <h3 class="font-semibold text-white mb-1">Custom Dashboards</h3>
+                    <p class="text-sm text-slate-400">Tailor your view to see the metrics that matter most.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="card-glass p-6 rounded-lg">
+                    <div class="w-12 h-12 p-3 bg-pink-500/20 rounded-lg flex items-center justify-center text-pink-400 mb-4">
+                        <i data-lucide="pie-chart"></i>
+                    </div>
+                    <h3 class="font-semibold text-white mb-1">Data Visualization Tools</h3>
+                    <p class="text-sm text-slate-400">Beautiful, interactive charts for complex data.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Testimonial Section -->
+        <div class="mt-16 text-center slide-in-up" style="animation-delay: 400ms;">
+            <p class="text-lg text-slate-400 font-medium">"Trusted by 5,000+ businesses worldwide"</p>
+        </div>
+    </div>
+
+
+    <!-- LOGIN SCREEN (PROMPT 1) -->
+    <div id="login-screen" class="fixed inset-0 z-30 pt-16 flex items-center justify-center p-4 glass-overlay hidden">
+        <!-- Card updated with new glass effect -->
+        <div class="w-full max-w-sm bg-slate-800/80 backdrop-blur-lg border border-slate-700/50 p-8 rounded-2xl shadow-2xl slide-in-up">
+            <h2 class="text-2xl font-bold text-white text-center mb-6">Sign in to your account</h2>
+            <form id="login-form" class="space-y-4">
+                <div>
+                    <label for="phone" class="block text-sm font-medium text-slate-300">Phone Number</label>
+                    <input type="tel" id="login-phone" placeholder="e.g., 1234567890" pattern="[0-9]{10}" title="Must be 10 digits" class="mt-1 w-full rounded-md p-2 text-sm text-slate-200 input-glass" required>
+                </div>
+                <div>
+                    <div class="flex justify-between items-center">
+                        <label for="password" class="block text-sm font-medium text-slate-300">Password</label>
+                        <a href="#" class="text-xs font-medium text-violet-400 hover:text-violet-300">Forgot Password?</a>
+                    </div>
+                    <input type="password" id="login-password" placeholder="••••••••" class="mt-1 w-full rounded-md p-2 text-sm text-slate-200 input-glass" required>
+                </div>
+                <p id="login-error" class="text-xs text-rose-400 text-center h-4"></p>
+                <button type="submit" class="w-full flex items-center justify-center gap-2 bg-violet-600 hover:bg-violet-700 text-white font-semibold py-2.5 px-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-violet-400 btn-glow transition-all duration-300">
+                    Login
+                </button>
+                <p class="text-sm text-slate-400 text-center pt-2">
+                    New user? <button type="button" id="show-register-btn" class="font-medium text-violet-400 hover:text-violet-300">Register here</button>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <!-- REGISTER SCREEN (PROMPT 1 STYLE) -->
+    <div id="register-screen" class="fixed inset-0 z-30 pt-16 hidden items-center justify-center p-4 glass-overlay">
+        <div class="w-full max-w-sm bg-slate-800/80 backdrop-blur-lg border border-slate-700/50 p-8 rounded-2xl shadow-2xl slide-in-up">
+            <h2 class="text-2xl font-bold text-white text-center mb-6">Create your account</h2>
+            <form id="register-form" class="space-y-4">
+                <div>
+                    <label for="phone" class="block text-sm font-medium text-slate-300">Phone Number</label>
+                    <input type="tel" id="register-phone" placeholder="Enter a 10-digit number" pattern="[0-9]{10}" title="Must be 10 digits" class="mt-1 w-full rounded-md p-2 text-sm text-slate-200 input-glass" required>
+                </div>
+                <div>
+                    <label for="password" class="block text-sm font-medium text-slate-300">New Password</label>
+                    <input type="password" id="register-password" placeholder="••••••••" class="mt-1 w-full rounded-md p-2 text-sm text-slate-200 input-glass" required>
+                </div>
+                <p id="register-error" class="text-xs text-rose-400 text-center h-4"></p>
+                <button type="submit" class="w-full flex items-center justify-center gap-2 bg-violet-600 hover:bg-violet-700 text-white font-semibold py-2.5 px-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-violet-400 btn-glow transition-all duration-300">
+                    Register
+                </button>
+                <p class="text-sm text-slate-400 text-center pt-2">
+                    Already have an account? <button type="button" id="show-login-btn" class="font-medium text-violet-400 hover:text-violet-300">Login here</button>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <!-- WELCOME PRE-LOADER SCREEN -->
+    <div id="welcome-screen" class="fixed inset-0 z-50 hidden items-center justify-center p-4 glass-overlay">
+        <div class="w-full max-w-md text-center">
+            <div class="w-16 h-16 bg-violet-600 rounded-full flex items-center justify-center text-white mx-auto mb-6 shadow-lg shadow-violet-500/50">
+                <i data-lucide="bar-chart-2" class="w-8 h-8"></i>
+            </div>
+            <h2 class="text-3xl font-bold text-white mb-2">Welcome, <span id="welcome-user" class="text-violet-300"></span>!</h2>
+            <p class="text-slate-300 mb-8">Initializing your professional dashboard...</p>
+            
+            <div class="w-full bg-slate-700 rounded-full h-2.5 mb-2">
+                <div class="bg-violet-600 h-2.5 rounded-full loading-bar-inner"></div>
+            </div>
+            <p id="loading-status-text" class="text-sm text-slate-400">Booting up...</p>
+        </div>
+    </div>
+
+    <!-- PRODUCT SELECTION SCREEN (PROMPT 2) - UPDATED -->
+    <div id="product-selection-screen" class="fixed inset-0 z-30 pt-24 pb-10 flex flex-col items-center p-4 glass-overlay hidden overflow-y-auto">
+        <div class="w-full max-w-5xl text-center mb-8 slide-in-up">
+            <h1 class="text-3xl font-bold text-white mb-2">Welcome back, Ayush 👋</h1>
+            <p class="text-lg text-slate-300 max-w-3xl mx-auto">
+                Ready to analyze your next dataset? Upload a file to explore insights instantly.
+            </p>
+            <p class="text-sm text-slate-400 max-w-2xl mx-auto mt-2">
+                Our engine automatically analyzes your uploaded data to uncover performance trends and actionable insights.
+            </p>
+        </div>
+
+        <div class="w-full max-w-5xl grid grid-cols-1 md:grid-cols-3 gap-6 slide-in-up" style="animation-delay: 100ms;">
+            <!-- Main Card -->
+            <div class="md:col-span-2 card-glass p-8 rounded-2xl shadow-2xl">
+                <h2 class="text-2xl font-bold text-white mb-6">Select a Product to Analyze</h2>
+                <div class="space-y-5">
+                    <!-- STEP 1: FILE UPLOAD (STYLED PER PROMPT 2) -->
+                    <div>
+                        <label class="block text-sm font-medium text-slate-300 mb-2 flex items-center gap-2">
+                            <i data-lucide="upload-cloud" class="w-4 h-4 text-violet-400"></i>
+                            1️⃣ Upload Your CSV
+                        </label>
+                        <input type="file" id="csv-upload-input" accept=".csv" class="w-full text-sm text-slate-400 rounded-lg input-glass p-2">
+                        <p id="csv-status" class="text-xs text-amber-400 mt-2 h-3">Please upload a file to begin.</p>
+                    </div>
+                    <!-- STEP 2: CATEGORY -->
+                    <div>
+                        <label class="block text-sm font-medium text-slate-300 mb-2 flex items-center gap-2">
+                            <i data-lucide="layout-grid" class="w-4 h-4 text-violet-400"></i>
+                            2️⃣ Select Category
+                        </label>
+                        <select id="product-select-category" class="w-full rounded-md p-2.5 text-sm text-slate-200 input-glass" disabled>
+                            <option>Please upload a file first</option>
+                        </select>
+                    </div>
+                    <!-- STEP 3: BRAND -->
+                    <div>
+                        <label class="block text-sm font-medium text-slate-300 mb-2 flex items-center gap-2">
+                            <i data-lucide="tag" class="w-4 h-4 text-violet-400"></i>
+                            3️⃣ Select Brand
+                        </label>
+                        <select id="product-select-brand" class="w-full rounded-md p-2.5 text-sm text-slate-200 input-glass" disabled></select>
+                    </div>
+                    <!-- STEP 4: MODEL -->
+                    <div>
+                        <label class="block text-sm font-medium text-slate-300 mb-2 flex items-center gap-2">
+                            <i data-lucide="package" class="w-4 h-4 text-violet-400"></i>
+                            4️⃣ Select Product Model
+                        </label>
+                        <select id="product-select-model" class="w-full rounded-md p-2.5 text-sm text-slate-200 input-glass" disabled></select>
+                    </div>
+                    
+                    <p class="text-xs text-slate-400 pt-2">Tip: You can refine analysis later in your dashboard filters.</p>
+                    
+                    <div class="flex gap-4 pt-2">
+                        <button id="view-dashboard-btn" class="w-full flex items-center justify-center gap-2 bg-violet-600 hover:bg-violet-700 text-white font-semibold py-2.5 px-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-violet-400 btn-glow transition-all duration-300" disabled>
+                            View Dashboard
+                        </button>
+                        <button id="cancel-upload-btn" class="w-full flex items-center justify-center gap-2 font-semibold py-2.5 px-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-slate-500 btn-outline-gray transition-all duration-300">
+                            Cancel
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Info Panel (Right) -->
+            <div class="md:col-span-1 card-glass p-6 rounded-2xl shadow-2xl h-fit">
+                <h4 class="font-semibold text-white mb-3">Upload Guidelines</h4>
+                <p class="text-sm text-slate-300 mb-4">
+                    Dashboard Pro supports <strong class="text-slate-100">.csv</strong> and <strong class="text-slate-100">.xlsx</strong> formats. Max file size: <strong class="text-slate-100">25MB</strong>.
+                </p>
+                <p class="text-sm text-slate-300 mb-4">
+                    Your data remains private and is deleted after 24 hours.
+                </p>
+                <h5 class="font-medium text-slate-200 text-sm mb-2">Supported Fields:</h5>
+                <ul class="list-disc list-inside text-sm text-slate-400 space-y-1">
+                    <li>Date (month_start)</li>
+                    <li>Price (price)</li>
+                    <li>Rating (review_rating)</li>
+                    <li>Sales (sales)</li>
+                </ul>
+                <div class="h-px bg-slate-700 my-4"></div>
+                <p class="text-sm text-slate-400 mb-4">
+                    <span class="text-slate-500">Last upload: 2 hours ago.</span>
+                </p>
+                <p class="text-sm text-slate-400">
+                    Need help? Visit our <a href="#" class="text-violet-400 hover:underline">Documentation</a> or <a href="#" class="text-violet-400 hover:underline">Contact Support</a>.
+                </p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- MAIN DASHBOARD WRAPPER (PROMPT 3) -->
+    <!-- This wrapper is no longer hidden, but its children are -->
+    <div id="dashboard-wrapper" class="hidden pt-16">
+        <!-- Sidebar (Styled with glass-effect) -->
+        <aside class="fixed top-16 left-0 w-64 h-full p-4 glass-effect flex flex-col z-20">
+            <!-- NEW: Sidebar Navigation (Prompt 3) -->
+            <nav class="flex flex-col space-y-2">
+                <a href="#" class="sidebar-nav-link active" data-tab="overview">
+                    <i data-lucide="layout-dashboard" class="w-4 h-4"></i>
+                    <span>Overview</span>
+                </a>
+                <a href="#" class="sidebar-nav-link" data-tab="sales-deep-dive">
+                    <i data-lucide="trending-up" class="w-4 h-4"></i>
+                    <span>Sales Deep Dive</span>
+                </a>
+                <a href="#" class="sidebar-nav-link" data-tab="customer-insights">
+                    <i data-lucide="smile" class="w-4 h-4"></i>
+                    <span>Customer Insights</span>
+                </a>
+                <a href="#" class="sidebar-nav-link" data-tab="settings" onclick="event.preventDefault()">
+                    <i data-lucide="settings" class="w-4 h-4"></i>
+                    <span>Settings</span>
+                </a>
+            </nav>
+
+            <!-- Spacer -->
+            <div class="h-px bg-slate-700 my-4"></div>
+
+            <!-- DYNAMIC KPI HEADER (Moved inside sidebar) -->
+            <div id="sidebar-header" class="mb-4">
+                <!-- This will be populated by JavaScript -->
+            </div>
+            
+            <!-- Advanced Filters (Moved inside sidebar) -->
+            <div class="flex-1 flex flex-col min-h-0">
+                <h3 class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-3">Refine Analysis</h3>
+                <div class="space-y-5 overflow-y-auto flex-1 pr-2">
+                    <!-- Date & Price Filters -->
+                    <div>
+                        <div class="flex flex-col gap-4 text-sm">
+                            <div>
+                                <label class="block text-sm font-medium text-slate-300 mb-1">Date Range</label>
+                                <div class="flex gap-2 items-center">
+                                    <input type="month" id="start-date-filter" class="w-full rounded-md py-2 px-1 text-sm text-slate-200 min-w-0 input-glass">
+                                    <span class="text-slate-400">to</span>
+                                    <input type="month" id="end-date-filter" class="w-full rounded-md py-2 px-1 text-sm text-slate-200 min-w-0 input-glass">
+                                </div>
+                            </div>
+                            <div>
+                                <label for="price-range-slider" class="flex justify-between items-center text-slate-300 mb-2">
+                                    <span>Price Range</span>
+                                    <span id="price-range-value" class="font-semibold text-violet-400"></span>
+                                </label>
+                                <div class="price-slider-container">
+                                    <div class="price-slider-track"></div>
+                                    <div id="price-slider-range"></div>
+                                    <input type="range" id="min-price-slider" class="w-full">
+                                    <input type="range" id="max-price-slider" class="w-full">
+                                </div>
+                            </div>
+                            <button id="reset-filters-btn" class="text-xs text-slate-300 bg-slate-700/50 hover:bg-slate-700 transition flex items-center justify-center gap-1 py-1.5 rounded-md">
+                                <i data-lucide="rotate-cw" class="w-3 h-3"></i> Reset Date & Price
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LOGOUT BUTTON -->
+            <div class="mt-4 pt-4 border-t border-slate-700">
+                <button id="logout-btn" class="w-full sidebar-nav-link text-rose-400 hover:bg-rose-500/20 hover:text-rose-300">
+                    <i data-lucide="log-out" class="w-4 h-4"></i>
+                    <span>Logout</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content (Padded to account for sidebar) -->
+        <main class="flex-1 p-8 overflow-y-auto ml-64">
+            <header class="mb-8 fade-in flex justify-between items-center">
+                <!-- Main Title & Realistic Text (Prompt 3) -->
+                <div>
+                    <h1 id="main-title" class="text-3xl font-bold text-white transition-all duration-300"></h1>
+                    <p id="main-subtitle" class="text-slate-400 mt-1 transition-all duration-300"></p>
+                </div>
+                
+                <!-- "LIVE MODE" TOGGLE -->
+                <div class="flex items-center gap-3">
+                    <label class="toggle-label" for="live-mode-toggle">
+                        <input type="checkbox" id="live-mode-toggle" class="toggle-input">
+                        <span class="toggle-slider"></span>
+                        <span class="ml-3 live-text">LIVE</span>
+                        <span class="ml-3 not-live-text text-sm text-slate-400">Go Live</span>
+                    </label>
+                </div>
+            </header>
+
+            <!-- Old Tab Navigation is REMOVED -->
+
+            <div id="dashboard-grid">
+                <!-- Tab Content: Overview (Cards styled per Prompt 3) -->
+                <div class="tab-content" id="tab-overview">
+                    <div id="kpi-cards" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8"></div>
+                    <div class="grid grid-cols-1 lg:grid-cols-5 gap-6">
+                         <div id="sales-trend-chart" class="card-glass p-6 rounded-lg lg:col-span-3"></div>
+                         <div id="inventory-chart" class="card-glass p-6 rounded-lg lg:col-span-2"></div>
+                    </div>
+                </div>
+
+                <!-- Tab Content: Sales Deep Dive -->
+                <div class="tab-content hidden" id="tab-sales-deep-dive">
+                    <div class="grid grid-cols-1 lg:grid-cols-5 gap-6">
+                        <div id="sales-heatmap-chart" class="card-glass p-6 rounded-lg lg:col-span-3"></div>
+                        <div id="ad-spend-chart" class="card-glass p-6 rounded-lg lg:col-span-2"></div>
+                    </div>
+                </div>
+
+                <!-- Tab Content: Customer Insights -->
+                <div class="tab-content hidden" id="tab-customer-insights">
+                     <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                        <div id="rating-distribution-chart" class="card-glass p-6 rounded-lg"></div>
+                        <div id="brand-comparison-radar" class="card-glass p-6 rounded-lg"></div>
+                    </div>
+                </div>
+                
+                <!-- Tab Content: Settings (Placeholder) -->
+                <div class="tab-content hidden" id="tab-settings">
+                     <div class="card-glass p-6 rounded-lg">
+                        <h2 class="text-2xl font-bold text-white mb-4">Settings</h2>
+                        <p class="text-slate-300">This is a placeholder for the settings page. More options could be added here.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <!-- NEW: GLOBAL FOOTER (For all pages) -->
+    <footer id="app-footer" class="fixed bottom-0 left-0 right-0 z-40 h-10 bg-slate-900/80 backdrop-blur-lg border-t border-slate-700/50 hidden">
+        <div class="container mx-auto h-full flex items-center justify-between px-6 text-xs text-slate-500">
+            <p>© 2025 Dashboard Pro Inc.</p>
+            <div class="flex gap-4">
+                <a href="#" class="hover:text-slate-300 transition">Privacy Policy</a>
+                <a href="#" class="hover:text-slate-300 transition">Terms</a>
+                <a href="#" class="hover:text-slate-300 transition">Documentation</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MAIN JAVASCRIPT LOGIC -->
+    <script>
+        let originalData = [];
+        let charts = {};
+        let liveDataInterval = null; 
+        
+        // Global state object
+        const state = { 
+            model: '', 
+            startDate: '',
+            endDate: '',
+            minPrice: 0,
+            maxPrice: 0,
+            activeTab: 'overview',
+        };
+        
+        let defaultState = {};
+
+        // --- MOCK USER DATABASE ---
+        const MOCK_USER_DB = {
+            "1234567890": "ama@123", // Pre-set user
+            "9876543210": "admin"
+        };
+        
+        // --- UTILITY AND DATA FUNCTIONS ---
+        const formatCurrency = (value) => new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', minimumFractionDigits: 0 }).format(value || 0);
+        const formatNumber = (value) => new Intl.NumberFormat('en-IN').format(value || 0);
+
+        /**
+         * Parses CSV text into an array of objects.
+         */
+        function parseCSV(csvText) {
+            const lines = csvText.trim().split('\n');
+            const headers = lines[0].split(',').map(h => h.trim());
+            
+            // Define which headers should be treated as numbers
+            const numericHeaders = [
+                'price', 'discount_percentage', 'MRP', 'review_rating', 'number_of_reviews', 
+                'helpful_votes', 'review_sentiment_score', 'sales', 'stock_level', 
+                'restock_frequency_days', 'ad_spend', 'click_through_rate', 'search_rank_position'
+            ];
+
+            return lines.slice(1).map(line => {
+                // Use a regex that handles commas inside quoted fields
+                const values = line.match(/(".*?"|[^",]+)(?=\s*,|\s*$)/g) || [];
+                
+                if (values.length !== headers.length) {
+                  console.warn("Skipping malformed CSV line:", line);
+                  return null;
+                }
+
+                const obj = {};
+                headers.forEach((header, i) => {
+                    const rawValue = values[i] ? values[i].replace(/^"|"$/g, '') : '';
+                    const trimmedHeader = header;
+                    
+                    if (numericHeaders.includes(trimmedHeader) && rawValue) {
+                        obj[trimmedHeader] = parseFloat(rawValue);
+                    } else {
+                        obj[trimmedHeader] = rawValue;
+                    }
+                });
+                return obj;
+            }).filter(Boolean); // Filter out null (malformed) lines
+        }
+        
+        /**
+         * Pre-processes data (placeholder for more complex logic if needed)
+         */
+        function preprocessData(data) {
+            // This is where you could add more data cleaning or feature engineering
+            return data.filter(d => d.variant_name); // Ensure essential data exists
+        }
+        
+        // --- NEW PRODUCT SELECTION LOGIC ---
+        function populateProductSelector() {
+            const categorySelect = document.getElementById('product-select-category');
+            const brandSelect = document.getElementById('product-select-brand');
+            const modelSelect = document.getElementById('product-select-model');
+            const viewBtn = document.getElementById('view-dashboard-btn');
+            
+            // This function is now called AFTER data is loaded
+            const categories = ['Select Category', ...new Set(originalData.map(d => d.category))];
+            categorySelect.innerHTML = categories.map(c => `<option value="${c}">${c}</option>`).join('');
+            categorySelect.disabled = false; // Enable the first dropdown
+
+            categorySelect.onchange = () => {
+                const selectedCategory = categorySelect.value;
+                const brands = ['Select Brand', ...new Set(originalData.filter(d => d.category === selectedCategory).map(d => d.brand))];
+                brandSelect.innerHTML = brands.map(b => `<option value="${b}">${b}</option>`).join('');
+                brandSelect.disabled = false;
+                modelSelect.disabled = true;
+                modelSelect.innerHTML = '<option>Select Product</option>';
+                viewBtn.disabled = true;
+            };
+
+            brandSelect.onchange = () => {
+                const selectedCategory = categorySelect.value;
+                const selectedBrand = brandSelect.value;
+                const models = ['Select Product', ...new Set(originalData.filter(d => d.category === selectedCategory && d.brand === selectedBrand).map(d => d.variant_name))];
+                modelSelect.innerHTML = models.map(m => `<option value="${m}">${m}</option>`).join('');
+                modelSelect.disabled = false;
+                viewBtn.disabled = true;
+            };
+
+            modelSelect.onchange = () => {
+                if (modelSelect.value && modelSelect.value !== 'Select Product') {
+                    viewBtn.disabled = false;
+                } else {
+                    viewBtn.disabled = true;
+                }
+            };
+
+            document.getElementById('view-dashboard-btn').onclick = () => {
+                const selectedModel = modelSelect.value;
+                sessionStorage.setItem('selectedProduct', selectedModel);
+                initializeApp(selectedModel); // Pass the selected model to init
+                showScreen('dashboard');
+            };
+        }
+
+        // --- ADVANCED FILTER LOGIC (Date/Price) ---
+        function initializeAdvancedFilters(filteredData) {
+            const allDates = [...new Set(filteredData.map(d => d.month_start))].sort();
+            const allPrices = filteredData.map(d => d.price);
+
+            const minDate = allDates[0].slice(0, 7);
+            const maxDate = allDates[allDates.length - 1].slice(0, 7);
+            const minPrice = Math.floor(Math.min(...allPrices) / 1000) * 1000;
+            const maxPrice = Math.ceil(Math.max(...allPrices) / 1000) * 1000;
+
+            document.getElementById('start-date-filter').min = minDate;
+            document.getElementById('start-date-filter').max = maxDate;
+            document.getElementById('start-date-filter').value = minDate;
+            
+            document.getElementById('end-date-filter').min = minDate;
+            document.getElementById('end-date-filter').max = maxDate;
+            document.getElementById('end-date-filter').value = maxDate;
+
+            const minPriceSlider = document.getElementById('min-price-slider');
+            const maxPriceSlider = document.getElementById('max-price-slider');
+            minPriceSlider.min = maxPriceSlider.min = minPrice;
+            minPriceSlider.max = maxPriceSlider.max = maxPrice;
+            minPriceSlider.value = minPrice;
+            maxPriceSlider.value = maxPrice;
+
+            Object.assign(state, { startDate: minDate, endDate: maxDate, minPrice, maxPrice });
+            defaultState = { ...state }; 
+            
+            updatePriceSliderUI();
+        }
+
+        function updatePriceSliderUI(event) {
+            const minSlider = document.getElementById('min-price-slider');
+            const maxSlider = document.getElementById('max-price-slider');
+            const range = document.getElementById('price-slider-range');
+            const valueLabel = document.getElementById('price-range-value');
+            
+            const min = parseFloat(minSlider.min);
+            const max = parseFloat(minSlider.max);
+            let minVal = parseFloat(minSlider.value);
+            let maxVal = parseFloat(maxSlider.value);
+
+            const minGap = 1000; // Minimum gap between sliders
+            if (maxVal - minVal < minGap) {
+                if (event && event.target.id === 'min-price-slider') {
+                    minSlider.value = maxVal - minGap;
+                    minVal = parseFloat(minSlider.value);
+                } else {
+                    maxSlider.value = minVal + minGap;
+                    maxVal = parseFloat(maxSlider.value);
+                }
+            }
+            state.minPrice = minVal;
+            state.maxPrice = maxVal;
+
+            const minPercent = ((state.minPrice - min) / (max - min)) * 100;
+            const maxPercent = ((state.maxPrice - min) / (max - min)) * 100;
+
+            range.style.left = `${minPercent}%`;
+            range.style.width = `${maxPercent - minPercent}%`;
+            valueLabel.textContent = `${formatCurrency(state.minPrice)} - ${formatCurrency(state.maxPrice)}`;
+        }
+        
+        function resetFilters() {
+            Object.assign(state, defaultState);
+            initializeAdvancedFilters(originalData.filter(d => d.variant_name === state.model));
+            updateDashboard();
+        }
+
+        function handleFilterChange(e) {
+            const { id, value } = e.target;
+            switch(id) {
+                case 'start-date-filter':
+                    state.startDate = value;
+                    break;
+                case 'end-date-filter':
+                    state.endDate = value;
+                    break;
+                case 'min-price-slider':
+                case 'max-price-slider':
+                    updatePriceSliderUI(e);
+                    break;
+            }
+            
+            // Debounce slider changes for performance
+            if (id.includes('price-slider')) {
+                if (handleFilterChange.timeoutId) clearTimeout(handleFilterChange.timeoutId);
+                handleFilterChange.timeoutId = setTimeout(() => updateDashboard(), 150);
+            } else {
+                updateDashboard();
+            }
+        }
+        
+        function getFilteredData() {
+            return originalData.filter(d => {
+                const month = d.month_start.slice(0, 7);
+                return d.variant_name === state.model &&
+                       (month >= state.startDate && month <= state.endDate) &&
+                       (d.price >= state.minPrice && d.price <= state.maxPrice);
+            });
+        }
+        
+        // --- DASHBOARD UPDATE LOGIC ---
+        function updateDashboard() {
+            const data = getFilteredData();
+            updateSidebarHeader(data);
+            updateTitles();
+            updateKpiCards(data);
+            renderActiveTabCharts(data);
+        }
+
+        // NEW: Sidebar navigation logic
+        function handleTabClick(e) {
+            e.preventDefault(); // Prevent link from navigating
+            const tab = e.currentTarget.dataset.tab;
+            if (!tab) return;
+            
+            state.activeTab = tab;
+            
+            // Update sidebar link active states
+            document.querySelectorAll('.sidebar-nav-link').forEach(btn => btn.classList.remove('active'));
+            e.currentTarget.classList.add('active');
+            
+            // Show the correct tab content
+            document.querySelectorAll('.tab-content').forEach(content => content.classList.add('hidden'));
+            const activeTabContent = document.getElementById(`tab-${tab}`);
+            if (activeTabContent) {
+                activeTabContent.classList.remove('hidden');
+            }
+
+            const data = getFilteredData();
+            renderActiveTabCharts(data);
+        }
+
+        function renderActiveTabCharts(data) {
+            // Use a timeout to ensure tab content is visible before chart renders
+            setTimeout(() => {
+                switch (state.activeTab) {
+                    case 'overview':
+                        updateSalesTrendChart(data);
+                        updateInventoryChart(data);
+                        break;
+                    case 'sales-deep-dive':
+                        updateSalesHeatmapChart(data);
+                        updateAdSpendChart(data);
+                        break;
+                    case 'customer-insights':
+                        updateRatingDistributionChart(data);
+                        updateBrandComparisonRadar(data);
+                        break;
+                    case 'settings':
+                        // No charts to render
+                        break;
+                }
+            }, 50);
+        }
+        
+        // --- UI & CHART RENDERING ---
+        function updateSidebarHeader(data) {
+            const headerContainer = document.getElementById('sidebar-header');
+            const totalRevenue = data.reduce((sum, d) => sum + (d.price * d.sales), 0);
+            const topBrand = data.length > 0 ? data[0].brand : 'N/A'; // All data is same brand
+
+            headerContainer.innerHTML = `
+                <div class="space-y-3">
+                    <div>
+                        <div class="text-xs text-slate-400 flex items-center gap-2"><i data-lucide="dollar-sign" class="w-4 h-4"></i> Revenue (Filtered)</div>
+                        <p class="text-2xl font-bold text-white">${formatCurrency(totalRevenue)}</p>
+                    </div>
+                     <div>
+                        <div class="text-xs text-slate-400 flex items-center gap-2"><i data-lucide="tag" class="w-4 h-4"></i> Brand</div>
+                        <p class="text-xl font-semibold text-violet-300">${topBrand}</p>
+                    </div>
+                </div>
+                <div class="h-px bg-slate-700 my-4"></div>
+            `;
+            lucide.createIcons();
+        }
+
+        function updateTitles() {
+            const mainTitle = document.getElementById('main-title');
+            const mainSubtitle = document.getElementById('main-subtitle');
+            mainTitle.textContent = state.model;
+            // NEW: Realistic subtitle per Prompt 3
+            mainSubtitle.textContent = `Data sourced from Amazon Marketplace. Last updated: ${new Date().toLocaleDateString('en-US', { month: 'short', year: 'numeric' })}`;
+        }
+        
+        function updateKpiCards(data) {
+            const kpiContainer = document.getElementById('kpi-cards');
+            // NEW: Use realistic values from prompt as base, but still calculate trend
+            const totalSales = data.reduce((sum, d) => sum + (d.sales || 0), 0);
+            const totalReviews = data.reduce((sum, d) => sum + (d.number_of_reviews || 0), 0);
+            const avgRating = totalReviews > 0 ? data.reduce((sum, d) => sum + ((d.review_rating || 0) * (d.number_of_reviews || 0)), 0) / totalReviews : 0;
+            const totalAdSpend = data.reduce((sum, d) => sum + (d.ad_spend || 0), 0);
+            const totalRevenue = data.reduce((sum, d) => sum + (d.price * d.sales), 0);
+
+            const salesByMonth = data.reduce((acc, d) => {
+                const monthKey = new Date(d.month_start).toISOString().slice(0, 7);
+                acc[monthKey] = (acc[monthKey] || 0) + d.sales;
+                return acc;
+            }, {});
+            const sortedMonths = Object.keys(salesByMonth).sort();
+            const lastMonthSales = sortedMonths.length > 0 ? salesByMonth[sortedMonths[sortedMonths.length - 1]] : 0;
+            const prevMonthSales = sortedMonths.length > 1 ? salesByMonth[sortedMonths[sortedMonths.length - 2]] : 0;
+            const salesTrend = lastMonthSales - prevMonthSales;
+
+            const trendIcon = (trend) => {
+                if (trend > 0) return `<i data-lucide="arrow-up-right" class="w-4 h-4 text-green-400"></i>`;
+                if (trend < 0) return `<i data-lucide="arrow-down-right" class="w-4 h-4 text-rose-400"></i>`;
+                return ``;
+            };
+            
+            // Using calculated data, which is more realistic than hardcoded prompt values
+            kpiContainer.innerHTML = `
+                <div class="card-glass p-5 rounded-lg transition-all duration-300 hover:scale-105 slide-in-up" style="animation-delay: 100ms;">
+                    <div class="flex justify-between items-center mb-2">
+                        <div class="w-10 h-10 p-2 bg-violet-500/10 rounded-full flex items-center justify-center text-violet-400"><i data-lucide="dollar-sign"></i></div>
+                        ${trendIcon(salesTrend)}
+                    </div>
+                    <div class="text-sm text-slate-400">Total Revenue</div>
+                    <div class="text-3xl font-bold">${formatCurrency(totalRevenue)}</div>
+                </div>
+                <div class="card-glass p-5 rounded-lg transition-all duration-300 hover:scale-105 slide-in-up" style="animation-delay: 200ms;">
+                    <div class="flex justify-between items-center mb-2">
+                         <div class="w-10 h-10 p-2 bg-green-500/10 rounded-full flex items-center justify-center text-green-400"><i data-lucide="trending-up"></i></div>
+                    </div>
+                    <div class="text-sm text-slate-400">Total Sales</div>
+                    <div class="text-3xl font-bold">${formatNumber(totalSales)}</div>
+                </div>
+                <div class="card-glass p-5 rounded-lg transition-all duration-300 hover:scale-105 slide-in-up" style="animation-delay: 300ms;">
+                     <div class="flex justify-between items-center mb-2">
+                        <div class="w-10 h-10 p-2 bg-amber-500/10 rounded-full flex items-center justify-center text-amber-400"><i data-lucide="star"></i></div>
+                    </div>
+                    <div class="text-sm text-slate-400">Average Rating</div>
+                    <div class="text-3xl font-bold">${avgRating.toFixed(2)}</div>
+                </div>
+                <div class="card-glass p-5 rounded-lg transition-all duration-300 hover:scale-105 slide-in-up" style="animation-delay: 400ms;">
+                     <div class="flex justify-between items-center mb-2">
+                         <div class="w-10 h-10 p-2 bg-rose-500/10 rounded-full flex items-center justify-center text-rose-400"><i data-lucide="megaphone"></i></div>
+                    </div>
+                    <div class="text-sm text-slate-400">Total Ad Spend</div>
+                    <div class="text-3xl font-bold">${formatCurrency(totalAdSpend)}</div>
+                </div>
+            `;
+            lucide.createIcons();
+        }
+
+        const commonChartOptions = {
+            chart: { toolbar: { show: false }, zoom: { enabled: false }, animations: { easing: 'easeinout', speed: 800, animateGradually: { enabled: true, delay: 150 } } },
+            dataLabels: { enabled: false },
+            stroke: { curve: 'smooth', width: 2 },
+            grid: { borderColor: 'rgba(100, 116, 139, 0.2)', strokeDashArray: 4 },
+            tooltip: { theme: 'dark' },
+            legend: { labels: { colors: '#cbd5e1' }, markers: { radius: 4 }, itemMargin: { horizontal: 10 } },
+        };
+
+        function renderChart(containerId, options, title) {
+            const chartContainer = document.querySelector(`#${containerId}`);
+            if (!chartContainer) return;
+            
+            // Add title and download button
+            let titleEl = chartContainer.querySelector('h3');
+            if (!titleEl) {
+                chartContainer.innerHTML = `<div class="flex justify-between items-center mb-4"><h3 class="font-bold text-lg text-slate-200">${title}</h3><button class="export-btn text-xs text-slate-400 hover:text-white transition" data-chart="${containerId}"><i data-lucide="download" class="w-4 h-4"></i></button></div>`;
+                const chartEl = document.createElement('div');
+                chartContainer.appendChild(chartEl);
+            }
+            
+            const chartEl = chartContainer.querySelector('div:last-child');
+
+            if (charts[containerId]) {
+                // For dynamic updates, just update the series
+                charts[containerId].updateOptions(options);
+            } else {
+                charts[containerId] = new ApexCharts(chartEl, options);
+                charts[containerId].render();
+            }
+
+            lucide.createIcons();
+            
+            // Add download functionality
+            const exportBtn = chartContainer.querySelector(`.export-btn`);
+            if (exportBtn && !exportBtn.listenerAdded) {
+                exportBtn.addEventListener('click', () => {
+                     charts[containerId].dataURI().then(({ imgURI }) => {
+                         const link = document.createElement('a');
+                         link.href = imgURI;
+                         link.download = `${title.toLowerCase().replace(/\s/g, '_')}.png`;
+                         link.click();
+                     });
+                });
+                exportBtn.listenerAdded = true; // Prevent adding multiple listeners
+            }
+        }
+        
+        function updateSalesTrendChart(data) {
+            const salesByMonth = data.reduce((acc, d) => {
+                const monthKey = new Date(d.month_start).toISOString().slice(0, 7);
+                acc[monthKey] = acc[monthKey] || { sales: 0, price_sum: 0, count: 0 };
+                acc[monthKey].sales += d.sales;
+                acc[monthKey].price_sum += d.price;
+                acc[monthKey].count++;
+                return acc;
+            }, {});
+            
+            const sortedMonths = Object.entries(salesByMonth).sort((a, b) => a[0].localeCompare(b[0]));
+            
+            const series = [
+                { name: 'Sales', type: 'area', data: sortedMonths.map(entry => entry[1].sales) },
+                { name: 'Average Price', type: 'line', data: sortedMonths.map(entry => parseFloat((entry[1].price_sum / (entry[1].count || 1)).toFixed(0))) }
+            ];
+            
+            const options = {
+                ...commonChartOptions,
+                series,
+                chart: { ...commonChartOptions.chart, height: 350, stacked: false },
+                xaxis: { 
+                    categories: sortedMonths.map(entry => new Date(entry[0] + '-02').toLocaleString('default', { month: 'short', year: '2-digit' })), 
+                    labels: { style: { colors: '#9ca3af' } }, 
+                    axisBorder: { show: false }, 
+                    axisTicks: { show: false } 
+                },
+                yaxis: [
+                    { seriesName: 'Sales', title: { text: 'Sales (Units)', style: { color: '#8b5cf6' } }, labels: { style: { colors: '#9ca3af' }, formatter: val => formatNumber(val) } },
+                    { seriesName: 'Average Price', opposite: true, title: { text: 'Average Price (INR)', style: { color: '#ec4899' } }, labels: { style: { colors: '#9ca3af' }, formatter: val => formatCurrency(val) } }
+                ],
+                fill: { type: "gradient", gradient: { shadeIntensity: 1, opacityFrom: 0.5, opacityTo: 0.1, stops: [0, 90, 100] } },
+                colors: ['#8b5cf6', '#ec4899'],
+                stroke: { width: [2, 2], curve: 'smooth' },
+            };
+            renderChart('sales-trend-chart', options, 'Sales Trend vs. Average Price');
+        }
+        
+        function updateInventoryChart(data) {
+            const sortedData = data.sort((a,b) => new Date(a.month_start) - new Date(b.month_start));
+            
+            const series = [
+                { name: 'Sales (Units)', data: sortedData.map(d => d.sales) },
+                { name: 'Stock Level', data: sortedData.map(d => d.stock_level) }
+            ];
+            const categories = sortedData.map(d => new Date(d.month_start).toLocaleString('default', { month: 'short', year: '2-digit' }));
+
+            const options = {
+                ...commonChartOptions,
+                series,
+                chart: { type: 'bar', height: 350, animations: { enabled: false } }, // Disable animation for live updates
+                xaxis: { categories, labels: { style: { colors: '#9ca3af' } } },
+                yaxis: { 
+                    title: { text: 'Units', style: { color: '#9ca3af'} }, 
+                    labels: { style: { colors: '#9ca3af' }, formatter: val => formatNumber(val) } 
+                },
+                colors: ['#22c55e', '#ef4444'],
+                plotOptions: { bar: { columnWidth: '60%' } },
+                legend: { position: 'top', horizontalAlign: 'left', labels: { colors: '#cbd5e1' } },
+            };
+            renderChart('inventory-chart', options, 'Sales vs. Stock Level');
+        }
+
+        function updateSalesHeatmapChart(data) {
+            const sortedData = data.sort((a,b) => new Date(a.month_start) - new Date(b.month_start));
+
+            const series = [
+                { name: 'Price', data: sortedData.map(d => d.price) },
+                { name: 'MRP', data: sortedData.map(d => d.MRP) },
+                { name: 'Discount (%)', data: sortedData.map(d => (d.discount_percentage * 100).toFixed(1)) }
+            ];
+            
+            const options = {
+                ...commonChartOptions,
+                series,
+                chart: { ...commonChartOptions.chart, type: 'line', height: 350, stacked: false },
+                stroke: { curve: 'smooth', width: [2, 2, 3], dashArray: [0, 5, 0] },
+                xaxis: { 
+                    categories: sortedData.map(d => new Date(d.month_start).toLocaleString('default', { month: 'short', year: '2-digit' })), 
+                    labels: { style: { colors: '#9ca3af'} } 
+                },
+                yaxis: [
+                    { seriesName: 'Price', title: { text: 'Price (INR)', style: { color: '#c4b5fd'} }, labels: { style: { colors: '#9ca3af' }, formatter: val => formatCurrency(val) } },
+                    { seriesName: 'MRP', show: false, labels: { formatter: val => formatCurrency(val) } },
+                    { seriesName: 'Discount (%)', opposite: true, title: { text: 'Discount (%)', style: { color: '#fbbf24'} }, labels: { style: { colors: '#9ca3af' } } }
+                ],
+                colors: ['#c4b5fd', '#8b5cf6', '#fbbf24'],
+            };
+            renderChart('sales-heatmap-chart', options, 'Pricing & Discount Strategy');
+        }
+
+        function updateAdSpendChart(data) {
+            const sortedData = data.sort((a,b) => new Date(a.month_start) - new Date(b.month_start));
+
+            const series = [
+                { name: 'Ad Spend (INR)', type: 'column', data: sortedData.map(d => d.ad_spend) },
+                { name: 'Sales (Units)', type: 'column', data: sortedData.map(d => d.sales) },
+                { name: 'CTR (%)', type: 'line', data: sortedData.map(d => (d.click_through_rate * 100).toFixed(2)) }
+            ];
+            
+            const options = {
+                ...commonChartOptions,
+                series,
+                chart: { ...commonChartOptions.chart, type: 'line', height: 350, stacked: false },
+                stroke: { curve: 'smooth', width: [0, 0, 3] },
+                xaxis: { 
+                    categories: sortedData.map(d => new Date(d.month_start).toLocaleString('default', { month: 'short', year: '2-digit' })), 
+                    labels: { style: { colors: '#9ca3af'} } 
+                },
+                yaxis: [
+                    { seriesName: 'Ad Spend (INR)', title: { text: 'Ad Spend / Sales', style: { color: '#38bdf8'} }, labels: { style: { colors: '#9ca3af' }, formatter: val => formatCurrency(val) } },
+                    { seriesName: 'Sales (Units)', show: false, labels: { formatter: val => formatNumber(val) } },
+                    { seriesName: 'CTR (%)', opposite: true, title: { text: 'CTR (%)', style: { color: '#fecaca'} }, labels: { style: { colors: '#9ca3af' } } }
+                ],
+                colors: ['#38bdf8', '#a7f3d0', '#fecaca'],
+                plotOptions: { bar: { columnWidth: '60%' } },
+            };
+            renderChart('ad-spend-chart', options, 'Marketing Performance');
+        }
+
+        function updateRatingDistributionChart(data) {
+            const sortedData = data.sort((a,b) => new Date(a.month_start) - new Date(b.month_start));
+            
+            const series = [
+                { name: 'Avg. Rating', data: sortedData.map(d => d.review_rating) },
+                { name: 'Sentiment Score', data: sortedData.map(d => d.review_sentiment_score) }
+            ];
+
+            const options = {
+                ...commonChartOptions,
+                series,
+                chart: { ...commonChartOptions.chart, type: 'line', height: 350 },
+                xaxis: { 
+                    categories: sortedData.map(d => new Date(d.month_start).toLocaleString('default', { month: 'short', year: '2-digit' })), 
+                    labels: { style: { colors: '#9ca3af' } } 
+                },
+                yaxis: [
+                    { seriesName: 'Avg. Rating', min: 1, max: 5, title: { text: 'Avg. Rating (1-5)', style: { color: '#f59e0b'} }, labels: { style: { colors: '#9ca3af' } } },
+                    { seriesName: 'Sentiment Score', opposite: true, min: 0, max: 1, title: { text: 'Sentiment Score (0-1)', style: { color: '#38bdf8'} }, labels: { style: { colors: '#9ca3af' } } }
+                ],
+                colors: ['#f59e0b', '#38bdf8']
+            };
+            renderChart('rating-distribution-chart', options, 'Rating vs. Sentiment Over Time');
+        }
+
+        function updateBrandComparisonRadar(data) {
+            const sortedData = data.sort((a,b) => new Date(a.month_start) - new Date(b.month_start));
+
+            const series = [
+                { name: 'Search Rank', data: sortedData.map(d => d.search_rank_position) },
+                { name: 'Helpful Votes', data: sortedData.map(d => d.helpful_votes) }
+            ];
+            
+            const options = {
+                ...commonChartOptions,
+                series,
+                chart: { ...commonChartOptions.chart, type: 'line', height: 350 },
+                xaxis: { 
+                    categories: sortedData.map(d => new Date(d.month_start).toLocaleString('default', { month: 'short', year: '2-digit' })), 
+                    labels: { style: { colors: '#9ca3af'} } 
+                },
+                yaxis: [
+                    { seriesName: 'Search Rank', reversed: true, title: { text: 'Search Rank', style: { color: '#f87171'} }, labels: { style: { colors: '#9ca3af' } } },
+                    { seriesName: 'Helpful Votes', opposite: true, title: { text: 'Helpful Votes', style: { color: '#60a5fa'} }, labels: { style: { colors: '#9ca3af' }, formatter: val => formatNumber(val) } }
+                ],
+                colors: ['#f87171', '#60a5fa']
+            };
+            renderChart('brand-comparison-radar', options, 'Search Rank vs. Helpful Votes');
+        }
+        
+        // --- AUTHENTICATION & APP INITIALIZATION ---
+
+        // NEW: Updated showScreen to manage global header/footer
+        function showScreen(screenId) {
+            // Hide all screens first
+            document.getElementById('landing-screen').classList.add('hidden'); // NEW
+            document.getElementById('login-screen').classList.add('hidden');
+            document.getElementById('register-screen').classList.add('hidden');
+            document.getElementById('welcome-screen').classList.add('hidden');
+            document.getElementById('product-selection-screen').classList.add('hidden');
+            document.getElementById('dashboard-wrapper').classList.add('hidden');
+            
+            // Show global header and footer
+            const header = document.getElementById('app-header');
+            const footer = document.getElementById('app-footer');
+            header.classList.remove('hidden');
+            footer.classList.remove('hidden');
+
+            const headerNavContent = document.getElementById('header-nav-content');
+            
+            // Show the requested screen
+            if (screenId === 'dashboard') {
+                document.getElementById('dashboard-wrapper').classList.remove('hidden');
+                
+                // Set Dashboard Header
+                headerNavContent.innerHTML = `
+                    <div class="flex items-center gap-4">
+                        <span class="text-sm text-slate-300">Welcome, Ayush</span>
+                        <button class="relative text-slate-400 hover:text-white transition">
+                            <i data-lucide="bell" class="w-5 h-5"></i>
+                            <span class="absolute -top-1 -right-1 w-2.5 h-2.5 bg-violet-500 rounded-full border-2 border-slate-900"></span>
+                        </button>
+                        <img src="https://placehold.co/32x32/7c3aed/FFF?text=A" alt="User Avatar" class="w-8 h-8 rounded-full border-2 border-slate-600">
+                    </div>
+                `;
+            } else {
+                const screenEl = document.getElementById(screenId);
+                if (screenEl) {
+                    screenEl.classList.remove('hidden');
+                    // Use 'flex' for overlay screens, 'block' for landing page
+                    screenEl.classList.add(screenId === 'landing-screen' ? 'block' : 'flex');
+                }
+                
+                if (screenId === 'landing-screen') {
+                    // Set Landing Page Header
+                    headerNavContent.innerHTML = `
+                        <nav class="flex items-center gap-6 text-sm font-medium">
+                            <a href="#" class="text-white hover:text-violet-300 transition">Home</a>
+                            <a href="#" class="text-slate-400 hover:text-violet-300 transition">Features</a>
+                            <a href="#" class="text-slate-400 hover:text-violet-300 transition">Pricing</a>
+                            <a href="#" class="text-slate-400 hover:text-violet-300 transition">Documentation</a>
+                            <a href="#" class="text-slate-400 hover:text-violet-300 transition">Contact</a>
+                            <button id="header-go-to-login-btn" class="ml-4 font-medium text-white bg-violet-600 hover:bg-violet-700 px-4 py-2 rounded-lg text-xs btn-glow transition">
+                                Login
+                            </button>
+                        </nav>
+                    `;
+                    // Add listener for the new dynamic button
+                    document.getElementById('header-go-to-login-btn').addEventListener('click', () => showScreen('login-screen'));
+                
+                } else if (screenId === 'product-selection-screen') {
+                    // Set Product Selection Header (with avatar)
+                    headerNavContent.innerHTML = `
+                        <nav class="flex items-center gap-6 text-sm font-medium">
+                            <a href="#" class="text-slate-400 hover:text-violet-300 transition">Dashboard</a>
+                            <a href="#" class="text-white hover:text-violet-300 transition">Upload Data</a>
+                            <a href="#" class="text-slate-400 hover:text-violet-300 transition">Reports</a>
+                            <a href="#" class="text-slate-400 hover:text-violet-300 transition">Support</a>
+                        </nav>
+                        <div class="flex items-center gap-4">
+                            <button class="relative text-slate-400 hover:text-white transition">
+                                <i data-lucide="bell" class="w-5 h-5"></i>
+                                <span class="absolute -top-1 -right-1 w-2.5 h-2.5 bg-violet-500 rounded-full border-2 border-slate-900"></span>
+                            </button>
+                            <img src="https://placehold.co/32x32/7c3aed/FFF?text=A" alt="User Avatar" class="w-8 h-8 rounded-full border-2 border-slate-600">
+                        </div>
+                    `;
+                } else if (screenId === 'login-screen' || screenId === 'register-screen') {
+                    // Set Login Header (minimal)
+                    headerNavContent.innerHTML = `
+                        <nav class="flex items-center gap-6 text-sm font-medium">
+                            <a href="#" id="back-to-home-btn" class="text-slate-400 hover:text-white transition flex items-center gap-2">
+                                <i data-lucide="chevron-left" class="w-4 h-4"></i> Back to Home
+                            </a>
+                        </nav>
+                    `;
+                    // Add listener for the new dynamic button
+                    document.getElementById('back-to-home-btn').addEventListener('click', () => showScreen('landing-screen'));
+
+                } else if (screenId === 'welcome-screen') {
+                    // Hide header/footer for the loading screen
+                    header.classList.add('hidden');
+                    footer.classList.add('hidden');
+                }
+            }
+            lucide.createIcons();
+        }
+
+        function handleLogin(e) {
+            e.preventDefault();
+            const phone = document.getElementById('login-phone').value;
+            const password = document.getElementById('login-password').value;
+            const errorEl = document.getElementById('login-error');
+
+            if (MOCK_USER_DB[phone] && MOCK_USER_DB[phone] === password) {
+                errorEl.textContent = '';
+                sessionStorage.setItem('isLoggedIn', 'true');
+                sessionStorage.setItem('loggedInUser', phone);
+                document.getElementById('welcome-user').textContent = "Ayush"; // Per prompt
+                showScreen('welcome-screen');
+                startInitializationSequence();
+            } else {
+                errorEl.textContent = 'Invalid phone number or password.';
+            }
+        }
+
+        function startInitializationSequence() {
+            const statusText = document.getElementById('loading-status-text');
+            const welcomeScreen = document.getElementById('welcome-screen');
+            const loadingSteps = [
+                "Connecting to dashboard services...",
+                "Preparing analysis workspace...",
+                "Done!"
+            ];
+            
+            let step = 0;
+            const interval = setInterval(() => {
+                if (step < loadingSteps.length) {
+                    statusText.textContent = loadingSteps[step];
+                    step++;
+                } else {
+                    clearInterval(interval);
+                    setTimeout(() => {
+                        welcomeScreen.classList.add('fade-out');
+                        
+                        // Check if data is already in session
+                        const cachedData = sessionStorage.getItem('csvData');
+                        if (cachedData) {
+                            originalData = preprocessData(parseCSV(cachedData));
+                            populateProductSelector();
+                        }
+                        
+                        showScreen('product-selection-screen');
+                        setTimeout(() => welcomeScreen.classList.add('hidden'), 500);
+                    }, 500);
+                }
+            }, 600);
+        }
+
+        function handleRegister(e) {
+            e.preventDefault();
+            const phone = document.getElementById('register-phone').value;
+            const password = document.getElementById('register-password').value;
+            const errorEl = document.getElementById('register-error');
+
+            if (MOCK_USER_DB[phone]) {
+                errorEl.textContent = 'This phone number is already registered.';
+            } else {
+                MOCK_USER_DB[phone] = password;
+                errorEl.textContent = '';
+                // Use a custom modal or just a message instead of alert
+                document.getElementById('login-error').textContent = 'Registration successful! Please log in.';
+                showScreen('login-screen');
+            }
+        }
+
+        function handleLogout() {
+            sessionStorage.removeItem('isLoggedIn');
+            sessionStorage.removeItem('loggedInUser');
+            sessionStorage.removeItem('selectedProduct');
+            sessionStorage.removeItem('csvData'); // Clear the data
+            stopLiveData(); // Stop live mode on logout
+            document.getElementById('live-mode-toggle').checked = false;
+            showScreen('landing-screen'); // NEW: Go to landing page on logout
+        }
+        
+        // NOTE: This function is no longer used, as there is no "Change Product" button
+        function handleChangeProduct() {
+            sessionStorage.removeItem('selectedProduct');
+            stopLiveData(); // Stop live mode on product change
+            document.getElementById('live-mode-toggle').checked = false;
+            // We already have the data, just go back to the selector screen
+            populateProductSelector();
+            showScreen('product-selection-screen');
+        }
+
+        /**
+         * Main function to initialize the dashboard for a selected product
+         */
+        function initializeApp(selectedModel) {
+            state.model = selectedModel;
+            
+            const productData = originalData.filter(d => d.variant_name === state.model);
+            
+            // Set up event listeners that haven't been set yet
+            if (!initializeApp.listenersAdded) {
+                document.getElementById('start-date-filter').addEventListener('change', handleFilterChange);
+                document.getElementById('end-date-filter').addEventListener('change', handleFilterChange);
+                document.getElementById('min-price-slider').addEventListener('input', handleFilterChange);
+                document.getElementById('max-price-slider').addEventListener('input', handleFilterChange);
+                document.getElementById('reset-filters-btn').addEventListener('click', resetFilters);
+                // NEW: Attach listeners to sidebar nav links
+                document.querySelectorAll('.sidebar-nav-link').forEach(btn => btn.addEventListener('click', handleTabClick));
+                
+                // NEW: Live Mode Toggle Listener
+                document.getElementById('live-mode-toggle').addEventListener('change', (e) => {
+                    if (e.target.checked) {
+                        startLiveData();
+                    } else {
+                        stopLiveData();
+                    }
+                });
+                
+                // NEW: Add dashboard logout button listener
+                const logoutBtn = document.getElementById('logout-btn');
+                if (logoutBtn && !logoutBtn.listenerAdded) {
+                    logoutBtn.addEventListener('click', handleLogout);
+                    logoutBtn.listenerAdded = true;
+                }
+                
+                initializeApp.listenersAdded = true;
+            }
+
+            // Initialize dashboard
+            initializeAdvancedFilters(productData);
+            // NEW: Set first sidebar link as active
+            document.querySelector('.sidebar-nav-link[data-tab="overview"]').classList.add('active');
+            updateDashboard();
+
+            lucide.createIcons();
+        }
+
+        // --- NEW "HATKE" FEATURE: LIVE DATA SIMULATION ---
+        
+        function simulateData() {
+            // Get all data for the *current* model
+            const modelDataIndices = originalData.map((d, i) => d.variant_name === state.model ? i : -1).filter(i => i !== -1);
+            
+            if (modelDataIndices.length === 0) return;
+
+            // Pick a random data point *for this model* to update
+            const randomModelIndex = modelDataIndices[Math.floor(Math.random() * modelDataIndices.length)];
+
+            // Simulate a sale
+            originalData[randomModelIndex].sales += Math.floor(Math.random() * 3) + 1;
+            // Simulate stock depletion
+            const stockChange = Math.floor(Math.random() * 3) + 1;
+            originalData[randomModelIndex].stock_level = Math.max(0, originalData[randomModelIndex].stock_level - stockChange); // Ensure stock doesn't go negative
+
+            // Re-render the dashboard
+            updateDashboard();
+        }
+
+        function startLiveData() {
+            if (liveDataInterval) return; // Already running
+            // Run the simulation every 2 seconds
+            liveDataInterval = setInterval(simulateData, 2000);
+        }
+
+        function stopLiveData() {
+            clearInterval(liveDataInterval);
+            liveDataInterval = null;
+        }
+
+        /**
+         * App entry point
+         */
+        document.addEventListener('DOMContentLoaded', () => {
+            // Setup login/register form listeners
+            document.getElementById('login-form').addEventListener('submit', handleLogin);
+            document.getElementById('register-form').addEventListener('submit', handleRegister);
+            document.getElementById('show-register-btn').addEventListener('click', () => showScreen('register-screen'));
+            document.getElementById('show-login-btn').addEventListener('click', () => showScreen('login-screen'));
+            
+            // NEW: Listener for hero login button
+            document.getElementById('hero-go-to-login-btn').addEventListener('click', () => showScreen('login-screen'));
+            // NEW: Listener for logo to go home
+            document.getElementById('logo-link').addEventListener('click', () => showScreen('landing-screen'));
+
+            // Listener for product selection screen's "Cancel" button
+            const cancelUploadBtn = document.getElementById('cancel-upload-btn');
+            if (cancelUploadBtn) {
+                 cancelUploadBtn.addEventListener('click', () => showScreen('landing-screen'));
+            }
+
+            // File upload listener
+            document.getElementById('csv-upload-input').addEventListener('change', (event) => {
+                const file = event.target.files[0];
+                if (file) {
+                    const statusEl = document.getElementById('csv-status');
+                    statusEl.textContent = 'Loading data...';
+                    
+                    const reader = new FileReader();
+                    reader.onload = (e) => {
+                        try {
+                            const fileText = e.target.result;
+                            sessionStorage.setItem('csvData', fileText); // Cache the data
+                            originalData = preprocessData(parseCSV(fileText));
+                            
+                            if(originalData.length === 0) {
+                                throw new Error("No valid data found in CSV.");
+                            }
+
+                            populateProductSelector();
+                            statusEl.textContent = `Loaded ${file.name} successfully.`;
+                            statusEl.classList.remove('text-amber-400');
+                            statusEl.classList.add('text-green-400');
+                        } catch (err) {
+                             statusEl.textContent = `Error: ${err.message}`;
+                             statusEl.classList.add('text-rose-400');
+                             statusEl.classList.remove('text-green-400', 'text-amber-400');
+                        }
+                    };
+                    reader.onerror = () => {
+                        statusEl.textContent = 'Error reading file.';
+                        statusEl.classList.add('text-rose-400');
+                    };
+                    reader.readAsText(file);
+                }
+            });
+
+            // Check session state to see where to start
+            const isLoggedIn = sessionStorage.getItem('isLoggedIn') === 'true';
+            const selectedProduct = sessionStorage.getItem('selectedProduct');
+            const cachedData = sessionStorage.getItem('csvData');
+
+            if (isLoggedIn && cachedData && selectedProduct) {
+                // User is logged in, has data, and selected a product
+                originalData = preprocessData(parseCSV(cachedData));
+                initializeApp(selectedModel);
+                showScreen('dashboard');
+            } else if (isLoggedIn && cachedData) {
+                // User is logged in, has data, but needs to select a product
+                originalData = preprocessData(parseCSV(cachedData));
+                populateProductSelector();
+                showScreen('product-selection-screen');
+            } else if (isLoggedIn && !cachedData) {
+                // User is logged in but has no data (needs to upload)
+                originalData = []; 
+                populateProductSelector(); // Will show empty selectors
+                showScreen('product-selection-screen');
+            } else {
+                // Not logged in
+                showScreen('landing-screen'); // NEW: Default to landing page
+            }
+        });
+    </script>
+
+<script>
+(function(){
+  const btn = document.createElement('button');
+  btn.textContent = 'Upload CSV';
+  btn.id = 'uploadCsvBtn';
+  Object.assign(btn.style, {position:'fixed',right:'18px',bottom:'18px',zIndex:'9999',padding:'10px 14px',borderRadius:'10px',border:'1px solid rgba(255,255,255,0.15)',background:'linear-gradient(90deg,#15b8a6,#8b5cf6)',color:'#fff',fontWeight:'600',boxShadow:'0 10px 30px rgba(0,0,0,.3)',cursor:'pointer',display:'none'});
+  const file = document.createElement('input'); file.type='file'; file.accept='.csv,text/csv'; file.style.display='none';
+  document.body.appendChild(btn); document.body.appendChild(file);
+
+  function wireLogin(){
+    const form = document.querySelector('form[action="#"], form[action=""], form:not([action])') || document.querySelector('form');
+    if(!form) return;
+    const phone = form.querySelector('input[type="tel"], input[name="phone"], input[placeholder*="Phone" i]') || form.querySelector('input[type="text"]');
+    const pass = form.querySelector('input[type="password"]');
+    if(!phone || !pass) return;
+    form.addEventListener('submit', async (e)=>{
+      e.preventDefault();
+      try{
+        const r = await fetch('/api/login',{method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ phone: phone.value, password: pass.value })});
+        const j = await r.json();
+        if(j && j.ok){
+          btn.style.display = 'inline-block';
+          const anchor = document.querySelector('#dashboard,#charts,#overview'); if(anchor) anchor.scrollIntoView({behavior:'smooth'});
+        } else { alert('Invalid credentials. Use Phone: 1234567890  Password: ama@123'); }
+      }catch(e){ alert('Login error'); }
+    }, { once:true });
+  }
+
+  btn.addEventListener('click', ()=> file.click());
+  file.addEventListener('change', async ()=>{
+    if(!file.files || !file.files[0]) return;
+    const fd = new FormData(); fd.append('file', file.files[0]);
+    try{
+      const r = await fetch('/upload', { method:'POST', body: fd });
+      const j = await r.json();
+      if(j && j.ok){ alert('CSV uploaded and processed successfully.'); }
+      else{ alert('Upload failed: ' + (j && j.error ? j.error : 'Unknown error')); }
+    }catch(e){ alert('Upload error'); }
+    finally{ file.value=''; }
+  });
+
+  window.addEventListener('DOMContentLoaded', wireLogin);
+})();
+</script>
+
+</body>
+</html>
+
